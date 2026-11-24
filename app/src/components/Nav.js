@@ -31,7 +31,10 @@ function Nav({ isLoggedIn, isTeacher, username, logout, activeLang }) {
     <>
       <nav id="main">
         <ul>
-          {isLoggedIn ? (
+
+          {/* no longer needed in this version */}
+
+          {/* {isLoggedIn ? (
             <li>
               <Dropdown>
                 <Dropdown.Toggle
@@ -55,25 +58,31 @@ function Nav({ isLoggedIn, isTeacher, username, logout, activeLang }) {
                   </Dropdown.Item>
                 </Dropdown.Menu>
               </Dropdown>
-            </li>
-          ) : null}
-          <li>
+            </li> */}
+          {/* ) : null} */}
+
+          {/* no need, all will be the same home link */}
+
+          {/* <li>
             <a id="nav-old-yin" href="/">
               Return to Yin
             </a>
-          </li>
+          </li> */}
           <li>
             <Link to="/lessons/" id="nav-lessons-quizzes">
-              Lessons & Quizzes &emsp;|
+              Lessons & Quizzes &emsp; &emsp;|
             </Link>
           </li>
-          {isLoggedIn ? (
+
+{/* move this function to profile page, new component */}
+
+          {/* {isLoggedIn ? (
             <>
               <li>
                 <span>
                   Logged in as:
                   {username}
-                  &emsp;|
+                  &emsp; |
                 </span>
               </li>
               <Link to="/logout/" id="logout-link" onClick={logout}>
@@ -81,24 +90,21 @@ function Nav({ isLoggedIn, isTeacher, username, logout, activeLang }) {
                 Logout
               </Link>
             </>
-          ) : (
-            <>
-              <li>
-                <Link to="/login/" id="nav-login">
-                  Login &emsp;|
-                </Link>
-              </li>
-              <li>
-                <Link to="/SignUp" id="nav-signup">
-                  Sign Up &emsp;|
-                </Link>
-              </li>
-            </>
-          )}
+          ) : ( */}
+          <li>
+            <Link to="/login/" id="nav-login">
+              Login &emsp; &emsp;|
+            </Link>
+          </li>
+          <li>
+            <Link to="/SignUp" id="nav-signup">
+              Sign Up &emsp; &emsp;|
+            </Link>
+          </li>
           {isTeacher && (
             <li>
               <Link to="/teacherInterface/" id="nav-teacher-interface">
-                Teachers &emsp;|
+                Teachers &emsp; &emsp;|
               </Link>
             </li>
           )}
@@ -127,7 +133,9 @@ function Nav({ isLoggedIn, isTeacher, username, logout, activeLang }) {
               Teachers
             </Link>
           )}
-          {isLoggedIn ? (
+          {/* move this function to profile page, new component */}
+          
+          {/* {isLoggedIn ? (
             <>
               <span>
                 Logged in as:
@@ -137,7 +145,7 @@ function Nav({ isLoggedIn, isTeacher, username, logout, activeLang }) {
                 &mdash; Logout
               </Link>
             </>
-          ) : (
+          ) : ( */}
             <>
               <Link to="/login/" id="nav-mobile-logout">
                 Login
@@ -146,7 +154,7 @@ function Nav({ isLoggedIn, isTeacher, username, logout, activeLang }) {
                 Sign Up
               </Link>
             </>
-          )}
+          {/* )} */}
         </div>
       </div>
     </>
