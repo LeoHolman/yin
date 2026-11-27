@@ -1,20 +1,626 @@
-BEGIN;
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2da1e25ee834543003759b$yin$, $yin$99$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$1MFs/LTicuNQv18Chb6ZvEz5T6HripxDnqfCKnWw5NA$F4dn9l4u0grNsZfz+O67Cu186vAM/iiULR6ccNm1PSg$yin$, $yin$d4c16cfcb4e272e350bf5f0285be99bc4cf94fa1eb8a9c439ea7c22a75b0e4d0$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dace35ee83454300375cb$yin$, $yin$01$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$NQ9sMztpDS7RLathMmHRp5UP0vAfq9CJHDMXecS1bnM$TsX6H/iwApc3NJcGCx7RiVJs1fCzEoPCbNV9hRto3qE$yin$, $yin$350f6c333b690d2ed12dab613261d1a7950fd2f01fabd0891c331779c4b56e73$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2daced5ee83454300375cc$yin$, $yin$02$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$4oWPwm8lM6RC24ekcLXFBRcFEcYA2NhRhdpOxdS5qGE$l+G7v67bZM6xjOtXl/ksk8GZKdnpUiomy4IEcBTeisM$yin$, $yin$e2858fc26f2533a442db87a470b5c505170511c600d8d85185da4ec5d4b9a861$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dad2f5ee83454300375cd$yin$, $yin$03$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$DWOY8OukodMexESe1YAzca0ta9OSuFJTl6ExZo0xDTI$Mv6jsRp+04FFchtxzkPYJYKpqdjeiAoBSppJV5v8R4A$yin$, $yin$0d6398f0eba4a1d31ec4449ed5803371ad2d6bd392b8525397a131668d310d32$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dad4b5ee83454300375ce$yin$, $yin$04$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$ydHepEKBW8E0+yI3yqpTBeYomGOQ7dgU50Ti8I/kic4$xt/6Yq0NYQyazB6HhJBu5W2UZZRlfWqwNtGLRtA5oOY$yin$, $yin$c9d1dea442815bc134fb2237caaa5305e628986390edd814e744e2f08fe489ce$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dad875ee83454300375d0$yin$, $yin$06$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$qnsyXUUqj1LuihHN3IkJWrt5UEAIpN59kuLJMrKq1qY$X+KNYKoMw7N+vD2NfMrouaPAarPvOn2DvZGwoGPZhSk$yin$, $yin$aa7b325d452a8f52ee8a11cddc89095abb79504008a4de7d92e2c932b2aad6a6$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dadf05ee83454300375d1$yin$, $yin$07$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$f2p35DIFMABICW1aU53g0Wp3y4HrPMCdd7wg+lD6Z4g$YE3NS7n06R/dwVabFNZDMeR/PmaYigDza4CSQAnj+VI$yin$, $yin$7f6a77e43205300048096d5a539de0d16a77cb81eb3cc09d77bc20fa50fa6788$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dae0b5ee83454300375d2$yin$, $yin$08$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$9v4uRUoI/FT+wG3LnbTpsds+yyV7J33ZGPsrfYd2GsU$rwFAICLWZEv89tU0Zl7KjGsjm7+V+TLgnaazZC/TEug$yin$, $yin$f6fe2e454a08fc54fec06dcb9db4e9b1db3ecb257b277dd918fb2b7d87761ac5$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dae2b5ee83454300375d3$yin$, $yin$09$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$Aq8dRlPtfrAoYYuebchxIhHNJGL/ipy9iC7t5q8OhkU$8pVxzs/9550SlKqzvhkqjzgEVZscfByVD63d+BArt1E$yin$, $yin$02af1d4653ed7eb028618b9e6dc8712211cd2462ff8a9cbd882eede6af0e8645$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dae4b5ee83454300375d4$yin$, $yin$10$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$kGUm+JsiupDWKFqw08y0He7Fqjfxf6N0UPOTf/LQY7M$DTxhngZrTa8ijxCG0PnQhwfg3ZGdGhamg1gnrHGabQ8$yin$, $yin$906526f89b22ba90d6285ab0d3ccb41deec5aa37f17fa37450f3937ff2d063b3$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dae735ee83454300375d5$yin$, $yin$11$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$bVKgWH9Cqk5Aci6emP8EUmn8MDAoGER9kb2I3mkINfA$BDe4tXXwYO19sE4OfgrZz+jlSyO7i4tVUEnQMHZv+BA$yin$, $yin$6d52a0587f42aa4e40722e9e98ff045269fc30302818447d91bd88de690835f0$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2dae9b5ee83454300375d6$yin$, $yin$12$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$X3C4mnKI9mmTslKXqFyLMziJdsyffYwMHY3V+bjAMaQ$0CWyypGuvNqTxyXTR2B+RhA7WdFAvx0sH97OAsJO3Ks$yin$, $yin$5f70b89a7288f66993b25297a85c8b33388976cc9f7d8c0c1d8dd5f9b8c031a4$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2daed15ee83454300375d7$yin$, $yin$05$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$8tbs93vtlqgfNPfOwwywLmHdyzGEnK9gbzNkCibjq1k$aiD6Me/vCk9mOosTgbKbtqBxt4OZ2Om3fHDzkTFuESg$yin$, $yin$f2d6ecf77bed96a81f34f7cec30cb02e61ddcb31849caf606f33640a26e3ab59$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$5e2f92536ec8ce2d841aac4f$yin$, $yin$98$yin$, $yin$$argon2i$v=19$m=4096,t=3,p=1$4VOf9Gg21jWAVeDAlYCM6HwX9TC5Sd2i71oYDvyfGos$RhNhX3tMTuUfXbYFSgo3eI2lIFqu789ni7NfDyVCmzI$yin$, $yin$e1539ff46836d6358055e0c095808ce87c17f530b949dda2ef5a180efc9f1a8b$yin$, $yin$mandarin$yin$, FALSE, NULL);
-INSERT INTO "users" ("_id", "username", "password", "salt", "activeLang", "is_teacher", "baseline") VALUES ($yin$6a9883a7eca2e709fecdcf43$yin$, $yin$leo$yin$, $yin$$argon2id$v=19$m=65536,p=4,t=3$3o4k0kmZN1lJwYQMEZLNdtG70u/tfEwwSQEfUpu/aFo$anQZYg/HtlzX7t6sm4vjI6sl6hX46zY1+jRc6bcgrMM$yin$, $yin$de8e24d24999375949c1840c1192cd76d1bbd2efed7c4c3049011f529bbf685a$yin$, $yin$mandarin$yin$, FALSE, 108.33804208631445);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da29c5ee834543003759c$yin$, $yin$time	frequency
+--
+-- PostgreSQL database dump
+--
+
+\restrict YWMBgtjuLyfYIXvfWyH57zp6KGhi0e0S7HTVt5KZPpyljGT22DAZMCUaDHJGqh5
+
+-- Dumped from database version 16.16 (Debian 16.16-1.pgdg13+1)
+-- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg13+1)
+
+SET statement_timeout = 0;
+SET lock_timeout = 0;
+SET idle_in_transaction_session_timeout = 0;
+SET client_encoding = 'UTF8';
+SET standard_conforming_strings = on;
+SELECT pg_catalog.set_config('search_path', '', false);
+SET check_function_bodies = false;
+SET xmloption = content;
+SET client_min_messages = warning;
+SET row_security = off;
+
+ALTER TABLE IF EXISTS ONLY public.words DROP CONSTRAINT IF EXISTS words_native_recording_id_fkey;
+ALTER TABLE IF EXISTS ONLY public.recordings DROP CONSTRAINT IF EXISTS recordings_word_id_fkey;
+ALTER TABLE IF EXISTS ONLY public.recordings DROP CONSTRAINT IF EXISTS recordings_user_id_fkey;
+ALTER TABLE IF EXISTS ONLY public.quizscore_recordings DROP CONSTRAINT IF EXISTS quizscore_recordings_recording_fkey;
+ALTER TABLE IF EXISTS ONLY public.quizscore_recordings DROP CONSTRAINT IF EXISTS "quizscore_recordings_quizScore_fkey";
+ALTER TABLE IF EXISTS ONLY public.quiz_scores DROP CONSTRAINT IF EXISTS quiz_scores_user_id_fkey;
+ALTER TABLE IF EXISTS ONLY public.quiz_scores DROP CONSTRAINT IF EXISTS quiz_scores_lesson_id_fkey;
+ALTER TABLE IF EXISTS ONLY public.lesson_words DROP CONSTRAINT IF EXISTS lesson_words_word_fkey;
+ALTER TABLE IF EXISTS ONLY public.lesson_words DROP CONSTRAINT IF EXISTS lesson_words_lesson_fkey;
+DROP INDEX IF EXISTS public."IDX_session_expire";
+ALTER TABLE IF EXISTS ONLY public.words DROP CONSTRAINT IF EXISTS words_pkey;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key99;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key98;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key97;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key96;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key95;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key94;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key93;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key92;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key91;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key90;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key9;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key89;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key88;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key87;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key86;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key85;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key84;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key83;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key82;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key81;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key80;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key8;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key79;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key78;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key77;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key76;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key75;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key74;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key73;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key72;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key71;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key70;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key7;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key69;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key68;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key67;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key66;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key65;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key64;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key63;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key62;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key61;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key60;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key6;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key59;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key58;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key57;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key56;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key55;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key54;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key53;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key52;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key51;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key50;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key5;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key49;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key48;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key47;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key46;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key45;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key44;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key43;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key42;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key41;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key40;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key4;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key39;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key38;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key37;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key36;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key35;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key34;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key33;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key32;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key31;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key30;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key3;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key29;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key28;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key27;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key26;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key25;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key24;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key23;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key22;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key21;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key20;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key2;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key19;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key18;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key17;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key16;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key15;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key14;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key13;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key121;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key120;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key12;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key119;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key118;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key117;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key116;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key115;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key114;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key113;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key112;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key111;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key110;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key11;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key109;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key108;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key107;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key106;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key105;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key104;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key103;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key102;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key101;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key100;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key10;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key1;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_username_key;
+ALTER TABLE IF EXISTS ONLY public.users DROP CONSTRAINT IF EXISTS users_pkey;
+ALTER TABLE IF EXISTS ONLY public.session DROP CONSTRAINT IF EXISTS session_pkey;
+ALTER TABLE IF EXISTS ONLY public.recordings DROP CONSTRAINT IF EXISTS recordings_pkey;
+ALTER TABLE IF EXISTS ONLY public.quizscore_recordings DROP CONSTRAINT IF EXISTS quizscore_recordings_pkey;
+ALTER TABLE IF EXISTS ONLY public.quiz_scores DROP CONSTRAINT IF EXISTS quiz_scores_pkey;
+ALTER TABLE IF EXISTS ONLY public.nativerecordings DROP CONSTRAINT IF EXISTS nativerecordings_pkey;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_pkey;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key99;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key98;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key97;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key96;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key95;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key94;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key93;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key92;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key91;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key90;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key9;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key89;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key88;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key87;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key86;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key85;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key84;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key83;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key82;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key81;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key80;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key8;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key79;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key78;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key77;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key76;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key75;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key74;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key73;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key72;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key71;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key70;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key7;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key69;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key68;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key67;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key66;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key65;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key64;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key63;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key62;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key61;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key60;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key6;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key59;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key58;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key57;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key56;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key55;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key54;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key53;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key52;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key51;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key50;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key5;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key49;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key48;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key47;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key46;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key45;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key44;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key43;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key42;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key41;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key40;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key4;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key39;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key38;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key37;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key36;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key35;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key34;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key33;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key32;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key31;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key30;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key3;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key29;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key28;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key27;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key26;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key25;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key24;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key23;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key22;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key21;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key20;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key2;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key19;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key18;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key17;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key16;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key15;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key14;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key13;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key121;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key120;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key12;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key119;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key118;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key117;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key116;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key115;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key114;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key113;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key112;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key111;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key110;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key11;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key109;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key108;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key107;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key106;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key105;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key104;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key103;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key102;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key101;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key100;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key10;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key1;
+ALTER TABLE IF EXISTS ONLY public.lessons DROP CONSTRAINT IF EXISTS lessons_name_key;
+ALTER TABLE IF EXISTS ONLY public.lesson_words DROP CONSTRAINT IF EXISTS lesson_words_pkey;
+DROP TABLE IF EXISTS public.words;
+DROP TABLE IF EXISTS public.users;
+DROP TABLE IF EXISTS public.session;
+DROP TABLE IF EXISTS public.recordings;
+DROP TABLE IF EXISTS public.quizscore_recordings;
+DROP TABLE IF EXISTS public.quiz_scores;
+DROP TABLE IF EXISTS public.nativerecordings;
+DROP TABLE IF EXISTS public.lessons;
+DROP TABLE IF EXISTS public.lesson_words;
+SET default_tablespace = '';
+
+SET default_table_access_method = heap;
+
+--
+-- Name: lesson_words; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.lesson_words (
+    lesson character varying(255) NOT NULL,
+    word character varying(255) NOT NULL
+);
+
+
+--
+-- Name: lessons; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.lessons (
+    _id character varying(255) NOT NULL,
+    name character varying(255) NOT NULL,
+    description text,
+    language character varying(255),
+    is_quiz boolean DEFAULT false NOT NULL,
+    "quizSections" jsonb DEFAULT '[]'::jsonb NOT NULL
+);
+
+
+--
+-- Name: nativerecordings; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.nativerecordings (
+    _id character varying(255) NOT NULL,
+    data text NOT NULL
+);
+
+
+--
+-- Name: quiz_scores; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.quiz_scores (
+    _id character varying(255) NOT NULL,
+    lesson_id character varying(255),
+    user_id character varying(255),
+    score integer NOT NULL,
+    "maxScore" integer NOT NULL
+);
+
+
+--
+-- Name: quizscore_recordings; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.quizscore_recordings (
+    "quizScore" character varying(255) NOT NULL,
+    recording character varying(255) NOT NULL
+);
+
+
+--
+-- Name: recordings; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.recordings (
+    _id character varying(255) NOT NULL,
+    word_id character varying(255),
+    user_id character varying(255),
+    data text NOT NULL
+);
+
+
+--
+-- Name: session; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.session (
+    sid character varying NOT NULL,
+    sess json NOT NULL,
+    expire timestamp(6) without time zone NOT NULL
+);
+
+
+--
+-- Name: users; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.users (
+    _id character varying(255) NOT NULL,
+    username character varying(255) NOT NULL,
+    password character varying(255) NOT NULL,
+    salt character varying(255) NOT NULL,
+    "activeLang" character varying(255) DEFAULT 'mandarin'::character varying NOT NULL,
+    is_teacher boolean DEFAULT false NOT NULL,
+    baseline double precision
+);
+
+
+--
+-- Name: words; Type: TABLE; Schema: public; Owner: -
+--
+
+CREATE TABLE public.words (
+    _id character varying(255) NOT NULL,
+    "audioFile" character varying(255),
+    pinyin character varying(255),
+    "correctTone" jsonb,
+    "character" character varying(255) NOT NULL,
+    native_recording_id character varying(255)
+);
+
+
+--
+-- Data for Name: lesson_words; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da29c5ee834543003759d');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da39c5ee83454300375a0');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da3c65ee83454300375a2');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da4095ee83454300375a4');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da4525ee83454300375a6');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da46a5ee83454300375a8');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da4c55ee83454300375aa');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da4d95ee83454300375ac');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da4ef5ee83454300375ae');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da5055ee83454300375b0');
+INSERT INTO public.lesson_words VALUES ('5e2da8035ee83454300375c9', '5e2da5175ee83454300375b2');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da5315ee83454300375b4');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da54a5ee83454300375b6');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da5655ee83454300375b8');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da5805ee83454300375ba');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da5a35ee83454300375bc');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da5bc5ee83454300375be');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da7415ee83454300375c0');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da7825ee83454300375c2');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da79d5ee83454300375c4');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da7b65ee83454300375c6');
+INSERT INTO public.lesson_words VALUES ('5e322695b8e2713bb872c925', '5e2da7cd5ee83454300375c8');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f92b46ec8ce2d841aac51');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f935d6ec8ce2d841aac55');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f93736ec8ce2d841aac57');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f93b76ec8ce2d841aac59');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f93fe6ec8ce2d841aac5b');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f942a6ec8ce2d841aac5d');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f94496ec8ce2d841aac5f');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f94676ec8ce2d841aac61');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f94b66ec8ce2d841aac63');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e2f94f76ec8ce2d841aac65');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e321f8db8e2713bb872c8ee');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e3220cbb8e2713bb872c8f0');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e3220ecb8e2713bb872c8f2');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e3221c4b8e2713bb872c8f4');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e3221deb8e2713bb872c8f6');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e3221f7b8e2713bb872c8f8');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e322216b8e2713bb872c8fa');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e322230b8e2713bb872c8fc');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e322244b8e2713bb872c8fe');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e322265b8e2713bb872c900');
+INSERT INTO public.lesson_words VALUES ('5e3b717d136b0a2660679bc7', '5e322374b8e2713bb872c902');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e3223a5b8e2713bb872c904');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e3223c3b8e2713bb872c906');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e3223e9b8e2713bb872c908');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e32240db8e2713bb872c90a');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e322425b8e2713bb872c90c');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e322444b8e2713bb872c90e');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e3224deb8e2713bb872c910');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e322557b8e2713bb872c912');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e322573b8e2713bb872c914');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e322589b8e2713bb872c916');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e32259db8e2713bb872c918');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e3225b7b8e2713bb872c91a');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e3225d2b8e2713bb872c91c');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e3225f1b8e2713bb872c91e');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e322608b8e2713bb872c920');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e322628b8e2713bb872c922');
+INSERT INTO public.lesson_words VALUES ('5e3b7193136b0a2660679bc8', '5e322648b8e2713bb872c924');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f011acb5e372864dce946');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0167cb5e372864dce948');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f02e0cb5e372864dce94a');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f030bcb5e372864dce94c');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f031fcb5e372864dce94e');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f033dcb5e372864dce950');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0357cb5e372864dce952');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f036acb5e372864dce954');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0384cb5e372864dce956');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0399cb5e372864dce958');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f03b4cb5e372864dce95a');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f03cbcb5e372864dce95c');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f03ddcb5e372864dce95e');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f03f0cb5e372864dce960');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f040ecb5e372864dce962');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0430cb5e372864dce964');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0456cb5e372864dce966');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f04a3cb5e372864dce968');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f04bbcb5e372864dce96a');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f04fbcb5e372864dce96c');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0527cb5e372864dce96e');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0549cb5e372864dce970');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0569cb5e372864dce972');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0584cb5e372864dce974');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f05f5cb5e372864dce976');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f060bcb5e372864dce978');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f062ccb5e372864dce97a');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f0642cb5e372864dce97c');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f066acb5e372864dce97e');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f088acb5e372864dce980');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f08aacb5e372864dce982');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f08cbcb5e372864dce984');
+INSERT INTO public.lesson_words VALUES ('5e3f0b54cb5e372864dce9a3', '5e3f08e1cb5e372864dce986');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f0908cb5e372864dce988');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f094ccb5e372864dce98a');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f09a8cb5e372864dce98c');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f09becb5e372864dce98e');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f09dacb5e372864dce990');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f09eccb5e372864dce992');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f0a03cb5e372864dce994');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f0a1acb5e372864dce996');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f0a42cb5e372864dce998');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f0a62cb5e372864dce99a');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f0a8acb5e372864dce99c');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f0aa3cb5e372864dce99e');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f0acecb5e372864dce9a0');
+INSERT INTO public.lesson_words VALUES ('5e3f0b6fcb5e372864dce9a4', '5e3f0af2cb5e372864dce9a2');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b327b9cf8732c54a77c5c');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b329a9cf8732c54a77c5e');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b32df9cf8732c54a77c60');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b33079cf8732c54a77c62');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b331c9cf8732c54a77c64');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b33369cf8732c54a77c66');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b33459cf8732c54a77c68');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b335b9cf8732c54a77c6a');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b337f9cf8732c54a77c6c');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b338b9cf8732c54a77c6e');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b33a99cf8732c54a77c70');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b33c69cf8732c54a77c72');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b33d09cf8732c54a77c74');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b33e59cf8732c54a77c76');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b33f89cf8732c54a77c78');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b340e9cf8732c54a77c7a');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b341e9cf8732c54a77c7c');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b34329cf8732c54a77c7e');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b34519cf8732c54a77c80');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b347a9cf8732c54a77c82');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b34969cf8732c54a77c84');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b34a69cf8732c54a77c86');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b34c69cf8732c54a77c88');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b35619cf8732c54a77c8a');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b35799cf8732c54a77c8c');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b35999cf8732c54a77c8e');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b35af9cf8732c54a77c90');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b35d79cf8732c54a77c92');
+INSERT INTO public.lesson_words VALUES ('5e56f425ab742f04b0c5cfea', '5e4b35f99cf8732c54a77c94');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56efeaab742f04b0c5cfc7');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f00bab742f04b0c5cfc9');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f023ab742f04b0c5cfcb');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f041ab742f04b0c5cfcd');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f05bab742f04b0c5cfcf');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f06cab742f04b0c5cfd1');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f0feab742f04b0c5cfd3');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f116ab742f04b0c5cfd5');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f2c6ab742f04b0c5cfd7');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f2d6ab742f04b0c5cfd9');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f308ab742f04b0c5cfdb');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f325ab742f04b0c5cfdd');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f338ab742f04b0c5cfdf');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f352ab742f04b0c5cfe1');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f36aab742f04b0c5cfe3');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f380ab742f04b0c5cfe5');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f395ab742f04b0c5cfe7');
+INSERT INTO public.lesson_words VALUES ('5e56f446ab742f04b0c5cfeb', '5e56f3abab742f04b0c5cfe9');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7675f87588f640dc7b9009');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7677c67588f640dc7b900d');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7677e67588f640dc7b900f');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7678017588f640dc7b9011');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7678457588f640dc7b9013');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7678627588f640dc7b9015');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e76788f7588f640dc7b9017');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7678ad7588f640dc7b9019');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7678c77588f640dc7b901b');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7678f07588f640dc7b901d');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e7679247588f640dc7b901f');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e76793b7588f640dc7b9021');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767a087588f640dc7b9023');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767a5d7588f640dc7b9025');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767a8b7588f640dc7b9027');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767aba7588f640dc7b9029');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767b217588f640dc7b902b');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767c501754d14874107779');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767cf81754d1487410777b');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767d1a1754d1487410777d');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767d431754d1487410777f');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767d621754d14874107781');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767da11754d14874107783');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767dce1754d14874107785');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767dee1754d14874107787');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767e0c1754d14874107789');
+INSERT INTO public.lesson_words VALUES ('5e7680cb1754d148741077a2', '5e767e231754d1487410778b');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e767e941754d1487410778d');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e767ead1754d1487410778f');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e767eda1754d14874107791');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e767f0d1754d14874107793');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e767fb31754d14874107797');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e767fc91754d14874107799');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e767fe81754d1487410779b');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e7680131754d1487410779d');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e7680371754d1487410779f');
+INSERT INTO public.lesson_words VALUES ('5e7680ee1754d148741077a3', '5e7680621754d148741077a1');
+
+
+--
+-- Data for Name: lessons; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+INSERT INTO public.lessons VALUES ('5e2da8035ee83454300375c9', '1 Dialogue 1', '', NULL, false, '[1, 2, 3, 4]');
+INSERT INTO public.lessons VALUES ('5e322695b8e2713bb872c925', '1 Dialogue 2', '', NULL, false, '[1, 2, 3, 4]');
+INSERT INTO public.lessons VALUES ('5e3b717d136b0a2660679bc7', '2 Dialogue 1', '', NULL, false, '[1, 2, 3, 4]');
+INSERT INTO public.lessons VALUES ('5e3b7193136b0a2660679bc8', '2 Dialogue 2', '', NULL, false, '[1, 2, 3, 4]');
+INSERT INTO public.lessons VALUES ('5e3f0b54cb5e372864dce9a3', '3 Dialogue 1', '', NULL, false, '[1, 2, 3, 4]');
+INSERT INTO public.lessons VALUES ('5e3f0b6fcb5e372864dce9a4', '3 Dialogue 2', '', NULL, false, '[1, 2, 3, 4]');
+INSERT INTO public.lessons VALUES ('5e56f425ab742f04b0c5cfea', '4 Dialogue 1', '', NULL, false, '[1, 2, 3, 4]');
+INSERT INTO public.lessons VALUES ('5e56f446ab742f04b0c5cfeb', '4 Dialogue 2', '', NULL, false, '[1, 2, 3, 4]');
+INSERT INTO public.lessons VALUES ('5e7680cb1754d148741077a2', '5 Dialogue 1', '', NULL, false, '[1, 2, 3, 4]');
+INSERT INTO public.lessons VALUES ('5e7680ee1754d148741077a3', '5 Dialogue 2', '', NULL, false, '[1, 2, 3, 4]');
+
+
+--
+-- Data for Name: nativerecordings; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+INSERT INTO public.nativerecordings VALUES ('5e2da29c5ee834543003759c', 'time	frequency
 0.18320861678004538	233.90023009667067
 0.19320861678004539	220.64072778756235
 0.20320861678004537	207.4077014577787
@@ -81,8 +687,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da29c5ee834543003
 0.91320861678004539	238.8691726475754
 0.9232086167800454	233.16563198735309
 0.93320861678004541	224.61546727455857
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da39c5ee834543003759f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da39c5ee834543003759f', 'time	frequency
 0.30109977324263038	229.97035309128529
 0.31109977324263033	217.77386652693173
 0.32109977324263034	215.57369555437509
@@ -132,8 +738,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da39c5ee834543003
 0.76109977324263034	183.14865772161752
 0.77109977324263035	175.49984363553369
 0.78109977324263036	175.7278122594256
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da3c65ee83454300375a1$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da3c65ee83454300375a1', 'time	frequency
 0.2337301587301587	209.21589012038532
 0.24373015873015871	200.29597671266779
 0.25373015873015869	204.20495610372706
@@ -196,8 +802,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da3c65ee834543003
 1.0437301587301586	289.29864059572475
 1.0537301587301586	293.28316211984998
 1.0637301587301586	299.6624761898122
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4095ee83454300375a3$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da4095ee83454300375a3', 'time	frequency
 0.16015873015873022	197.48849387431807
 0.1701587301587302	191.98265450265092
 0.18015873015873021	182.59328822011835
@@ -238,8 +844,37 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4095ee834543003
 0.53015873015873016	263.79136475792495
 0.54015873015873017	272.04714252728962
 0.55015873015873018	279.5856265506178
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4525ee83454300375a5$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da5175ee83454300375b1', 'time	frequency
+0.23295918367346938	216.70369581869926
+0.24295918367346939	190.92459420873425
+0.25295918367346937	183.27274371645046
+0.26295918367346938	181.7148229880776
+0.27295918367346939	180.48176275883
+0.28295918367346939	179.11084733733168
+0.2929591836734694	177.2944198713769
+0.30295918367346941	176.10290497917265
+0.31295918367346937	174.43164508614561
+0.32295918367346937	171.0477068939025
+0.33295918367346938	165.19253583363414
+0.34295918367346939	155.38518887289905
+0.3529591836734694	150.22705186984516
+0.44295918367346937	135.17122216088242
+0.45295918367346938	139.78788924899192
+0.46295918367346939	148.39627466422581
+0.4729591836734694	149.68512473262243
+0.48295918367346941	149.37795071352107
+0.49295918367346941	149.72209984008057
+0.50295918367346937	151.16924539928578
+0.51295918367346938	152.66363310776839
+0.52295918367346939	155.36840905114187
+0.53295918367346939	156.87925541575612
+0.5429591836734694	155.78394984279927
+0.55295918367346941	152.2633156957034
+0.56295918367346942	148.54106815455555
+0.57295918367346943	91.012033831910827
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da4525ee83454300375a5', 'time	frequency
 0.14075963718820866	230.05647071916354
 0.15075963718820867	220.09695257210447
 0.16075963718820868	213.09034764540544
@@ -280,8 +915,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4525ee834543003
 0.53075963718820862	122.60579181635589
 0.54075963718820863	134.58279848532817
 0.55075963718820864	130.87189550973508
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da46a5ee83454300375a7$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da46a5ee83454300375a7', 'time	frequency
 0.37384353741496601	192.89953595352128
 0.38384353741496596	192.70267154872963
 0.39384353741496597	189.64925272386208
@@ -304,8 +939,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da46a5ee834543003
 0.69384353741496596	173.27952358995623
 0.70384353741496597	175.24024053577079
 0.71384353741496598	175.22941970572387
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4c55ee83454300375a9$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da4c55ee83454300375a9', 'time	frequency
 0.5038435374149659	217.79563177359651
 0.51384353741496591	216.24683181865652
 0.52384353741496592	213.40089949468239
@@ -340,8 +975,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4c55ee834543003
 0.81384353741496596	179.30882576266583
 0.82384353741496597	169.1061433409385
 0.83384353741496597	168.90430477351185
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4d95ee83454300375ab$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da4d95ee83454300375ab', 'time	frequency
 0.24353741496598638	283.21316998831651
 0.25353741496598636	281.35683923129494
 0.26353741496598637	282.00743761696503
@@ -373,8 +1008,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4d95ee834543003
 0.52353741496598638	115.15386640270613
 0.53353741496598639	115.52080654785802
 0.5435374149659864	119.32988261566214
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4ef5ee83454300375ad$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da4ef5ee83454300375ad', 'time	frequency
 0.33148526077097507	308.56621767854654
 0.34148526077097507	308.74403369848631
 0.35148526077097508	316.8792142279047
@@ -405,8 +1040,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da4ef5ee834543003
 0.60148526077097497	107.88585423545116
 0.61148526077097498	98.486071767009278
 0.62148526077097499	78.429902183940371
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5055ee83454300375af$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da5055ee83454300375af', 'time	frequency
 0.29002267573696144	317.23461011697162
 0.30002267573696145	330.8092130067036
 0.31002267573696141	326.36883702585192
@@ -435,37 +1070,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5055ee834543003
 0.54002267573696139	91.669519392276172
 0.5500226757369614	92.770899930426353
 0.56002267573696141	92.61554434996026
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5175ee83454300375b1$yin$, $yin$time	frequency
-0.23295918367346938	216.70369581869926
-0.24295918367346939	190.92459420873425
-0.25295918367346937	183.27274371645046
-0.26295918367346938	181.7148229880776
-0.27295918367346939	180.48176275883
-0.28295918367346939	179.11084733733168
-0.2929591836734694	177.2944198713769
-0.30295918367346941	176.10290497917265
-0.31295918367346937	174.43164508614561
-0.32295918367346937	171.0477068939025
-0.33295918367346938	165.19253583363414
-0.34295918367346939	155.38518887289905
-0.3529591836734694	150.22705186984516
-0.44295918367346937	135.17122216088242
-0.45295918367346938	139.78788924899192
-0.46295918367346939	148.39627466422581
-0.4729591836734694	149.68512473262243
-0.48295918367346941	149.37795071352107
-0.49295918367346941	149.72209984008057
-0.50295918367346937	151.16924539928578
-0.51295918367346938	152.66363310776839
-0.52295918367346939	155.36840905114187
-0.53295918367346939	156.87925541575612
-0.5429591836734694	155.78394984279927
-0.55295918367346941	152.2633156957034
-0.56295918367346942	148.54106815455555
-0.57295918367346943	91.012033831910827
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5315ee83454300375b3$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da5315ee83454300375b3', 'time	frequency
 0.25441043083900217	315.42103886900048
 0.26441043083900218	310.320197286645
 0.27441043083900218	311.80170969811928
@@ -525,8 +1131,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5315ee834543003
 0.86441043083900215	176.34437303443102
 0.87441043083900216	179.44099656068744
 0.88441043083900217	180.96121283168586
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da54a5ee83454300375b5$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da54a5ee83454300375b5', 'time	frequency
 0.23196145124716552	233.53750574567263
 0.24196145124716553	228.31772516735325
 0.25196145124716551	223.98133413383312
@@ -578,8 +1184,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da54a5ee834543003
 0.89196145124716553	248.55652283192529
 0.90196145124716554	250.18898641760512
 0.91196145124716554	251.10298225792801
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5655ee83454300375b7$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da5655ee83454300375b7', 'time	frequency
 0.17196145124716553	223.49445245607916
 0.18196145124716553	218.37757870656907
 0.19196145124716554	210.27831803493481
@@ -629,8 +1235,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5655ee834543003
 0.83196145124716558	195.927302525409
 0.84196145124716559	198.03658875505187
 0.8519614512471656	207.19092643387506
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5805ee83454300375b9$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da5805ee83454300375b9', 'time	frequency
 0.15441043083900219	215.51197346832325
 0.1644104308390022	204.67589946600521
 0.17441043083900218	203.04171358575451
@@ -697,8 +1303,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5805ee834543003
 0.82441043083900223	229.6817982166952
 0.83441043083900224	234.69983205903637
 0.84441043083900225	240.99088904479515
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5a35ee83454300375bb$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da5a35ee83454300375bb', 'time	frequency
 0.36034013605442183	323.39272911353481
 0.37034013605442184	323.32916363001425
 0.3803401360544218	319.10341565359965
@@ -719,8 +1325,28 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5a35ee834543003
 0.55034013605442178	423.55682976991784
 0.56034013605442179	430.51955202264384
 0.5703401360544218	430.15890243806575
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5bc5ee83454300375bd$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f09a8cb5e372864dce98b', 'time	frequency
+0.31452380952380948	338.22033924774973
+0.32452380952380949	334.07809295948664
+0.3345238095238095	326.0870452374815
+0.34452380952380951	320.62067386774862
+0.35452380952380952	313.02346684118226
+0.36452380952380953	303.11747302461487
+0.37452380952380954	291.39789458574654
+0.38452380952380949	278.42453768992766
+0.3945238095238095	261.10183858526193
+0.40452380952380951	245.14362942309168
+0.41452380952380952	232.81996766823644
+0.42452380952380953	218.7590286584967
+0.43452380952380953	208.09598461651075
+0.44452380952380949	193.59153805245452
+0.4545238095238095	184.59610143600199
+0.46452380952380951	178.08514079277899
+0.47452380952380951	171.26715791491185
+0.48452380952380952	167.58891840816037
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da5bc5ee83454300375bd', 'time	frequency
 0.12378684807256232	226.18428874321015
 0.1337868480725623	215.01008607569679
 0.14378684807256231	214.83891936079934
@@ -768,8 +1394,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da5bc5ee834543003
 0.74378684807256223	248.17098270823413
 0.75378684807256224	244.24911456112252
 0.76378684807256225	220.14548127345455
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da7415ee83454300375bf$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da7415ee83454300375bf', 'time	frequency
 0.19156462585034015	223.81517962835082
 0.20156462585034013	229.02630610522812
 0.21156462585034014	234.27058742550847
@@ -810,8 +1436,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da7415ee834543003
 0.56156462585034017	255.18343663898557
 0.57156462585034018	262.0373527721149
 0.58156462585034019	265.64722709119252
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da7825ee83454300375c1$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da7825ee83454300375c1', 'time	frequency
 0.19045351473922903	319.59821319630515
 0.20045351473922901	323.24552658976268
 0.21045351473922902	327.75020394645594
@@ -843,8 +1469,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da7825ee834543003
 0.47045351473922903	129.39263955487669
 0.49045351473922905	375.92085832401341
 0.50045351473922894	380.92656334768805
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da79d5ee83454300375c3$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da79d5ee83454300375c3', 'time	frequency
 0.34122448979591841	206.66867651648749
 0.35122448979591842	198.86390812282235
 0.36122448979591842	196.46705605463276
@@ -888,8 +1514,30 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da79d5ee834543003
 0.9012244897959184	259.2219203407023
 0.91122448979591841	261.51009322834699
 0.92122448979591842	261.22021183618682
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da7b65ee83454300375c5$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f93736ec8ce2d841aac56', 'time	frequency
+0.19129251700680275	300.67360200047472
+0.20129251700680273	292.9817552473105
+0.21129251700680274	296.79662585461614
+0.22129251700680275	303.90698839606631
+0.23129251700680273	308.88835024374652
+0.24129251700680274	326.69108026114691
+0.25129251700680272	331.41611492694852
+0.26129251700680273	330.47226731208559
+0.27129251700680274	328.87771376705371
+0.28129251700680274	325.65040501529558
+0.29129251700680275	320.48755949605538
+0.30129251700680276	314.20540983872854
+0.31129251700680272	306.93525646996886
+0.32129251700680272	297.1078868474774
+0.33129251700680273	286.20007306070232
+0.34129251700680274	274.58523855803764
+0.35129251700680275	258.7749909803286
+0.36129251700680276	237.9524909299773
+0.37129251700680277	214.45482569171932
+0.38129251700680272	204.80712368126933
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da7b65ee83454300375c5', 'time	frequency
 0.21267573696145126	205.85829599722908
 0.22267573696145126	190.37065960926572
 0.23267573696145125	190.67621095826487
@@ -928,8 +1576,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da7b65ee834543003
 0.60267573696145116	161.87411298339029
 0.61267573696145117	160.53336639198179
 0.62267573696145118	159.23031944540114
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da7cd5ee83454300375c7$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2da7cd5ee83454300375c7', 'time	frequency
 0.14290249433106578	207.29484990371444
 0.15290249433106579	196.04828503241527
 0.16290249433106579	195.9458307563601
@@ -967,8 +1615,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2da7cd5ee834543003
 0.4829024943310658	266.58423040279666
 0.49290249433106581	272.72314552439332
 0.50290249433106571	277.13542161881207
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f92b46ec8ce2d841aac50$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f92b46ec8ce2d841aac50', 'time	frequency
 0.1435600907029479	299.74994382687271
 0.1535600907029479	299.04828634929413
 0.16356009070294791	293.99479859656793
@@ -1040,8 +1688,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f92b46ec8ce2d841a
 0.87356009070294782	267.61414343198084
 0.88356009070294783	265.74571803852672
 0.89356009070294784	260.51123751264731
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f92e66ec8ce2d841aac52$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f92e66ec8ce2d841aac52', 'time	frequency
 0.1435600907029479	299.74994382687271
 0.1535600907029479	299.04828634929413
 0.16356009070294791	293.99479859656793
@@ -1113,8 +1761,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f92e66ec8ce2d841a
 0.87356009070294782	267.61414343198084
 0.88356009070294783	265.74571803852672
 0.89356009070294784	260.51123751264731
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f935d6ec8ce2d841aac54$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f935d6ec8ce2d841aac54', 'time	frequency
 0.19098639455782315	263.85341884682282
 0.20098639455782313	265.4866272078097
 0.21098639455782314	265.66627717784564
@@ -1148,30 +1796,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f935d6ec8ce2d841a
 0.49098639455782317	261.05106719839966
 0.50098639455782312	262.92436791505219
 0.51098639455782313	264.90699920678105
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f93736ec8ce2d841aac56$yin$, $yin$time	frequency
-0.19129251700680275	300.67360200047472
-0.20129251700680273	292.9817552473105
-0.21129251700680274	296.79662585461614
-0.22129251700680275	303.90698839606631
-0.23129251700680273	308.88835024374652
-0.24129251700680274	326.69108026114691
-0.25129251700680272	331.41611492694852
-0.26129251700680273	330.47226731208559
-0.27129251700680274	328.87771376705371
-0.28129251700680274	325.65040501529558
-0.29129251700680275	320.48755949605538
-0.30129251700680276	314.20540983872854
-0.31129251700680272	306.93525646996886
-0.32129251700680272	297.1078868474774
-0.33129251700680273	286.20007306070232
-0.34129251700680274	274.58523855803764
-0.35129251700680275	258.7749909803286
-0.36129251700680276	237.9524909299773
-0.37129251700680277	214.45482569171932
-0.38129251700680272	204.80712368126933
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f93b76ec8ce2d841aac58$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f93b76ec8ce2d841aac58', 'time	frequency
 0.21069160997732428	331.66622075055477
 0.22069160997732429	329.51783314340685
 0.23069160997732427	330.081613731549
@@ -1212,8 +1838,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f93b76ec8ce2d841a
 0.73069160997732419	134.21288669342221
 0.74069160997732419	126.03659654043733
 0.7506916099773242	119.75863291683545
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f93fe6ec8ce2d841aac5a$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f93fe6ec8ce2d841aac5a', 'time	frequency
 0.34317460317460319	310.92466764641989
 0.3531746031746032	312.08721221954909
 0.36317460317460321	312.90042304198226
@@ -1240,8 +1866,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f93fe6ec8ce2d841a
 0.57317460317460323	97.225690700559326
 0.58317460317460323	97.011761902775348
 0.59317460317460324	77.335785673389793
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f942a6ec8ce2d841aac5c$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f942a6ec8ce2d841aac5c', 'time	frequency
 0.17317460317460318	354.04000649438842
 0.18317460317460318	347.71594148388726
 0.19317460317460319	340.10013243440142
@@ -1269,8 +1895,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f942a6ec8ce2d841a
 0.50317460317460316	110.75078241701861
 0.51317460317460317	88.820534396812988
 0.52317460317460318	88.716068567837226
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f94496ec8ce2d841aac5e$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f94496ec8ce2d841aac5e', 'time	frequency
 0.25256235827664397	289.07380670412596
 0.26256235827664398	295.13885003263664
 0.27256235827664399	310.64479872122598
@@ -1305,8 +1931,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f94496ec8ce2d841a
 0.56256235827664403	225.90086708599122
 0.57256235827664403	213.67216759773029
 0.58256235827664404	205.31813356537486
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f94676ec8ce2d841aac60$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f94676ec8ce2d841aac60', 'time	frequency
 0.21066893424036282	312.9493262937001
 0.22066893424036282	313.37731236390078
 0.23066893424036281	317.41169434650067
@@ -1324,8 +1950,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f94676ec8ce2d841a
 0.35066893424036283	181.46773006245695
 0.36066893424036284	173.69315262309806
 0.37066893424036285	164.73079995214448
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f94b66ec8ce2d841aac62$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f94b66ec8ce2d841aac62', 'time	frequency
 0.26317460317460317	207.3868285170318
 0.27317460317460318	209.35634425015451
 0.28317460317460319	206.70114172238175
@@ -1361,8 +1987,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f94b66ec8ce2d841a
 0.58317460317460323	180.16231164036768
 0.59317460317460324	181.73637551131873
 0.60317460317460314	180.26063885539008
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f94f76ec8ce2d841aac64$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e2f94f76ec8ce2d841aac64', 'time	frequency
 0.38380952380952382	150.02650132148244
 0.39380952380952383	147.78548691462566
 0.40380952380952384	146.76909872447158
@@ -1391,8 +2017,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e2f94f76ec8ce2d841a
 0.7338095238095238	141.54750145455654
 0.74380952380952381	125.282766256556
 0.75380952380952382	125.0130451176293
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e321f8db8e2713bb872c8ed$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e321f8db8e2713bb872c8ed', 'time	frequency
 0.46192743764172334	202.07011689795499
 0.47192743764172335	189.10945253036118
 0.48192743764172336	182.1574443192909
@@ -1422,8 +2048,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e321f8db8e2713bb872
 0.7219274376417234	271.70612871570671
 0.7319274376417233	281.83307621596509
 0.74192743764172331	297.89833425122555
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3220cbb8e2713bb872c8ef$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3220cbb8e2713bb872c8ef', 'time	frequency
 0.24253968253968253	288.04101793542122
 0.25253968253968251	286.37756599215243
 0.26253968253968252	284.46521473022858
@@ -1451,8 +2077,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3220cbb8e2713bb872
 0.48253968253968255	267.54217115503695
 0.49253968253968256	270.36152105383132
 0.50253968253968251	279.07850524632539
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3220ecb8e2713bb872c8f1$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3220ecb8e2713bb872c8f1', 'time	frequency
 0.19317460317460319	321.07050505272309
 0.20317460317460317	320.07505148102467
 0.21317460317460318	220.45350036758524
@@ -1487,8 +2113,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3220ecb8e2713bb872
 0.65317460317460319	207.61255995322745
 0.66317460317460319	207.03896262417044
 0.6731746031746032	211.14101807798482
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3221c4b8e2713bb872c8f3$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3221c4b8e2713bb872c8f3', 'time	frequency
 0.16317460317460319	203.47031760106435
 0.17317460317460318	205.98523224519261
 0.18317460317460318	200.95682377629205
@@ -1532,8 +2158,39 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3221c4b8e2713bb872
 0.56317460317460322	260.41746173880171
 0.57317460317460323	270.13652502978908
 0.58317460317460323	272.26734050159422
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3221deb8e2713bb872c8f5$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0549cb5e372864dce96f', 'time	frequency
+0.24396825396825397	342.67437149003257
+0.25396825396825395	335.05550282133595
+0.26396825396825396	333.65554098738937
+0.27396825396825397	332.22924611492374
+0.28396825396825398	327.68618324076141
+0.29396825396825399	318.73391117725515
+0.303968253968254	308.24540835170524
+0.31396825396825395	281.48481848107616
+0.32396825396825396	278.80705323100574
+0.33396825396825397	261.81507826480907
+0.34396825396825398	246.19284971693418
+0.35396825396825399	226.44821069023396
+0.363968253968254	205.25556304425038
+0.37396825396825401	202.0784783157435
+0.38396825396825396	189.23380977778262
+0.39396825396825397	185.90649282458853
+0.40396825396825398	174.65109718827551
+0.41396825396825399	163.44357816778924
+0.42396825396825399	163.59961064590482
+0.53396825396825398	163.87761351001453
+0.54396825396825399	156.51312512250399
+0.553968253968254	151.4775975983716
+0.56396825396825401	145.19639701954068
+0.57396825396825402	143.11250188157459
+0.58396825396825403	134.5137575328707
+0.59396825396825403	128.18403006702803
+0.60396825396825393	119.90571778679339
+0.61396825396825394	119.4147520737437
+0.62396825396825395	113.36785575505492
+');
+INSERT INTO public.nativerecordings VALUES ('5e3221deb8e2713bb872c8f5', 'time	frequency
 0.20442176870748296	373.81900639141139
 0.21442176870748297	355.96710227988308
 0.22442176870748298	352.39674503661757
@@ -1567,8 +2224,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3221deb8e2713bb872
 0.57442176870748296	124.55916688578625
 0.58442176870748297	95.876889006885946
 0.59442176870748298	96.969897396537533
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3221f7b8e2713bb872c8f7$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3221f7b8e2713bb872c8f7', 'time	frequency
 0.33317460317460318	272.14740890174818
 0.34317460317460319	272.1527286946415
 0.3531746031746032	274.1419962240455
@@ -1598,8 +2255,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3221f7b8e2713bb872
 0.59317460317460324	283.24578574327774
 0.60317460317460314	292.53985733812749
 0.61317460317460315	297.37506607982522
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322216b8e2713bb872c8f9$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322216b8e2713bb872c8f9', 'time	frequency
 0.20068027210884354	309.83358222160791
 0.21068027210884355	308.32837161980012
 0.22068027210884356	304.10297650250777
@@ -1646,8 +2303,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322216b8e2713bb872
 0.74068027210884346	268.91739998254457
 0.75068027210884347	265.31180572117523
 0.76068027210884348	262.68951960376063
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322230b8e2713bb872c8fb$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322230b8e2713bb872c8fb', 'time	frequency
 0.24256235827664399	191.14829199013388
 0.25256235827664397	190.33911984279058
 0.26256235827664398	188.61042662061271
@@ -1688,8 +2345,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322230b8e2713bb872
 0.69256235827664403	159.5097966129953
 0.70256235827664404	155.69932112176465
 0.71256235827664405	155.65252301432108
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322244b8e2713bb872c8fd$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322244b8e2713bb872c8fd', 'time	frequency
 0.11317460317460318	219.6851961529581
 0.12317460317460319	206.04469617956937
 0.13317460317460317	193.60312483146066
@@ -1723,8 +2380,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322244b8e2713bb872
 0.50317460317460316	156.34506143840431
 0.52317460317460318	410.29473183368827
 0.53317460317460319	424.39645133074691
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322265b8e2713bb872c8ff$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322265b8e2713bb872c8ff', 'time	frequency
 0.26319727891156464	236.2073274458368
 0.27319727891156464	220.45708872846055
 0.28319727891156465	209.23358007990825
@@ -1785,8 +2442,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322265b8e2713bb872
 0.8331972789115647	210.79291308897461
 0.84319727891156471	219.72422953336974
 0.85319727891156472	229.74907645735294
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322374b8e2713bb872c901$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322374b8e2713bb872c901', 'time	frequency
 0.12442176870748298	192.70981376251268
 0.13442176870748296	197.10505951272677
 0.14442176870748297	175.3664826899635
@@ -1825,8 +2482,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322374b8e2713bb872
 0.47442176870748298	267.63193665380561
 0.48442176870748299	259.16401927429769
 0.494421768707483	260.39060789799896
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3223a5b8e2713bb872c903$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3223a5b8e2713bb872c903', 'time	frequency
 0.34452380952380951	276.02799647836792
 0.35452380952380952	276.37600048487673
 0.36452380952380953	275.73858425902313
@@ -1859,8 +2516,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3223a5b8e2713bb872
 0.63452380952380949	258.87455281780416
 0.6445238095238095	262.76248004533113
 0.65452380952380951	265.70622565197004
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3223c3b8e2713bb872c905$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3223c3b8e2713bb872c905', 'time	frequency
 0.28005668934240363	185.48876756247526
 0.29005668934240364	185.69584597189393
 0.30005668934240365	184.59419589987775
@@ -1897,8 +2554,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3223c3b8e2713bb872
 0.61005668934240354	169.90435099873514
 0.62005668934240354	168.90381223985025
 0.63005668934240355	160.47202862983619
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3223e9b8e2713bb872c907$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3223e9b8e2713bb872c907', 'time	frequency
 0.28005668934240363	451.23589780568301
 0.29005668934240364	447.99005305347146
 0.37005668934240366	198.03776145510625
@@ -1932,8 +2589,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3223e9b8e2713bb872
 0.69005668934240361	166.92902553957509
 0.70005668934240362	161.8069444929838
 0.71005668934240362	144.86122412386416
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e32240db8e2713bb872c909$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e32240db8e2713bb872c909', 'time	frequency
 0.22221088435374153	311.76931995547824
 0.23221088435374151	310.41229667070695
 0.24221088435374152	315.40825001745117
@@ -1972,8 +2629,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e32240db8e2713bb872
 0.66221088435374154	388.57490393105695
 0.67221088435374154	384.74761812037963
 0.68221088435374155	384.34811485787395
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322425b8e2713bb872c90b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322425b8e2713bb872c90b', 'time	frequency
 0.18219954648526079	219.47450241265165
 0.1921995464852608	205.45623445631489
 0.20219954648526078	199.39851676591334
@@ -2004,8 +2661,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322425b8e2713bb872
 0.58219954648526084	169.59946256010602
 0.59219954648526085	164.91028471861199
 0.60219954648526075	172.72176240218508
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322444b8e2713bb872c90d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322444b8e2713bb872c90d', 'time	frequency
 0.193140589569161	297.04543949875097
 0.20314058956916098	299.14824607750484
 0.21314058956916099	298.03335757073205
@@ -2046,8 +2703,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322444b8e2713bb872
 0.56314058956916102	131.79723712497946
 0.57314058956916103	131.09351293386325
 0.58314058956916104	117.75289198639669
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3224deb8e2713bb872c90f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3224deb8e2713bb872c90f', 'time	frequency
 0.14159863945578233	202.54676042687339
 0.15159863945578234	200.32110121038056
 0.16159863945578234	190.15765081402466
@@ -2108,8 +2765,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3224deb8e2713bb872
 0.71159863945578239	278.21046383179089
 0.7215986394557824	266.55886581549868
 0.87159863945578231	82.662421756240491
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322557b8e2713bb872c911$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322557b8e2713bb872c911', 'time	frequency
 0.29345804988662127	346.51334612066563
 0.30345804988662128	335.28745088892998
 0.31345804988662124	329.42025781438593
@@ -2150,8 +2807,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322557b8e2713bb872
 0.79345804988662127	104.79277717757209
 0.80345804988662128	93.432764787250974
 0.81345804988662129	77.531415463119757
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322573b8e2713bb872c913$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322573b8e2713bb872c913', 'time	frequency
 0.35221088435374154	228.7841890488809
 0.36221088435374155	204.88098942673616
 0.37221088435374156	198.10656355742671
@@ -2185,8 +2842,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322573b8e2713bb872
 0.65221088435374153	230.95892514903312
 0.66221088435374154	244.19957440788963
 0.67221088435374154	248.80741780550881
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322589b8e2713bb872c915$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322589b8e2713bb872c915', 'time	frequency
 0.30252834467120182	339.41719100030286
 0.31252834467120177	345.27078034373943
 0.32252834467120178	348.08991958897388
@@ -2228,8 +2885,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322589b8e2713bb872
 0.77252834467120179	75.997048195708018
 0.7825283446712018	75.888747376242932
 0.79252834467120181	76.778742655667656
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e32259db8e2713bb872c917$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e32259db8e2713bb872c917', 'time	frequency
 0.26001133786848074	344.27336037554585
 0.27001133786848075	345.07321296687684
 0.28001133786848076	345.84572322277245
@@ -2258,8 +2915,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e32259db8e2713bb872
 0.52001133786848075	395.24601343564456
 0.53001133786848076	409.62922986564229
 0.54001133786848077	407.6798551642994
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3225b7b8e2713bb872c919$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3225b7b8e2713bb872c919', 'time	frequency
 0.31157596371882085	321.63122054260521
 0.32157596371882086	328.29719305943172
 0.33157596371882087	332.50139289218328
@@ -2306,8 +2963,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3225b7b8e2713bb872
 0.87157596371882085	387.04000629475382
 0.88157596371882085	402.9784047608523
 0.89157596371882086	401.77820310287041
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3225d2b8e2713bb872c91b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3225d2b8e2713bb872c91b', 'time	frequency
 0.27251700680272106	262.95132287664023
 0.28251700680272107	261.82500952905428
 0.29251700680272108	276.19064745099729
@@ -2352,8 +3009,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3225d2b8e2713bb872
 0.87251700680272104	263.18149094283228
 0.88251700680272105	257.05154259727891
 0.89251700680272106	241.398202030622
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3225f1b8e2713bb872c91d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3225f1b8e2713bb872c91d', 'time	frequency
 0.28158730158730161	240.83327339281985
 0.29158730158730162	254.98663293021238
 0.30158730158730163	262.40837664747988
@@ -2415,8 +3072,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3225f1b8e2713bb872
 0.86158730158730157	164.03502502363852
 0.87158730158730158	162.87830248223915
 0.88158730158730159	162.26457570695146
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322608b8e2713bb872c91f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322608b8e2713bb872c91f', 'time	frequency
 0.29219954648526081	278.049699299964
 0.30219954648526082	279.00147089303442
 0.31219954648526077	277.79756326402628
@@ -2446,8 +3103,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322608b8e2713bb872
 0.55219954648526082	260.57876183598825
 0.56219954648526083	263.26466845947613
 0.57219954648526083	267.36218831574598
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322628b8e2713bb872c921$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322628b8e2713bb872c921', 'time	frequency
 0.28283446712018134	358.89143474542266
 0.29283446712018135	338.88660005465346
 0.30283446712018136	335.90992421062504
@@ -2503,8 +3160,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322628b8e2713bb872
 1.0428344671201812	247.16330210178026
 1.0528344671201812	254.19173733196126
 1.0628344671201813	261.7058438990789
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322648b8e2713bb872c923$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e322648b8e2713bb872c923', 'time	frequency
 0.36251700680272109	238.97516604574153
 0.3725170068027211	243.72219052156203
 0.38251700680272105	248.95610025441962
@@ -2548,8 +3205,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e322648b8e2713bb872
 0.89251700680272106	299.6122363263072
 0.90251700680272107	307.55247004414343
 0.91251700680272108	300.85255030830717
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3b4f18136b0a2660679bc1$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3b4f18136b0a2660679bc1', 'time	frequency
 0.36251700680272109	238.97516604574153
 0.3725170068027211	243.72219052156203
 0.38251700680272105	248.95610025441962
@@ -2593,8 +3250,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3b4f18136b0a266067
 0.89251700680272106	299.6122363263072
 0.90251700680272107	307.55247004414343
 0.91251700680272108	300.85255030830717
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3b4fbb136b0a2660679bc4$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3b4fbb136b0a2660679bc4', 'time	frequency
 0.36251700680272109	238.97516604574153
 0.3725170068027211	243.72219052156203
 0.38251700680272105	248.95610025441962
@@ -2638,8 +3295,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3b4fbb136b0a266067
 0.89251700680272106	299.6122363263072
 0.90251700680272107	307.55247004414343
 0.91251700680272108	300.85255030830717
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f011acb5e372864dce945$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f011acb5e372864dce945', 'time	frequency
 0.062392290249433116	252.75236820654206
 0.072392290249433125	253.96033620058665
 0.08239229024943312	257.51510761734579
@@ -2695,8 +3352,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f011acb5e372864dc
 0.65239229024943313	113.04287435516812
 0.66239229024943314	114.72608983487795
 0.67239229024943314	91.390837534504584
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0167cb5e372864dce947$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0167cb5e372864dce947', 'time	frequency
 0.22242630385487527	211.30939670856054
 0.23242630385487525	211.35486244578317
 0.24242630385487526	209.08030654831887
@@ -2739,8 +3396,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0167cb5e372864dc
 0.71242630385487526	134.07991684058254
 0.72242630385487527	123.85086466774672
 0.73242630385487517	100.17910997118562
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f02e0cb5e372864dce949$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f02e0cb5e372864dce949', 'time	frequency
 0.093287981859410452	269.68659489842912
 0.10328798185941045	272.42839896069631
 0.11328798185941044	279.68282726133128
@@ -2764,8 +3421,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f02e0cb5e372864dc
 0.29328798185941046	176.61167800723825
 0.30328798185941047	170.01607563970757
 0.31328798185941042	159.05519074499131
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f030bcb5e372864dce94b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f030bcb5e372864dce94b', 'time	frequency
 0.36465986394557826	184.98633917599793
 0.37465986394557826	185.8826737198311
 0.38465986394557822	182.04330103514798
@@ -2798,8 +3455,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f030bcb5e372864dc
 0.65465986394557818	254.36340551428461
 0.66465986394557819	239.12904846426127
 0.74465986394557815	75.794696412086296
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f031fcb5e372864dce94d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f031fcb5e372864dce94d', 'time	frequency
 0.30001133786848072	300.69654544085103
 0.31001133786848067	301.4375117110564
 0.32001133786848068	302.63965074544478
@@ -2817,8 +3474,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f031fcb5e372864dc
 0.44001133786848068	171.12833602065601
 0.45001133786848069	163.31115102135436
 0.4600113378684807	155.93687833098127
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f033dcb5e372864dce94f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f033dcb5e372864dce94f', 'time	frequency
 0.27363945578231297	301.05841344467575
 0.28363945578231298	290.21323401460114
 0.29363945578231299	292.10471295638126
@@ -2864,8 +3521,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f033dcb5e372864dc
 0.87363945578231295	259.81031413308096
 0.88363945578231295	268.42224188479901
 0.89363945578231296	279.2617847381224
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0357cb5e372864dce951$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0357cb5e372864dce951', 'time	frequency
 0.27087301587301582	307.42997544005055
 0.28087301587301583	308.62052284040158
 0.29087301587301584	308.08696163743747
@@ -2907,8 +3564,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0357cb5e372864dc
 0.93087301587301585	148.48413719350302
 0.94087301587301586	140.57382384899839
 0.95087301587301587	129.99330110915662
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f036acb5e372864dce953$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f036acb5e372864dce953', 'time	frequency
 0.32224489795918365	280.18424280364229
 0.33224489795918366	279.39500592025058
 0.34224489795918367	280.58106501531313
@@ -2939,8 +3596,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f036acb5e372864dc
 0.59224489795918367	282.07109826633325
 0.60224489795918357	296.5583907815261
 0.61224489795918358	294.06299981766313
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0384cb5e372864dce955$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0384cb5e372864dce955', 'time	frequency
 0.29294784580498867	333.17550529987074
 0.30294784580498868	332.75150429776562
 0.31294784580498863	333.67251820854995
@@ -2987,8 +3644,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0384cb5e372864dc
 0.72294784580498872	146.49653963227277
 0.73294784580498862	128.02072148173053
 0.74294784580498863	97.804627953822987
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0399cb5e372864dce957$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0399cb5e372864dce957', 'time	frequency
 0.38397959183673469	303.99331735139532
 0.3939795918367347	303.53157570373349
 0.40397959183673471	307.48667401093417
@@ -3017,8 +3674,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0399cb5e372864dc
 0.63397959183673469	308.73829207234138
 0.6439795918367347	319.18758282872511
 0.65397959183673471	335.13022957971759
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f03b4cb5e372864dce959$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f03b4cb5e372864dce959', 'time	frequency
 0.13328798185941043	299.95391951514989
 0.14328798185941044	301.40392756589506
 0.15328798185941045	308.71853454798628
@@ -3051,8 +3708,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f03b4cb5e372864dc
 0.42328798185941047	131.4058845505177
 0.43328798185941048	97.928189872652851
 0.44328798185941043	97.112861591563984
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f03cbcb5e372864dce95b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f03cbcb5e372864dce95b', 'time	frequency
 0.19191609977324262	319.09184490165859
 0.2019160997732426	309.40080239765791
 0.21191609977324261	307.9415987102314
@@ -3112,8 +3769,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f03cbcb5e372864dc
 0.75191609977324259	209.91816095747384
 0.76191609977324259	219.59164633498341
 0.7719160997732426	230.38780989933676
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f03ddcb5e372864dce95d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f03ddcb5e372864dce95d', 'time	frequency
 0.21121315192743761	208.62496578526253
 0.22121315192743762	195.29445900475815
 0.2312131519274376	187.66373830686638
@@ -3158,8 +3815,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f03ddcb5e372864dc
 0.62121315192743753	266.01779777523637
 0.63121315192743754	265.36946645668866
 0.64121315192743755	260.8054976834751
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f03f0cb5e372864dce95f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f03f0cb5e372864dce95f', 'time	frequency
 0.1810430839002268	287.10153708794491
 0.19104308390022681	283.1351786660087
 0.20104308390022679	284.12566206440221
@@ -3198,8 +3855,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f03f0cb5e372864dc
 0.53104308390022681	286.09056831785898
 0.54104308390022682	288.17248265713016
 0.55104308390022683	284.21650733394307
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f040ecb5e372864dce961$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f040ecb5e372864dce961', 'time	frequency
 0.19104308390022681	329.92098998118524
 0.20104308390022679	327.90479642367853
 0.2110430839002268	324.4246812444423
@@ -3226,8 +3883,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f040ecb5e372864dc
 0.42104308390022682	119.60431101529316
 0.43104308390022683	100.9513733561223
 0.44104308390022678	77.310848664752442
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0430cb5e372864dce963$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0430cb5e372864dce963', 'time	frequency
 0.35069160997732429	193.34403271199162
 0.3606916099773243	191.32714500746422
 0.37069160997732431	188.66512023715859
@@ -3265,8 +3922,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0430cb5e372864dc
 0.77069160997732422	253.17224755356685
 0.78069160997732423	260.07800443427806
 0.79069160997732424	271.07088670411969
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0456cb5e372864dce965$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0456cb5e372864dce965', 'time	frequency
 0.2927777777777778	341.93199595689924
 0.30277777777777781	338.73299490489961
 0.31277777777777777	338.18348828609635
@@ -3289,8 +3946,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0456cb5e372864dc
 0.48277777777777781	144.19746353708831
 0.49277777777777781	138.68295266066505
 0.50277777777777777	139.61993292961745
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f04a3cb5e372864dce967$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f04a3cb5e372864dce967', 'time	frequency
 0.38397959183673469	289.04893253507487
 0.3939795918367347	285.43533098908557
 0.40397959183673471	285.52097501489072
@@ -3313,8 +3970,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f04a3cb5e372864dc
 0.57397959183673475	277.47279404642592
 0.58397959183673476	274.85332396702029
 0.59397959183673477	275.42883643066432
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f04bbcb5e372864dce969$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f04bbcb5e372864dce969', 'time	frequency
 0.16379818594104306	334.59470834401304
 0.17379818594104304	335.45105404973151
 0.18379818594104305	334.87627316877143
@@ -3335,8 +3992,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f04bbcb5e372864dc
 0.33379818594104305	179.81713002499626
 0.34379818594104306	165.88068086190924
 0.35379818594104306	166.04886254740347
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f04fbcb5e372864dce96b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f04fbcb5e372864dce96b', 'time	frequency
 0.18122448979591835	240.24480604573532
 0.19122448979591836	231.98239068862853
 0.20122448979591834	229.2379839194916
@@ -3384,8 +4041,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f04fbcb5e372864dc
 0.62122448979591827	172.09812792757481
 0.63122448979591828	159.73073727506062
 0.64122448979591828	140.71047349597333
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0527cb5e372864dce96d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0527cb5e372864dce96d', 'time	frequency
 0.25467120181405895	343.16757294063422
 0.26467120181405895	349.15527054523221
 0.27467120181405896	350.43072822874257
@@ -3416,39 +4073,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0527cb5e372864dc
 0.67467120181405893	154.67628925285223
 0.68467120181405894	153.74650533446626
 0.69467120181405895	142.16518031884721
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0549cb5e372864dce96f$yin$, $yin$time	frequency
-0.24396825396825397	342.67437149003257
-0.25396825396825395	335.05550282133595
-0.26396825396825396	333.65554098738937
-0.27396825396825397	332.22924611492374
-0.28396825396825398	327.68618324076141
-0.29396825396825399	318.73391117725515
-0.303968253968254	308.24540835170524
-0.31396825396825395	281.48481848107616
-0.32396825396825396	278.80705323100574
-0.33396825396825397	261.81507826480907
-0.34396825396825398	246.19284971693418
-0.35396825396825399	226.44821069023396
-0.363968253968254	205.25556304425038
-0.37396825396825401	202.0784783157435
-0.38396825396825396	189.23380977778262
-0.39396825396825397	185.90649282458853
-0.40396825396825398	174.65109718827551
-0.41396825396825399	163.44357816778924
-0.42396825396825399	163.59961064590482
-0.53396825396825398	163.87761351001453
-0.54396825396825399	156.51312512250399
-0.553968253968254	151.4775975983716
-0.56396825396825401	145.19639701954068
-0.57396825396825402	143.11250188157459
-0.58396825396825403	134.5137575328707
-0.59396825396825403	128.18403006702803
-0.60396825396825393	119.90571778679339
-0.61396825396825394	119.4147520737437
-0.62396825396825395	113.36785575505492
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0569cb5e372864dce971$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0569cb5e372864dce971', 'time	frequency
 0.31414965986394555	217.01135064970504
 0.32414965986394556	205.08300507369668
 0.33414965986394557	193.98821973363766
@@ -3480,8 +4106,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0569cb5e372864dc
 0.79414965986394559	234.31645697947909
 0.8041496598639456	235.7675874089125
 0.81414965986394561	235.24716229170991
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0584cb5e372864dce973$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0584cb5e372864dce973', 'time	frequency
 0.30053287981859417	322.57979419905905
 0.31053287981859412	320.37668905715213
 0.32053287981859413	318.06192926238992
@@ -3490,8 +4116,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0584cb5e372864dc
 0.35053287981859416	306.38359968714195
 0.36053287981859417	295.7135083798608
 0.37053287981859417	280.37631750547769
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f05f5cb5e372864dce975$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f05f5cb5e372864dce975', 'time	frequency
 0.26465986394557822	199.63811026998587
 0.27465986394557823	192.62924041397468
 0.28465986394557824	185.77419104179364
@@ -3525,8 +4151,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f05f5cb5e372864dc
 0.74465986394557815	162.63948422845382
 0.75465986394557816	152.96273499194402
 0.76465986394557817	153.03761403500894
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f060bcb5e372864dce977$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f060bcb5e372864dce977', 'time	frequency
 0.15242630385487527	492.48917844152055
 0.16242630385487528	494.97031757393859
 0.26242630385487525	234.71996566652726
@@ -3559,8 +4185,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f060bcb5e372864dc
 0.74242630385487518	221.64777276394915
 0.75242630385487519	212.80879725129495
 0.7624263038548752	200.25077516552088
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f062ccb5e372864dce979$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f062ccb5e372864dce979', 'time	frequency
 0.17173469387755105	215.21759692943269
 0.18173469387755106	201.70511800132238
 0.19173469387755107	195.64283484600944
@@ -3608,8 +4234,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f062ccb5e372864dc
 0.66173469387755102	229.52300612538926
 0.67173469387755103	227.85394931096189
 0.68173469387755103	230.23397878140773
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0642cb5e372864dce97b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0642cb5e372864dce97b', 'time	frequency
 0.1800113378684807	210.69329974666573
 0.19001133786848071	209.39245373957408
 0.20001133786848069	203.70059696302405
@@ -3640,8 +4266,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0642cb5e372864dc
 0.52001133786848064	173.5749013780173
 0.53001133786848065	174.04516584604733
 0.54001133786848066	173.15827801593534
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f066acb5e372864dce97d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f066acb5e372864dce97d', 'time	frequency
 0.17379818594104304	330.99317568813188
 0.18379818594104305	322.28816872096678
 0.19379818594104306	314.23210411368166
@@ -3667,8 +4293,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f066acb5e372864dc
 0.39379818594104304	230.31981019192341
 0.40379818594104305	230.15322355983488
 0.41379818594104306	224.4212988106282
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f088acb5e372864dce97f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f088acb5e372864dce97f', 'time	frequency
 0.14039682539682535	216.78180393941645
 0.15039682539682536	209.21322318114179
 0.16039682539682537	210.06326251167641
@@ -3693,8 +4319,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f088acb5e372864dc
 0.63039682539682529	198.49673289713073
 0.6403968253968253	191.74751561000625
 0.65039682539682531	184.96677835501751
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f08aacb5e372864dce981$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f08aacb5e372864dce981', 'time	frequency
 0.22328798185941046	313.77669618002045
 0.23328798185941044	308.72637350499525
 0.24328798185941045	309.80003492668374
@@ -3719,8 +4345,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f08aacb5e372864dc
 0.43328798185941048	132.24083937348752
 0.44328798185941043	125.85476261537896
 0.45328798185941044	127.60914324164061
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f08cbcb5e372864dce983$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f08cbcb5e372864dce983', 'time	frequency
 0.21242630385487526	335.96373210433001
 0.22242630385487527	335.41212051405478
 0.23242630385487525	335.14858724798
@@ -3761,8 +4387,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f08cbcb5e372864dc
 0.66242630385487522	146.07481997071537
 0.67242630385487523	144.97727439905219
 0.68242630385487524	134.2514813770978
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f08e1cb5e372864dce985$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f08e1cb5e372864dce985', 'time	frequency
 0.22053287981859415	322.07695263798871
 0.23053287981859413	322.26065921121034
 0.24053287981859414	321.35896669677203
@@ -3782,8 +4408,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f08e1cb5e372864dc
 0.38053287981859413	171.96219343424551
 0.39053287981859414	162.5018404406315
 0.40053287981859415	148.01495558924543
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0908cb5e372864dce987$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0908cb5e372864dce987', 'time	frequency
 0.2742517006802721	357.70691845991257
 0.28425170068027211	350.51291763919932
 0.29425170068027212	349.19937186973584
@@ -3815,8 +4441,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0908cb5e372864dc
 0.61425170068027202	248.45867643386191
 0.62425170068027203	238.42550144275677
 0.63425170068027203	231.12982937672737
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f094ccb5e372864dce989$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f094ccb5e372864dce989', 'time	frequency
 0.32128117913832199	548.58259370967448
 0.331281179138322	540.00053172624621
 0.34128117913832201	540.86675308506051
@@ -3839,28 +4465,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f094ccb5e372864dc
 0.52128117913832195	155.32559455515786
 0.57128117913832199	88.166051026419666
 0.581281179138322	79.233598383344315
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f09a8cb5e372864dce98b$yin$, $yin$time	frequency
-0.31452380952380948	338.22033924774973
-0.32452380952380949	334.07809295948664
-0.3345238095238095	326.0870452374815
-0.34452380952380951	320.62067386774862
-0.35452380952380952	313.02346684118226
-0.36452380952380953	303.11747302461487
-0.37452380952380954	291.39789458574654
-0.38452380952380949	278.42453768992766
-0.3945238095238095	261.10183858526193
-0.40452380952380951	245.14362942309168
-0.41452380952380952	232.81996766823644
-0.42452380952380953	218.7590286584967
-0.43452380952380953	208.09598461651075
-0.44452380952380949	193.59153805245452
-0.4545238095238095	184.59610143600199
-0.46452380952380951	178.08514079277899
-0.47452380952380951	171.26715791491185
-0.48452380952380952	167.58891840816037
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f09becb5e372864dce98d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f09becb5e372864dce98d', 'time	frequency
 0.30249433106575963	285.18082844627469
 0.31249433106575958	284.64732436731407
 0.32249433106575959	287.542888576839
@@ -3908,8 +4514,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f09becb5e372864dc
 0.85249433106575967	237.9278317964154
 0.86249433106575957	243.88453372397461
 0.87249433106575958	249.19024295628861
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f09dacb5e372864dce98f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f09dacb5e372864dce98f', 'time	frequency
 0.3310090702947846	204.95730541308103
 0.34100907029478461	206.05063030851599
 0.35100907029478462	192.99166153126487
@@ -3941,8 +4547,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f09dacb5e372864dc
 0.68100907029478464	242.17925362838133
 0.69100907029478464	246.42763741709157
 0.70100907029478465	243.3180771676063
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f09eccb5e372864dce991$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f09eccb5e372864dce991', 'time	frequency
 0.17216553287981859	210.83885342828924
 0.1821655328798186	202.35432783994275
 0.19216553287981861	197.0272383364599
@@ -3982,8 +4588,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f09eccb5e372864dc
 0.5321655328798186	265.79680478480049
 0.54216553287981861	274.33857757151458
 0.55216553287981862	284.32261297657368
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a03cb5e372864dce993$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0a03cb5e372864dce993', 'time	frequency
 0.12276643990929706	221.85982895116246
 0.13276643990929704	211.74078592149726
 0.14276643990929705	211.07070204008843
@@ -4036,8 +4642,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a03cb5e372864dc
 0.71276643990929711	254.65122258454275
 0.72276643990929712	259.29443906954003
 0.73276643990929702	257.68561963304995
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a1acb5e372864dce995$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0a1acb5e372864dce995', 'time	frequency
 0.14365079365079364	222.57316718650162
 0.15365079365079365	206.32400697246507
 0.16365079365079366	208.62996715328276
@@ -4082,8 +4688,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a1acb5e372864dc
 0.68365079365079362	134.97519057460738
 0.69365079365079363	131.80851452172976
 0.70365079365079364	133.36948758610114
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a42cb5e372864dce997$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0a42cb5e372864dce997', 'time	frequency
 0.16425170068027212	326.18960477344496
 0.1742517006802721	324.58815496604672
 0.18425170068027211	334.26677012990257
@@ -4127,8 +4733,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a42cb5e372864dc
 0.75425170068027203	135.34363742048478
 0.76425170068027204	120.44458283762789
 0.77425170068027205	79.3688865825428
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a62cb5e372864dce999$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0a62cb5e372864dce999', 'time	frequency
 0.24013605442176869	229.94768321668559
 0.25013605442176867	256.25670156283468
 0.26013605442176868	269.77615153060987
@@ -4174,8 +4780,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a62cb5e372864dc
 0.6601360544217687	126.69791090877365
 0.67013605442176871	125.67119533016984
 0.68013605442176872	123.54654910042318
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a8acb5e372864dce99b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0a8acb5e372864dce99b', 'time	frequency
 0.38012471655328794	204.88708377863421
 0.39012471655328795	197.21374515485991
 0.40012471655328796	195.47594639800775
@@ -4206,8 +4812,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0a8acb5e372864dc
 0.65012471655328796	233.97780075998685
 0.66012471655328797	237.53980578382439
 0.67012471655328798	240.740446504478
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0aa3cb5e372864dce99d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0aa3cb5e372864dce99d', 'time	frequency
 0.30160997732426309	219.73275567490253
 0.31160997732426304	218.75120086868026
 0.32160997732426305	214.49598583753036
@@ -4255,8 +4861,39 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0aa3cb5e372864dc
 0.85160997732426313	225.53939657864638
 0.86160997732426303	236.75247705123408
 0.87160997732426304	256.15377573496772
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0acecb5e372864dce99f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b33079cf8732c54a77c61', 'time	frequency
+0.35386621315192746	199.95369770213824
+0.36386621315192746	200.91623226636904
+0.37386621315192747	199.09502015957437
+0.38386621315192743	195.07952824010448
+0.39386621315192744	189.45241209461139
+0.40386621315192744	183.98047332828284
+0.41386621315192745	172.99234153575179
+0.42386621315192746	168.43718712620341
+0.43386621315192747	167.8643384908203
+0.44386621315192742	168.47131232894742
+0.45386621315192743	168.65726212791051
+0.46386621315192744	168.6453439826866
+0.47386621315192745	168.25513592266853
+0.48386621315192746	169.74164660156629
+0.49386621315192747	170.93467803568637
+0.50386621315192737	172.11155382245613
+0.51386621315192738	173.97913051912596
+0.52386621315192738	175.56374477597228
+0.53386621315192739	177.28280930653295
+0.5438662131519274	178.61253155672776
+0.55386621315192741	182.53742994291622
+0.56386621315192742	191.21377869757032
+0.57386621315192743	199.14825268351962
+0.58386621315192744	207.90435115040069
+0.59386621315192745	229.88575071775082
+0.60386621315192734	243.54155281017339
+0.61386621315192735	252.61691057985431
+0.62386621315192736	263.48454049333435
+0.63386621315192737	280.2779612550234
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0acecb5e372864dce99f', 'time	frequency
 0.26162131519274379	308.86247362751101
 0.2716213151927438	303.79989274375174
 0.2816213151927438	329.42710767450546
@@ -4293,8 +4930,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0acecb5e372864dc
 0.75162131519274378	132.97704532523318
 0.76162131519274379	129.68174034672916
 0.7716213151927438	132.16416146261628
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0af2cb5e372864dce9a1$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e3f0af2cb5e372864dce9a1', 'time	frequency
 0.36337868480725627	235.27975874184094
 0.37337868480725628	240.80156614328766
 0.38337868480725623	239.78402083461214
@@ -4336,8 +4973,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e3f0af2cb5e372864dc
 0.74337868480725622	248.29247661947849
 0.75337868480725623	232.37256385590933
 0.76337868480725624	217.66223736702605
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b327b9cf8732c54a77c5b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b327b9cf8732c54a77c5b', 'time	frequency
 0.38312925170068035	326.49328665515509
 0.39312925170068036	327.42136717054922
 0.40312925170068037	327.98433472740987
@@ -4387,8 +5024,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b327b9cf8732c54a7
 0.84312925170068043	137.40156072923153
 0.85312925170068044	130.46358062054387
 0.86312925170068033	130.2729827599816
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b329a9cf8732c54a77c5d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b329a9cf8732c54a77c5d', 'time	frequency
 0.28377551020408165	223.41674020595786
 0.29377551020408166	219.74934404741711
 0.30377551020408167	210.71213248995693
@@ -4432,8 +5069,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b329a9cf8732c54a7
 1.0037755102040815	219.31798939621885
 1.0137755102040815	224.63433009462497
 1.0237755102040815	236.36387101010504
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b32df9cf8732c54a77c5f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b32df9cf8732c54a77c5f', 'time	frequency
 0.58282312925170066	75.465275570777806
 0.59282312925170066	86.819873907944938
 0.60282312925170056	99.158296613831951
@@ -4446,39 +5083,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b32df9cf8732c54a7
 0.70282312925170065	157.73113373216998
 0.71282312925170066	157.88499742984976
 0.72282312925170067	156.33911401118968
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33079cf8732c54a77c61$yin$, $yin$time	frequency
-0.35386621315192746	199.95369770213824
-0.36386621315192746	200.91623226636904
-0.37386621315192747	199.09502015957437
-0.38386621315192743	195.07952824010448
-0.39386621315192744	189.45241209461139
-0.40386621315192744	183.98047332828284
-0.41386621315192745	172.99234153575179
-0.42386621315192746	168.43718712620341
-0.43386621315192747	167.8643384908203
-0.44386621315192742	168.47131232894742
-0.45386621315192743	168.65726212791051
-0.46386621315192744	168.6453439826866
-0.47386621315192745	168.25513592266853
-0.48386621315192746	169.74164660156629
-0.49386621315192747	170.93467803568637
-0.50386621315192737	172.11155382245613
-0.51386621315192738	173.97913051912596
-0.52386621315192738	175.56374477597228
-0.53386621315192739	177.28280930653295
-0.5438662131519274	178.61253155672776
-0.55386621315192741	182.53742994291622
-0.56386621315192742	191.21377869757032
-0.57386621315192743	199.14825268351962
-0.58386621315192744	207.90435115040069
-0.59386621315192745	229.88575071775082
-0.60386621315192734	243.54155281017339
-0.61386621315192735	252.61691057985431
-0.62386621315192736	263.48454049333435
-0.63386621315192737	280.2779612550234
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b331c9cf8732c54a77c63$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b331c9cf8732c54a77c63', 'time	frequency
 0.4318480725623583	326.43113025177428
 0.44184807256235825	329.45374681592722
 0.45184807256235826	329.85991943846216
@@ -4500,8 +5106,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b331c9cf8732c54a7
 0.61184807256235818	103.66197459113488
 0.62184807256235819	122.65300690150356
 0.6318480725623582	129.66524904582886
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33369cf8732c54a77c65$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b33369cf8732c54a77c65', 'time	frequency
 0.18281179138321987	331.56891004375865
 0.19281179138321988	330.50794472937321
 0.20281179138321986	327.77470629385181
@@ -4545,8 +5151,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33369cf8732c54a7
 0.78281179138321988	426.85224672262933
 0.79281179138321989	422.74718521110185
 0.8028117913832199	422.82402759993494
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33459cf8732c54a77c67$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b33459cf8732c54a77c67', 'time	frequency
 0.25321995464852604	316.97825780248354
 0.26321995464852604	319.01385152660276
 0.27321995464852605	320.80670278569272
@@ -4574,8 +5180,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33459cf8732c54a7
 0.49321995464852608	131.70270671988672
 0.50321995464852598	119.40593018473616
 0.51321995464852599	79.326157438312251
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b335b9cf8732c54a77c69$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b335b9cf8732c54a77c69', 'time	frequency
 0.45450113378684803	350.90653253857437
 0.46450113378684804	342.42310924715235
 0.47450113378684805	332.77491488263206
@@ -4593,8 +5199,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b335b9cf8732c54a7
 0.604501133786848	147.88256862537702
 0.61450113378684801	144.18851258691288
 0.62450113378684802	135.66216972694187
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b337f9cf8732c54a77c6b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b337f9cf8732c54a77c6b', 'time	frequency
 0.38314058956916097	325.88379228258799
 0.39314058956916098	326.80461558311964
 0.40314058956916099	323.74071354447329
@@ -4646,8 +5252,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b337f9cf8732c54a7
 0.95314058956916103	292.20426930295758
 0.96314058956916104	298.43279558946256
 0.97314058956916105	298.23994731131518
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b338b9cf8732c54a77c6d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b338b9cf8732c54a77c6d', 'time	frequency
 0.42153061224489802	339.1681671889998
 0.43153061224489803	337.92783272784538
 0.44153061224489798	338.03333902132783
@@ -4665,8 +5271,45 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b338b9cf8732c54a7
 0.56153061224489798	163.94861065806478
 0.57153061224489798	153.8949409998329
 0.58153061224489799	151.53612624235029
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33a99cf8732c54a77c6f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b341e9cf8732c54a77c7b', 'time	frequency
+0.35153061224489801	338.9265095119091
+0.36153061224489802	336.97125642597189
+0.37153061224489803	333.47779852229655
+0.38153061224489798	333.82152628145218
+0.39153061224489799	331.88932703586403
+0.401530612244898	289.163890933277
+0.41153061224489801	296.00742477702255
+0.42153061224489802	298.96188100409978
+0.43153061224489803	298.98973706849722
+0.44153061224489798	297.40980851875912
+0.45153061224489799	296.64431714765556
+0.461530612244898	295.37800078912625
+0.47153061224489801	293.69145197612085
+0.48153061224489802	292.20957769734275
+0.49153061224489802	291.07223672390944
+0.50153061224489792	291.14398965721415
+0.51153061224489793	291.80893402543956
+0.52153061224489794	291.93707285676504
+0.53153061224489795	291.93284096653815
+0.54153061224489796	292.17374949581921
+0.55153061224489797	292.31856133634244
+0.56153061224489798	291.96511055808111
+0.57153061224489798	292.09723812193192
+0.58153061224489799	292.51624882428666
+0.591530612244898	292.31329699269577
+0.6015306122448979	291.89127055636828
+0.61153061224489791	291.73280477850614
+0.62153061224489792	291.12795572705181
+0.63153061224489793	289.93391126833887
+0.64153061224489794	287.82709754291875
+0.65153061224489794	285.52729571657511
+0.66153061224489795	283.96302563985307
+0.67153061224489796	143.34518793924923
+0.68153061224489797	146.22645500408225
+0.69153061224489798	146.99384982838549
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b33a99cf8732c54a77c6f', 'time	frequency
 0.27151927437641726	265.15553787230419
 0.28151927437641727	268.21478486325123
 0.29151927437641728	273.15605562178672
@@ -4703,8 +5346,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33a99cf8732c54a7
 0.60151927437641717	287.09315959168777
 0.61151927437641718	291.53947448518414
 0.62151927437641719	292.35978252567855
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33c69cf8732c54a77c71$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b33c69cf8732c54a77c71', 'time	frequency
 0.38282312925170059	341.69574358094263
 0.3928231292517006	347.56049209544921
 0.40282312925170061	350.34300983164036
@@ -4760,8 +5403,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33c69cf8732c54a7
 0.91282312925170062	154.32421941091468
 0.92282312925170062	149.90974283944232
 0.93282312925170063	142.13899842723123
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33d09cf8732c54a77c73$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b33d09cf8732c54a77c73', 'time	frequency
 0.34418367346938777	304.8867893536829
 0.35418367346938778	309.28326778213193
 0.36418367346938779	309.41533094875251
@@ -4778,8 +5421,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33d09cf8732c54a7
 0.47418367346938778	203.88159543867337
 0.48418367346938779	191.81897171961347
 0.4941836734693878	182.23970806470538
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33e59cf8732c54a77c75$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b33e59cf8732c54a77c75', 'time	frequency
 0.31015873015873013	199.64278313057579
 0.32015873015873014	190.29816542782783
 0.33015873015873015	192.05212761859892
@@ -4812,8 +5455,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33e59cf8732c54a7
 0.69015873015873019	174.07599028807377
 0.7001587301587302	173.52398406118257
 0.71015873015873021	169.5163945141453
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33f89cf8732c54a77c77$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b33f89cf8732c54a77c77', 'time	frequency
 0.41216553287981861	301.89625187857945
 0.42216553287981862	294.41044618688949
 0.43216553287981863	292.60761520042007
@@ -4845,8 +5488,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b33f89cf8732c54a7
 0.69216553287981863	303.56110815321824
 0.70216553287981864	305.42091050364485
 0.71216553287981865	303.73488041899736
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b340e9cf8732c54a77c79$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b340e9cf8732c54a77c79', 'time	frequency
 0.22184807256235828	288.03172290141634
 0.23184807256235826	287.90876585307495
 0.24184807256235827	303.61977924772032
@@ -4900,45 +5543,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b340e9cf8732c54a7
 0.72184807256235828	109.45947853238394
 0.73184807256235818	75.983279322158694
 0.74184807256235819	96.535173208306404
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b341e9cf8732c54a77c7b$yin$, $yin$time	frequency
-0.35153061224489801	338.9265095119091
-0.36153061224489802	336.97125642597189
-0.37153061224489803	333.47779852229655
-0.38153061224489798	333.82152628145218
-0.39153061224489799	331.88932703586403
-0.401530612244898	289.163890933277
-0.41153061224489801	296.00742477702255
-0.42153061224489802	298.96188100409978
-0.43153061224489803	298.98973706849722
-0.44153061224489798	297.40980851875912
-0.45153061224489799	296.64431714765556
-0.461530612244898	295.37800078912625
-0.47153061224489801	293.69145197612085
-0.48153061224489802	292.20957769734275
-0.49153061224489802	291.07223672390944
-0.50153061224489792	291.14398965721415
-0.51153061224489793	291.80893402543956
-0.52153061224489794	291.93707285676504
-0.53153061224489795	291.93284096653815
-0.54153061224489796	292.17374949581921
-0.55153061224489797	292.31856133634244
-0.56153061224489798	291.96511055808111
-0.57153061224489798	292.09723812193192
-0.58153061224489799	292.51624882428666
-0.591530612244898	292.31329699269577
-0.6015306122448979	291.89127055636828
-0.61153061224489791	291.73280477850614
-0.62153061224489792	291.12795572705181
-0.63153061224489793	289.93391126833887
-0.64153061224489794	287.82709754291875
-0.65153061224489794	285.52729571657511
-0.66153061224489795	283.96302563985307
-0.67153061224489796	143.34518793924923
-0.68153061224489797	146.22645500408225
-0.69153061224489798	146.99384982838549
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34329cf8732c54a77c7d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b34329cf8732c54a77c7d', 'time	frequency
 0.21088435374149661	314.64544424994688
 0.22088435374149662	312.56129459258199
 0.2308843537414966	311.07715686518259
@@ -4965,8 +5571,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34329cf8732c54a7
 0.44088435374149659	115.98934943440371
 0.4508843537414966	111.3612069298084
 0.46088435374149661	102.74999220589946
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34519cf8732c54a77c7f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b34519cf8732c54a77c7f', 'time	frequency
 0.22185941043083901	235.94005649058903
 0.23185941043083899	224.48039647198388
 0.241859410430839	211.14592506122074
@@ -5001,8 +5607,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34519cf8732c54a7
 0.72185941043083901	206.20895736915421
 0.73185941043083891	207.4536009580564
 0.74185941043083892	204.27629159856872
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b347a9cf8732c54a77c81$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b347a9cf8732c54a77c81', 'time	frequency
 0.49047619047619057	164.68953568463058
 0.50047619047619052	164.96593021714722
 0.51047619047619053	164.94685630318426
@@ -5034,8 +5640,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b347a9cf8732c54a7
 0.91047619047619055	82.090573256659866
 0.92047619047619056	87.87275300235639
 0.93047619047619057	88.54625824143136
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34969cf8732c54a77c83$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b34969cf8732c54a77c83', 'time	frequency
 0.27482993197278915	347.17704061954157
 0.28482993197278916	346.54569470678439
 0.29482993197278917	349.29378858089666
@@ -5085,8 +5691,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34969cf8732c54a7
 0.79482993197278917	131.23565438019045
 0.80482993197278918	131.28883323546222
 0.81482993197278919	135.32478955237769
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34a69cf8732c54a77c85$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b34a69cf8732c54a77c85', 'time	frequency
 0.26184807256235826	207.74119928452185
 0.27184807256235827	199.62033281443817
 0.28184807256235828	191.15206153680782
@@ -5123,8 +5729,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34a69cf8732c54a7
 0.73184807256235818	253.47007035325478
 0.74184807256235819	252.14222390967785
 0.75184807256235819	252.59920262904112
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34c69cf8732c54a77c87$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b34c69cf8732c54a77c87', 'time	frequency
 0.38047619047619052	223.3963415878145
 0.39047619047619053	218.01932440513619
 0.40047619047619054	208.35741790937411
@@ -5169,8 +5775,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b34c69cf8732c54a7
 0.9704761904761906	213.35470047254475
 0.9804761904761905	222.55464694721431
 0.99047619047619051	227.97816419767736
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35619cf8732c54a77c89$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b35619cf8732c54a77c89', 'time	frequency
 0.2635487528344671	268.70976586545089
 0.27354875283446711	275.53497586273886
 0.28354875283446712	277.67773735609927
@@ -5201,8 +5807,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35619cf8732c54a7
 0.53354875283446712	118.36316307654042
 0.54354875283446713	106.35168150460282
 0.55354875283446714	98.498308111510326
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35799cf8732c54a77c8b$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b35799cf8732c54a77c8b', 'time	frequency
 0.42419501133786852	321.49170870714221
 0.43419501133786853	317.20995847921182
 0.44419501133786848	312.18459993499914
@@ -5218,8 +5824,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35799cf8732c54a7
 0.54419501133786852	179.77004143637689
 0.55419501133786853	162.12850501008356
 0.56419501133786853	154.34684602077263
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35999cf8732c54a77c8d$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b35999cf8732c54a77c8d', 'time	frequency
 0.29282312925170062	291.4850461591459
 0.30282312925170063	298.03038525290651
 0.31282312925170058	314.44074238281036
@@ -5272,8 +5878,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35999cf8732c54a7
 0.91282312925170062	213.7990752301065
 0.92282312925170062	214.75327674776329
 0.93282312925170063	218.54093357546384
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35af9cf8732c54a77c8f$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b35af9cf8732c54a77c8f', 'time	frequency
 0.29047619047619055	256.25252455144948
 0.30047619047619056	250.06478298325447
 0.31047619047619052	247.66155411626423
@@ -5315,8 +5921,35 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35af9cf8732c54a7
 0.81047619047619057	186.88381529537753
 0.87047619047619051	94.604095703853474
 0.88047619047619052	97.719877886034297
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35d79cf8732c54a77c91$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f041ab742f04b0c5cfcc', 'time	frequency
+0.26225623582766444	187.15401834622159
+0.27225623582766445	178.64432224241804
+0.28225623582766446	176.50734116247838
+0.29225623582766447	173.94347123336345
+0.30225623582766448	163.52064719998694
+0.31225623582766443	156.46876921958113
+0.32225623582766444	150.84043050038076
+0.33225623582766445	149.62216531525186
+0.34225623582766446	142.74622422174144
+0.35225623582766447	125.84951420730683
+0.36225623582766447	129.51733042981743
+0.37225623582766448	80.078155894726891
+0.38225623582766444	77.733530178002013
+0.45225623582766444	136.48783275779428
+0.46225623582766445	138.958285292396
+0.47225623582766446	145.67621154622444
+0.48225623582766447	153.21661640582408
+0.49225623582766448	154.39179522236071
+0.50225623582766443	155.99332393040586
+0.51225623582766444	158.7672620250286
+0.52225623582766445	162.22580298085308
+0.53225623582766446	163.70375738125156
+0.54225623582766447	159.05677128155531
+0.55225623582766448	149.93244976288011
+0.56225623582766449	146.3626785759248
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b35d79cf8732c54a77c91', 'time	frequency
 0.26217687074829932	196.87549627076305
 0.27217687074829933	195.40238895099148
 0.28217687074829934	193.64996478670517
@@ -5364,8 +5997,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35d79cf8732c54a7
 0.83217687074829938	255.01139275096588
 0.84217687074829939	255.67106953029489
 0.8521768707482994	256.84449758263366
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35f99cf8732c54a77c93$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e4b35f99cf8732c54a77c93', 'time	frequency
 0.35216553287981861	209.6576613101974
 0.36216553287981862	206.93362221619728
 0.37216553287981863	203.12457161939022
@@ -5404,8 +6037,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e4b35f99cf8732c54a7
 0.70216553287981864	116.63919594189527
 0.71216553287981865	110.39249243201283
 0.72216553287981866	93.449574138245083
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56efeaab742f04b0c5cfc6$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56efeaab742f04b0c5cfc6', 'time	frequency
 0.35157596371882088	230.04827620059115
 0.36157596371882089	216.83246320261119
 0.3715759637188209	214.13263315691142
@@ -5429,8 +6062,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56efeaab742f04b0c5
 0.70157596371882092	165.38516878305555
 0.73157596371882083	272.8050097648092
 0.74157596371882084	260.83703803555812
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f00bab742f04b0c5cfc8$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f00bab742f04b0c5cfc8', 'time	frequency
 0.31046485260770978	224.90462467597806
 0.32046485260770979	220.2239115122903
 0.3304648526077098	215.63204133664254
@@ -5472,8 +6105,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f00bab742f04b0c5
 0.86046485260770977	87.26631661553148
 0.87046485260770978	84.95759898527028
 0.88046485260770979	76.87028745696368
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f023ab742f04b0c5cfca$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f023ab742f04b0c5cfca', 'time	frequency
 0.31268707482993197	188.2109277166563
 0.32268707482993197	187.54557989535638
 0.33268707482993198	187.62591159567083
@@ -5494,35 +6127,31 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f023ab742f04b0c5
 0.58268707482993198	158.94219836691471
 0.59268707482993199	156.56107129814905
 0.60268707482993189	150.93639075968935
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f041ab742f04b0c5cfcc$yin$, $yin$time	frequency
-0.26225623582766444	187.15401834622159
-0.27225623582766445	178.64432224241804
-0.28225623582766446	176.50734116247838
-0.29225623582766447	173.94347123336345
-0.30225623582766448	163.52064719998694
-0.31225623582766443	156.46876921958113
-0.32225623582766444	150.84043050038076
-0.33225623582766445	149.62216531525186
-0.34225623582766446	142.74622422174144
-0.35225623582766447	125.84951420730683
-0.36225623582766447	129.51733042981743
-0.37225623582766448	80.078155894726891
-0.38225623582766444	77.733530178002013
-0.45225623582766444	136.48783275779428
-0.46225623582766445	138.958285292396
-0.47225623582766446	145.67621154622444
-0.48225623582766447	153.21661640582408
-0.49225623582766448	154.39179522236071
-0.50225623582766443	155.99332393040586
-0.51225623582766444	158.7672620250286
-0.52225623582766445	162.22580298085308
-0.53225623582766446	163.70375738125156
-0.54225623582766447	159.05677128155531
-0.55225623582766448	149.93244976288011
-0.56225623582766449	146.3626785759248
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f05bab742f04b0c5cfce$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f325ab742f04b0c5cfdc', 'time	frequency
+0.29073696145124722	308.82417695635672
+0.30073696145124723	310.22149306225361
+0.31073696145124718	307.74759679004836
+0.32073696145124719	299.0782143812944
+0.3307369614512472	290.24585250553423
+0.34073696145124721	278.65241819991803
+0.35073696145124722	262.38185540288652
+0.36073696145124723	244.99468590247557
+0.37073696145124724	231.47421914057503
+0.38073696145124719	214.26582530720498
+0.3907369614512472	205.76322861745706
+0.40073696145124721	192.85785306414479
+0.41073696145124722	178.30496957432911
+0.42073696145124723	174.62088938241354
+0.43073696145124724	165.76365292253368
+0.44073696145124719	155.81977216669947
+0.4507369614512472	146.35534358521468
+0.46073696145124721	139.52247264508682
+0.49073696145124723	84.075458085339292
+0.50073696145124713	89.321441192008365
+0.51073696145124714	77.221819139746614
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f05bab742f04b0c5cfce', 'time	frequency
 0.17156462585034013	222.63885108443915
 0.18156462585034014	206.53663026512757
 0.19156462585034015	202.92218591906453
@@ -5559,8 +6188,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f05bab742f04b0c5
 0.69156462585034018	132.97714332109291
 0.70156462585034018	131.74151200579269
 0.71156462585034019	130.1491744617249
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f06cab742f04b0c5cfd0$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f06cab742f04b0c5cfd0', 'time	frequency
 0.31377551020408162	326.86888990897432
 0.32377551020408163	330.83868498418821
 0.33377551020408164	331.03018392673221
@@ -5575,8 +6204,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f06cab742f04b0c5
 0.42377551020408166	218.31848071912114
 0.43377551020408167	205.15600230062626
 0.44377551020408162	184.5747704565735
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f0feab742f04b0c5cfd2$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f0feab742f04b0c5cfd2', 'time	frequency
 0.30462585034013612	207.86056121405466
 0.31462585034013607	207.42246029382491
 0.32462585034013608	206.94038547296631
@@ -5604,8 +6233,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f0feab742f04b0c5
 0.68462585034013612	164.72271960355201
 0.69462585034013613	177.59178789546513
 0.70462585034013614	173.88987011289174
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f116ab742f04b0c5cfd4$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f116ab742f04b0c5cfd4', 'time	frequency
 0.23420634920634922	194.24574253269165
 0.24420634920634923	185.95021772882811
 0.25420634920634921	185.22284973537458
@@ -5630,8 +6259,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f116ab742f04b0c5
 0.53420634920634924	274.10433850688332
 0.54420634920634925	258.16863601367868
 0.55420634920634926	229.23424925253391
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f2c6ab742f04b0c5cfd6$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f2c6ab742f04b0c5cfd6', 'time	frequency
 0.71176870748299326	237.45375765830335
 0.72176870748299327	235.50490567411896
 0.73176870748299316	236.71668072495893
@@ -5689,8 +6318,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f2c6ab742f04b0c5
 1.431768707482993	445.65927870579634
 1.441768707482993	431.00172177940641
 1.451768707482993	441.05080235182504
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f2d6ab742f04b0c5cfd8$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f2d6ab742f04b0c5cfd8', 'time	frequency
 0.14378684807256231	290.53729651198779
 0.15378684807256232	289.3712611331955
 0.16378684807256233	320.22838209787449
@@ -5724,8 +6353,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f2d6ab742f04b0c5
 0.57378684807256231	119.84722839938544
 0.58378684807256231	96.511688018192643
 0.59378684807256232	96.667692878950945
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f308ab742f04b0c5cfda$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f308ab742f04b0c5cfda', 'time	frequency
 0.24072562358276647	97.660273706691001
 0.25072562358276645	96.279505118146432
 0.26072562358276646	93.449317304690936
@@ -5746,8 +6375,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f308ab742f04b0c5
 0.56072562358276645	166.71484225744231
 0.57072562358276646	155.84922351848508
 0.58072562358276647	134.66924611076922
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f325ab742f04b0c5cfdc$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f338ab742f04b0c5cfde', 'time	frequency
 0.29073696145124722	308.82417695635672
 0.30073696145124723	310.22149306225361
 0.31073696145124718	307.74759679004836
@@ -5769,31 +6398,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f325ab742f04b0c5
 0.49073696145124723	84.075458085339292
 0.50073696145124713	89.321441192008365
 0.51073696145124714	77.221819139746614
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f338ab742f04b0c5cfde$yin$, $yin$time	frequency
-0.29073696145124722	308.82417695635672
-0.30073696145124723	310.22149306225361
-0.31073696145124718	307.74759679004836
-0.32073696145124719	299.0782143812944
-0.3307369614512472	290.24585250553423
-0.34073696145124721	278.65241819991803
-0.35073696145124722	262.38185540288652
-0.36073696145124723	244.99468590247557
-0.37073696145124724	231.47421914057503
-0.38073696145124719	214.26582530720498
-0.3907369614512472	205.76322861745706
-0.40073696145124721	192.85785306414479
-0.41073696145124722	178.30496957432911
-0.42073696145124723	174.62088938241354
-0.43073696145124724	165.76365292253368
-0.44073696145124719	155.81977216669947
-0.4507369614512472	146.35534358521468
-0.46073696145124721	139.52247264508682
-0.49073696145124723	84.075458085339292
-0.50073696145124713	89.321441192008365
-0.51073696145124714	77.221819139746614
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f352ab742f04b0c5cfe0$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f352ab742f04b0c5cfe0', 'time	frequency
 0.2203174603174603	308.1079733984123
 0.23031746031746028	310.04060460778015
 0.24031746031746029	318.14117217254261
@@ -5814,8 +6420,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f352ab742f04b0c5
 0.39031746031746029	159.38051222393995
 0.40031746031746029	154.07671650489064
 0.4103174603174603	149.14756173157701
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f36aab742f04b0c5cfe2$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f36aab742f04b0c5cfe2', 'time	frequency
 0.2846258503401361	352.10596066196439
 0.29462585034013611	352.71640058912146
 0.30462585034013612	351.06707886485009
@@ -5849,8 +6455,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f36aab742f04b0c5
 0.58462585034013614	104.2499940861363
 0.59462585034013615	93.859602843312373
 0.60462585034013605	84.341717721049108
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f380ab742f04b0c5cfe4$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f380ab742f04b0c5cfe4', 'time	frequency
 0.15488662131519276	222.480728476862
 0.16488662131519277	207.83483073453667
 0.17488662131519275	200.10013075178026
@@ -5871,8 +6477,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f380ab742f04b0c5
 0.44488662131519274	155.44630853052587
 0.45488662131519275	148.66161082495884
 0.46488662131519276	144.91392114887108
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f395ab742f04b0c5cfe6$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f395ab742f04b0c5cfe6', 'time	frequency
 0.15420634920634924	226.28032299745857
 0.16420634920634924	212.83554849576819
 0.17420634920634923	219.63683919309173
@@ -5917,8 +6523,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f395ab742f04b0c5
 0.56420634920634927	128.52930797026815
 0.57420634920634928	120.29470234237935
 0.58420634920634928	120.40338422858315
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f3abab742f04b0c5cfe8$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e56f3abab742f04b0c5cfe8', 'time	frequency
 0.19378684807256233	206.34224510714739
 0.20378684807256231	211.94121014298753
 0.21378684807256232	210.34893038761035
@@ -5945,8 +6551,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e56f3abab742f04b0c5
 0.51378684807256225	240.59928365274163
 0.52378684807256226	218.11626428996402
 0.53378684807256227	196.47497012071184
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7675f87588f640dc7b9008$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7675f87588f640dc7b9008', 'time	frequency
 0.1533219954648527	287.15861197469604
 0.16332199546485271	285.7390357798883
 0.17332199546485269	284.60810256124336
@@ -6037,8 +6643,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7675f87588f640dc7b
 1.3533219954648528	256.04543211333851
 1.3633219954648528	249.58243658222577
 1.3733219954648528	248.92940918306431
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7676207588f640dc7b900a$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7676207588f640dc7b900a', 'time	frequency
 0.43390022675736972	205.55314544067036
 0.44390022675736968	205.15055702851936
 0.45390022675736968	203.54381418784578
@@ -6060,8 +6666,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7676207588f640dc7b
 0.61390022675736966	151.18901575749126
 0.62390022675736967	150.19724924626027
 0.63390022675736968	144.34336530319808
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7677c67588f640dc7b900c$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7677c67588f640dc7b900c', 'time	frequency
 0.43390022675736972	205.55314544067036
 0.44390022675736968	205.15055702851936
 0.45390022675736968	203.54381418784578
@@ -6083,8 +6689,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7677c67588f640dc7b
 0.61390022675736966	151.18901575749126
 0.62390022675736967	150.19724924626027
 0.63390022675736968	144.34336530319808
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7677e67588f640dc7b900e$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7677e67588f640dc7b900e', 'time	frequency
 0.42413832199546486	322.78066352075865
 0.43413832199546487	325.11033736044237
 0.44413832199546482	324.32551971430701
@@ -6107,8 +6713,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7677e67588f640dc7b
 0.61413832199546481	131.57070602738403
 0.62413832199546482	125.39013584101465
 0.63413832199546483	113.29496850480226
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678017588f640dc7b9010$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7678017588f640dc7b9010', 'time	frequency
 0.31413832199546482	318.53080104447599
 0.32413832199546483	326.97289687576466
 0.33413832199546484	326.63175722446158
@@ -6120,8 +6726,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678017588f640dc7b
 0.39413832199546484	277.95085817746605
 0.40413832199546484	263.67038508496762
 0.41413832199546485	245.46337673063681
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678457588f640dc7b9012$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7678457588f640dc7b9012', 'time	frequency
 0.35151927437641722	355.04862370237424
 0.36151927437641723	354.53193638761422
 0.37151927437641724	352.27452213911192
@@ -6154,8 +6760,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678457588f640dc7b
 0.6415192743764172	114.99951091422778
 0.65151927437641721	115.37625703661796
 0.66151927437641722	96.54082212269212
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678627588f640dc7b9014$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7678627588f640dc7b9014', 'time	frequency
 0.3043877551020408	162.45551062996398
 0.31438775510204076	163.04263770533458
 0.32438775510204076	162.26352163524734
@@ -6189,8 +6795,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678627588f640dc7b
 0.60438775510204068	241.92165009707779
 0.61438775510204069	255.61620055468887
 0.6243877551020407	262.82968092815105
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e76788f7588f640dc7b9016$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e76788f7588f640dc7b9016', 'time	frequency
 0.373639455782313	330.73586950579841
 0.38363945578231295	326.92144441422857
 0.39363945578231296	326.77166907649394
@@ -6224,8 +6830,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e76788f7588f640dc7b
 0.86363945578231294	108.83255371443427
 0.87363945578231295	108.06445139536993
 0.88363945578231295	119.2871044477161
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678ad7588f640dc7b9018$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7678ad7588f640dc7b9018', 'time	frequency
 0.38290249433106571	188.43163487425852
 0.39290249433106572	188.52201569711781
 0.40290249433106573	181.91379033018688
@@ -6252,8 +6858,19 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678ad7588f640dc7b
 0.73290249433106569	200.91551113435284
 0.7429024943310657	190.5516452599592
 0.81290249433106576	82.508652149520714
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678c77588f640dc7b901a$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767cf81754d1487410777a', 'time	frequency
+0.4017687074829932	191.92091449654652
+0.41176870748299321	191.82667290856537
+0.42176870748299322	190.1564313689735
+0.43176870748299323	187.5562683819723
+0.44176870748299318	184.37883161184686
+0.45176870748299319	180.97010018739377
+0.4617687074829932	178.50385845518321
+0.47176870748299321	174.95585442913801
+0.48176870748299322	167.73728095758995
+');
+INSERT INTO public.nativerecordings VALUES ('5e7678c77588f640dc7b901a', 'time	frequency
 0.32314058956916109	316.1981370851833
 0.33314058956916109	311.23122135710065
 0.3431405895691611	308.84282761927676
@@ -6299,8 +6916,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678c77588f640dc7b
 0.89314058956916109	126.40077623031659
 0.9031405895691611	127.887257112947
 0.91314058956916111	129.45030065369548
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678f07588f640dc7b901c$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7678f07588f640dc7b901c', 'time	frequency
 0.41027210884353738	357.71368893803299
 0.42027210884353738	351.38662270499134
 0.43027210884353739	347.5090156467395
@@ -6341,8 +6958,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7678f07588f640dc7b
 0.78027210884353737	143.41608920292546
 0.79027210884353738	139.4356129749853
 0.80027210884353739	128.35701125977022
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7679247588f640dc7b901e$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7679247588f640dc7b901e', 'time	frequency
 0.36126984126984135	339.76921405946359
 0.37126984126984136	339.9736257854853
 0.38126984126984131	343.70128017604077
@@ -6369,8 +6986,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7679247588f640dc7b
 0.59126984126984139	133.46531385236523
 0.60126984126984129	123.90513451001571
 0.6112698412698413	103.73397394970435
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e76793b7588f640dc7b9020$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e76793b7588f640dc7b9020', 'time	frequency
 0.51264172335600899	333.55347991411145
 0.522641723356009	331.69331061227729
 0.53264172335600901	329.9610928846339
@@ -6384,8 +7001,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e76793b7588f640dc7b
 0.61264172335600897	269.86311190127935
 0.62264172335600898	258.53855157328104
 0.74264172335600898	79.807551278377943
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767a087588f640dc7b9022$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767a087588f640dc7b9022', 'time	frequency
 0.25077097505668933	215.98659568076613
 0.26077097505668934	205.19384486030691
 0.27077097505668934	196.40319583249106
@@ -6441,8 +7058,40 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767a087588f640dc7b
 0.82077097505668939	213.8229865089547
 0.8307709750566894	233.18637251981241
 0.84077097505668941	234.97128956841905
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767a5d7588f640dc7b9024$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767d1a1754d1487410777c', 'time	frequency
+0.33125850340136059	253.76114856863552
+0.3412585034013606	259.05795377757158
+0.35125850340136061	261.46861761576037
+0.36125850340136062	279.34575741677065
+0.37125850340136063	285.58872110085071
+0.38125850340136058	290.59418631911427
+0.39125850340136059	291.79787961565825
+0.4012585034013606	289.02866836985424
+0.41125850340136061	280.90222883413986
+0.42125850340136062	274.14812542466547
+0.43125850340136063	265.58757821821882
+0.44125850340136058	260.28085512363083
+0.45125850340136059	249.52241344200638
+0.4612585034013606	238.791462288887
+0.47125850340136061	229.49308996666386
+0.48125850340136062	222.76513453905568
+0.49125850340136062	211.02347363207804
+0.50125850340136058	201.87544081123707
+0.51125850340136059	190.57684101657392
+0.5212585034013606	180.45564710781659
+0.5312585034013606	171.54687604852049
+0.54125850340136061	162.48183427050012
+0.55125850340136062	156.52618121737262
+0.56125850340136063	145.50086488618558
+0.57125850340136064	141.36921628400771
+0.58125850340136065	140.07961991291745
+0.59125850340136066	136.6417774645457
+0.60125850340136056	118.64361551315278
+0.61125850340136056	121.70870924288896
+0.62125850340136057	93.273218321176856
+');
+INSERT INTO public.nativerecordings VALUES ('5e767a5d7588f640dc7b9024', 'time	frequency
 0.54477324263038551	187.68584895611389
 0.55477324263038552	180.0825721096665
 0.56477324263038553	176.07859446563859
@@ -6486,8 +7135,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767a5d7588f640dc7b
 1.0947732426303856	128.50927933080021
 1.1047732426303856	127.6134254416105
 1.1147732426303856	127.41724214509364
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767a8b7588f640dc7b9026$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767a8b7588f640dc7b9026', 'time	frequency
 0.52002267573696137	275.91269894323477
 0.53002267573696138	265.30789931755771
 0.54002267573696139	261.95496354028342
@@ -6524,8 +7173,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767a8b7588f640dc7b
 0.85002267573696144	128.21661715955352
 0.86002267573696134	134.7672559268178
 0.87002267573696135	134.2842164128069
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767aba7588f640dc7b9028$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767aba7588f640dc7b9028', 'time	frequency
 0.27126984126984133	198.07913066119573
 0.28126984126984134	196.50240702177268
 0.29126984126984135	193.1756005090003
@@ -6558,8 +7207,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767aba7588f640dc7b
 0.7412698412698413	179.21673379226647
 0.75126984126984131	180.88790178331914
 0.76126984126984132	182.8864591130444
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767b217588f640dc7b902a$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767b217588f640dc7b902a', 'time	frequency
 0.52077097505668934	182.42700025921766
 0.53077097505668935	183.48718531724447
 0.54077097505668936	163.32853455571725
@@ -6592,8 +7241,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767b217588f640dc7b
 0.81077097505668938	210.17422899279217
 0.82077097505668939	231.35049113733143
 0.8307709750566894	236.72231895725176
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767c501754d14874107778$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767c501754d14874107778', 'time	frequency
 0.42027210884353738	292.84644026450252
 0.43027210884353739	289.08609639753865
 0.44027210884353735	284.49611600519086
@@ -6641,51 +7290,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767c501754d1487410
 0.99027210884353734	265.81043110176444
 1.0002721088435373	274.45838616673484
 1.0102721088435374	285.23130248219735
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767cf81754d1487410777a$yin$, $yin$time	frequency
-0.4017687074829932	191.92091449654652
-0.41176870748299321	191.82667290856537
-0.42176870748299322	190.1564313689735
-0.43176870748299323	187.5562683819723
-0.44176870748299318	184.37883161184686
-0.45176870748299319	180.97010018739377
-0.4617687074829932	178.50385845518321
-0.47176870748299321	174.95585442913801
-0.48176870748299322	167.73728095758995
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767d1a1754d1487410777c$yin$, $yin$time	frequency
-0.33125850340136059	253.76114856863552
-0.3412585034013606	259.05795377757158
-0.35125850340136061	261.46861761576037
-0.36125850340136062	279.34575741677065
-0.37125850340136063	285.58872110085071
-0.38125850340136058	290.59418631911427
-0.39125850340136059	291.79787961565825
-0.4012585034013606	289.02866836985424
-0.41125850340136061	280.90222883413986
-0.42125850340136062	274.14812542466547
-0.43125850340136063	265.58757821821882
-0.44125850340136058	260.28085512363083
-0.45125850340136059	249.52241344200638
-0.4612585034013606	238.791462288887
-0.47125850340136061	229.49308996666386
-0.48125850340136062	222.76513453905568
-0.49125850340136062	211.02347363207804
-0.50125850340136058	201.87544081123707
-0.51125850340136059	190.57684101657392
-0.5212585034013606	180.45564710781659
-0.5312585034013606	171.54687604852049
-0.54125850340136061	162.48183427050012
-0.55125850340136062	156.52618121737262
-0.56125850340136063	145.50086488618558
-0.57125850340136064	141.36921628400771
-0.58125850340136065	140.07961991291745
-0.59125850340136066	136.6417774645457
-0.60125850340136056	118.64361551315278
-0.61125850340136056	121.70870924288896
-0.62125850340136057	93.273218321176856
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767d431754d1487410777e$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767d431754d1487410777e', 'time	frequency
 0.25388888888888894	534.53701784938585
 0.26388888888888895	540.59682158776559
 0.27388888888888896	541.12389387056135
@@ -6720,8 +7326,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767d431754d1487410
 0.65388888888888896	238.18487656303714
 0.66388888888888897	242.25114234743845
 0.67388888888888898	249.09886465551318
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767d621754d14874107780$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767d621754d14874107780', 'time	frequency
 0.38290249433106571	218.59423025890436
 0.39290249433106572	205.32559523208258
 0.40290249433106573	192.50213669103701
@@ -6771,8 +7377,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767d621754d1487410
 0.86290249433106569	122.54273892646303
 0.8729024943310657	111.86501603991218
 0.88290249433106571	84.00842035991009
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767da11754d14874107782$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767da11754d14874107782', 'time	frequency
 0.48452380952380952	205.51335723819213
 0.49452380952380953	203.04218365440641
 0.50452380952380949	203.34197220485433
@@ -6828,8 +7434,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767da11754d1487410
 1.0545238095238094	138.23405591497485
 1.0645238095238094	127.02464870050753
 1.0745238095238094	125.83621050874318
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767dce1754d14874107784$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767dce1754d14874107784', 'time	frequency
 0.34215419501133787	363.33778668012457
 0.35215419501133788	344.31210161502281
 0.36215419501133789	339.27955896241605
@@ -6890,8 +7496,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767dce1754d1487410
 1.2121541950113377	149.8964590237953
 1.2221541950113377	149.88075085801285
 1.2321541950113377	147.9236922329878
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767dee1754d14874107786$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767dee1754d14874107786', 'time	frequency
 0.31363945578231295	197.64635003390293
 0.32363945578231296	198.23958846516277
 0.33363945578231297	195.62649822491673
@@ -6923,8 +7529,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767dee1754d1487410
 0.683639455782313	176.00979611447241
 0.69363945578231301	175.85890756799071
 0.70363945578231302	175.01695563448274
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767e0c1754d14874107788$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767e0c1754d14874107788', 'time	frequency
 0.37102040816326537	284.11429452074049
 0.38102040816326532	268.79791626134369
 0.39102040816326533	264.23049843464651
@@ -6961,8 +7567,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767e0c1754d1487410
 0.70102040816326538	263.88735988171129
 0.71102040816326539	266.31078493230262
 0.7210204081632654	266.60040579184232
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767e231754d1487410778a$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767e231754d1487410778a', 'time	frequency
 0.45028344671201809	190.97733572729368
 0.4602834467120181	181.42987347480303
 0.47028344671201811	174.87115145219624
@@ -6991,8 +7597,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767e231754d1487410
 0.79028344671201811	160.13720018987692
 0.80028344671201812	163.45913641662881
 0.81028344671201813	163.2467846610075
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767e941754d1487410778c$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767e941754d1487410778c', 'time	frequency
 0.46292517006802719	205.22601678398334
 0.4729251700680272	195.68497171066016
 0.48292517006802721	183.56163946259494
@@ -7036,8 +7642,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767e941754d1487410
 0.86292517006802716	267.57861091207053
 0.87292517006802717	270.47799587893047
 0.88292517006802718	263.93298902618699
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767ead1754d1487410778e$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767ead1754d1487410778e', 'time	frequency
 0.45443310657596364	236.53467142149339
 0.46443310657596365	237.22738893109988
 0.47443310657596366	248.37014861426212
@@ -7077,8 +7683,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767ead1754d1487410
 0.81443310657596368	260.3014864865271
 0.82443310657596369	260.38835831290237
 0.8344331065759637	264.25239803113993
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767eda1754d14874107790$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767eda1754d14874107790', 'time	frequency
 0.57471655328798199	250.35773782791776
 0.584716553287982	230.61894528724616
 0.59471655328798201	223.40240386917563
@@ -7139,8 +7745,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767eda1754d1487410
 1.5547165532879819	154.95881169000614
 1.5647165532879819	154.95311297232931
 1.5747165532879819	147.42966880133571
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767f0d1754d14874107792$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767f0d1754d14874107792', 'time	frequency
 0.63168934240362828	318.09082635660337
 0.64168934240362829	320.9988580523256
 0.6516893424036283	323.41364768141869
@@ -7190,8 +7796,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767f0d1754d1487410
 1.4716893424036281	156.61810337546933
 1.5116893424036282	252.04565511687318
 1.5216893424036282	254.7781616286243
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767f2e1754d14874107794$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767f2e1754d14874107794', 'time	frequency
 0.57470521541950126	200.63378803662101
 0.58470521541950127	183.63062792386094
 0.59470521541950128	179.78411134604201
@@ -7266,8 +7872,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767f2e1754d1487410
 1.444705215419501	270.58910526650999
 1.454705215419501	270.7667165224974
 1.464705215419501	273.4875694017677
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767fb31754d14874107796$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767fb31754d14874107796', 'time	frequency
 0.57470521541950126	200.63378803662101
 0.58470521541950127	183.63062792386094
 0.59470521541950128	179.78411134604201
@@ -7342,8 +7948,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767fb31754d1487410
 1.444705215419501	270.58910526650999
 1.454705215419501	270.7667165224974
 1.464705215419501	273.4875694017677
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767fc91754d14874107798$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767fc91754d14874107798', 'time	frequency
 0.37443310657596368	204.48293509241475
 0.38443310657596363	192.71142611379165
 0.39443310657596364	164.39671607051702
@@ -7395,8 +8001,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767fc91754d1487410
 0.85443310657596372	266.94565466888167
 0.86443310657596362	266.94806512014196
 0.87443310657596363	264.75631568838912
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767fe81754d1487410779a$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e767fe81754d1487410779a', 'time	frequency
 0.49075963718820864	272.6943443032531
 0.5007596371882086	264.77423209704199
 0.5107596371882086	262.215362203231
@@ -7435,8 +8041,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e767fe81754d1487410
 0.84075963718820867	263.30368877823537
 0.85075963718820868	262.25815078198696
 0.86075963718820858	261.41731876420391
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7680131754d1487410779c$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7680131754d1487410779c', 'time	frequency
 0.7607596371882086	150.5573381470079
 0.77075963718820861	146.49695413752221
 0.78075963718820862	144.78111788725573
@@ -7471,8 +8077,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7680131754d1487410
 1.0707596371882087	228.73126674536292
 1.0807596371882087	234.09918344891071
 1.0907596371882087	229.62942956609947
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7680371754d1487410779e$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7680371754d1487410779e', 'time	frequency
 0.53490929705215418	416.58074805674107
 0.54490929705215418	403.45342180540382
 0.57490929705215421	224.24608840595562
@@ -7537,8 +8143,8 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7680371754d1487410
 1.2849092970521541	273.05602302676692
 1.2949092970521541	270.54666279284061
 1.3049092970521541	269.74791255636478
-$yin$);
-INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7680621754d148741077a0$yin$, $yin$time	frequency
+');
+INSERT INTO public.nativerecordings VALUES ('5e7680621754d148741077a0', 'time	frequency
 0.37009070294784591	210.94238980167529
 0.38009070294784586	198.7713228847598
 0.39009070294784587	187.64895000883499
@@ -7578,397 +8184,2358 @@ INSERT INTO "nativerecordings" ("_id", "data") VALUES ($yin$5e7680621754d1487410
 0.73009070294784584	281.97088944655019
 0.74009070294784585	294.80359863352248
 0.75009070294784586	296.71868808986051
-$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da29c5ee834543003759d$yin$, $yin$test\L01_01.wav$yin$, $yin$li3you3$yin$, $yin$[3,3]$yin$::jsonb, $yin$李友$yin$, $yin$5e2da29c5ee834543003759c$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da39c5ee83454300375a0$yin$, $yin$test\L01_02.wav$yin$, $yin$li3$yin$, $yin$[3]$yin$::jsonb, $yin$李$yin$, $yin$5e2da39c5ee834543003759f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da3c65ee83454300375a2$yin$, $yin$test\L01_03.wav$yin$, $yin$wang2peng2$yin$, $yin$[2,2]$yin$::jsonb, $yin$王朋$yin$, $yin$5e2da3c65ee83454300375a1$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da4095ee83454300375a4$yin$, $yin$test\L01_04.wav$yin$, $yin$wang2$yin$, $yin$[2]$yin$::jsonb, $yin$王$yin$, $yin$5e2da4095ee83454300375a3$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da4525ee83454300375a6$yin$, $yin$test\L01_05.wav$yin$, $yin$ni3$yin$, $yin$[3]$yin$::jsonb, $yin$你$yin$, $yin$5e2da4525ee83454300375a5$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da46a5ee83454300375a8$yin$, $yin$test\L01_06.wav$yin$, $yin$hao3$yin$, $yin$[3]$yin$::jsonb, $yin$好$yin$, $yin$5e2da46a5ee83454300375a7$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da4c55ee83454300375aa$yin$, $yin$test\L01_07.wav$yin$, $yin$qing3$yin$, $yin$[3]$yin$::jsonb, $yin$请$yin$, $yin$5e2da4c55ee83454300375a9$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da4d95ee83454300375ac$yin$, $yin$test\L01_08.wav$yin$, $yin$wen4$yin$, $yin$[4]$yin$::jsonb, $yin$问$yin$, $yin$5e2da4d95ee83454300375ab$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da4ef5ee83454300375ae$yin$, $yin$test\L01_09.wav$yin$, $yin$gui4$yin$, $yin$[4]$yin$::jsonb, $yin$贵$yin$, $yin$5e2da4ef5ee83454300375ad$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da5055ee83454300375b0$yin$, $yin$test\L01_10.wav$yin$, $yin$xing4$yin$, $yin$[4]$yin$::jsonb, $yin$性$yin$, $yin$5e2da5055ee83454300375af$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da5175ee83454300375b2$yin$, $yin$test\L01_11.wav$yin$, $yin$wo3$yin$, $yin$[3]$yin$::jsonb, $yin$我$yin$, $yin$5e2da5175ee83454300375b1$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da5315ee83454300375b4$yin$, $yin$test\L01_12.wav$yin$, $yin$zhong1guo2$yin$, $yin$[1,2]$yin$::jsonb, $yin$中国$yin$, $yin$5e2da5315ee83454300375b3$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da54a5ee83454300375b6$yin$, $yin$test\L01_13.wav$yin$, $yin$bei3jing1$yin$, $yin$[3,1]$yin$::jsonb, $yin$北京$yin$, $yin$5e2da54a5ee83454300375b5$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da5655ee83454300375b8$yin$, $yin$test\L01_14.wav$yin$, $yin$mei3guo2$yin$, $yin$[3,2]$yin$::jsonb, $yin$美国$yin$, $yin$5e2da5655ee83454300375b7$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da5805ee83454300375ba$yin$, $yin$test\L01_15.wav$yin$, $yin$niu3yue1$yin$, $yin$[3,1]$yin$::jsonb, $yin$纽约$yin$, $yin$5e2da5805ee83454300375b9$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da5a35ee83454300375bc$yin$, $yin$test\L01_16.wav$yin$, $yin$shi4$yin$, $yin$[4]$yin$::jsonb, $yin$是$yin$, $yin$5e2da5a35ee83454300375bb$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da5bc5ee83454300375be$yin$, $yin$test\L01_17.wav$yin$, $yin$lao3shi1$yin$, $yin$[3,1]$yin$::jsonb, $yin$老师$yin$, $yin$5e2da5bc5ee83454300375bd$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da7415ee83454300375c0$yin$, $yin$test\L01_18.wav$yin$, $yin$ma1$yin$, $yin$[1]$yin$::jsonb, $yin$吗$yin$, $yin$5e2da7415ee83454300375bf$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da7825ee83454300375c2$yin$, $yin$test\L01_19.wav$yin$, $yin$bu4$yin$, $yin$[4]$yin$::jsonb, $yin$不$yin$, $yin$5e2da7825ee83454300375c1$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da79d5ee83454300375c4$yin$, $yin$test\L01_20.wav$yin$, $yin$xue2sheng1$yin$, $yin$[2,1]$yin$::jsonb, $yin$学生$yin$, $yin$5e2da79d5ee83454300375c3$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da7b65ee83454300375c6$yin$, $yin$test\L01_21.wav$yin$, $yin$ye3$yin$, $yin$[3]$yin$::jsonb, $yin$也$yin$, $yin$5e2da7b65ee83454300375c5$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2da7cd5ee83454300375c8$yin$, $yin$test\L01_22.wav$yin$, $yin$ren2$yin$, $yin$[2]$yin$::jsonb, $yin$人$yin$, $yin$5e2da7cd5ee83454300375c7$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f92b46ec8ce2d841aac51$yin$, $yin$test\L02_01.wav$yin$, $yin$gao1wen2zhong1$yin$, $yin$[1,2,1]$yin$::jsonb, $yin$高文中$yin$, $yin$5e2f92b46ec8ce2d841aac50$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f935d6ec8ce2d841aac55$yin$, $yin$test\L02_02.wav$yin$, $yin$gao1$yin$, $yin$[1]$yin$::jsonb, $yin$高$yin$, $yin$5e2f935d6ec8ce2d841aac54$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f93736ec8ce2d841aac57$yin$, $yin$test\L02_03.wav$yin$, $yin$na4$yin$, $yin$[4]$yin$::jsonb, $yin$那$yin$, $yin$5e2f93736ec8ce2d841aac56$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f93b76ec8ce2d841aac59$yin$, $yin$test\L02_05.wav$yin$, $yin$zhao4pian4$yin$, $yin$[4,4]$yin$::jsonb, $yin$照片$yin$, $yin$5e2f93b76ec8ce2d841aac58$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f93fe6ec8ce2d841aac5b$yin$, $yin$test\L02_06.wav$yin$, $yin$zhe4$yin$, $yin$[4]$yin$::jsonb, $yin$这$yin$, $yin$5e2f93fe6ec8ce2d841aac5a$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f942a6ec8ce2d841aac5d$yin$, $yin$test\L02_07.wav$yin$, $yin$ba4ba5$yin$, $yin$[4,5]$yin$::jsonb, $yin$爸爸$yin$, $yin$5e2f942a6ec8ce2d841aac5c$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f94496ec8ce2d841aac5f$yin$, $yin$test\L02_08.wav$yin$, $yin$ma1ma5$yin$, $yin$[1,5]$yin$::jsonb, $yin$妈妈$yin$, $yin$5e2f94496ec8ce2d841aac5e$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f94676ec8ce2d841aac61$yin$, $yin$test\L02_09.wav$yin$, $yin$ge4$yin$, $yin$[4]$yin$::jsonb, $yin$个$yin$, $yin$5e2f94676ec8ce2d841aac60$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f94b66ec8ce2d841aac63$yin$, $yin$test\L02_10.wav$yin$, $yin$nü3$yin$, $yin$[3]$yin$::jsonb, $yin$女$yin$, $yin$5e2f94b66ec8ce2d841aac62$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e2f94f76ec8ce2d841aac65$yin$, $yin$test\L02_11.wav$yin$, $yin$hai2zi4$yin$, $yin$[2,4]$yin$::jsonb, $yin$孩子$yin$, $yin$5e2f94f76ec8ce2d841aac64$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e321f8db8e2713bb872c8ee$yin$, $yin$test\L02_12.wav$yin$, $yin$shei2$yin$, $yin$[2]$yin$::jsonb, $yin$谁$yin$, $yin$5e321f8db8e2713bb872c8ed$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3220cbb8e2713bb872c8f0$yin$, $yin$test\L02_13.wav$yin$, $yin$ta1$yin$, $yin$[1]$yin$::jsonb, $yin$她$yin$, $yin$5e3220cbb8e2713bb872c8ef$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3220ecb8e2713bb872c8f2$yin$, $yin$test\L02_14.wav$yin$, $yin$jie3jie5$yin$, $yin$[3,5]$yin$::jsonb, $yin$姐姐$yin$, $yin$5e3220ecb8e2713bb872c8f1$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3221c4b8e2713bb872c8f4$yin$, $yin$test\L02_15.wav$yin$, $yin$nan2$yin$, $yin$[2]$yin$::jsonb, $yin$男$yin$, $yin$5e3221c4b8e2713bb872c8f3$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3221deb8e2713bb872c8f6$yin$, $yin$test\L02_16.wav$yin$, $yin$di4di5$yin$, $yin$[4,5]$yin$::jsonb, $yin$弟弟$yin$, $yin$5e3221deb8e2713bb872c8f5$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3221f7b8e2713bb872c8f8$yin$, $yin$test\L02_17.wav$yin$, $yin$ta1$yin$, $yin$[1]$yin$::jsonb, $yin$他$yin$, $yin$5e3221f7b8e2713bb872c8f7$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322216b8e2713bb872c8fa$yin$, $yin$test\L02_18.wav$yin$, $yin$da4ge1$yin$, $yin$[4,1]$yin$::jsonb, $yin$大哥$yin$, $yin$5e322216b8e2713bb872c8f9$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322230b8e2713bb872c8fc$yin$, $yin$test\L02_19.wav$yin$, $yin$er3zi4$yin$, $yin$[3,4]$yin$::jsonb, $yin$儿子$yin$, $yin$5e322230b8e2713bb872c8fb$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322244b8e2713bb872c8fe$yin$, $yin$test\L02_20.wav$yin$, $yin$you3$yin$, $yin$[3]$yin$::jsonb, $yin$有$yin$, $yin$5e322244b8e2713bb872c8fd$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322265b8e2713bb872c900$yin$, $yin$test\L02_21.wav$yin$, $yin$nü3er3$yin$, $yin$[3,3]$yin$::jsonb, $yin$女儿$yin$, $yin$5e322265b8e2713bb872c8ff$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322374b8e2713bb872c902$yin$, $yin$test\L02_22.wav$yin$, $yin$mei2$yin$, $yin$[2]$yin$::jsonb, $yin$没$yin$, $yin$5e322374b8e2713bb872c901$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3223a5b8e2713bb872c904$yin$, $yin$test\L02_24.wav$yin$, $yin$jia1$yin$, $yin$[1]$yin$::jsonb, $yin$家$yin$, $yin$5e3223a5b8e2713bb872c903$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3223c3b8e2713bb872c906$yin$, $yin$test\L02_25.wav$yin$, $yin$ji3$yin$, $yin$[3]$yin$::jsonb, $yin$几$yin$, $yin$5e3223c3b8e2713bb872c905$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3223e9b8e2713bb872c908$yin$, $yin$test\L02_26.wav$yin$, $yin$kou3$yin$, $yin$[3]$yin$::jsonb, $yin$口$yin$, $yin$5e3223e9b8e2713bb872c907$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e32240db8e2713bb872c90a$yin$, $yin$test\L02_27.wav$yin$, $yin$ge1ge5$yin$, $yin$[1,5]$yin$::jsonb, $yin$哥哥$yin$, $yin$5e32240db8e2713bb872c909$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322425b8e2713bb872c90c$yin$, $yin$test\L02_28.wav$yin$, $yin$liang3$yin$, $yin$[3]$yin$::jsonb, $yin$两$yin$, $yin$5e322425b8e2713bb872c90b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322444b8e2713bb872c90e$yin$, $yin$test\L02_29.wav$yin$, $yin$mei4mei5$yin$, $yin$[4,5]$yin$::jsonb, $yin$妹妹$yin$, $yin$5e322444b8e2713bb872c90d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3224deb8e2713bb872c910$yin$, $yin$test\L02_23.wav$yin$, $yin$bai2ying1ai4$yin$, $yin$[2,1,4]$yin$::jsonb, $yin$白英爱$yin$, $yin$5e3224deb8e2713bb872c90f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322557b8e2713bb872c912$yin$, $yin$test\L02_31.wav$yin$, $yin$da4jie3$yin$, $yin$[4,3]$yin$::jsonb, $yin$大姐$yin$, $yin$5e322557b8e2713bb872c911$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322573b8e2713bb872c914$yin$, $yin$test\L02_30.wav$yin$, $yin$he2$yin$, $yin$[2]$yin$::jsonb, $yin$和$yin$, $yin$5e322573b8e2713bb872c913$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322589b8e2713bb872c916$yin$, $yin$test\L02_32.wav$yin$, $yin$er4jie3$yin$, $yin$[4,3]$yin$::jsonb, $yin$二姐$yin$, $yin$5e322589b8e2713bb872c915$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e32259db8e2713bb872c918$yin$, $yin$test\L02_33.wav$yin$, $yin$zuo4$yin$, $yin$[4]$yin$::jsonb, $yin$做$yin$, $yin$5e32259db8e2713bb872c917$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3225b7b8e2713bb872c91a$yin$, $yin$test\L02_34.wav$yin$, $yin$gong1zuo4$yin$, $yin$[1,4]$yin$::jsonb, $yin$工作$yin$, $yin$5e3225b7b8e2713bb872c919$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3225d2b8e2713bb872c91c$yin$, $yin$test\L02_35.wav$yin$, $yin$lü4shi1$yin$, $yin$[4,1]$yin$::jsonb, $yin$律师$yin$, $yin$5e3225d2b8e2713bb872c91b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3225f1b8e2713bb872c91e$yin$, $yin$test\L02_36.wav$yin$, $yin$ying1wen2$yin$, $yin$[1,2]$yin$::jsonb, $yin$英文$yin$, $yin$5e3225f1b8e2713bb872c91d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322608b8e2713bb872c920$yin$, $yin$test\L02_37.wav$yin$, $yin$dou1$yin$, $yin$[1]$yin$::jsonb, $yin$都$yin$, $yin$5e322608b8e2713bb872c91f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322628b8e2713bb872c922$yin$, $yin$test\L02_38.wav$yin$, $yin$da4xue2sheng1$yin$, $yin$[4,2,1]$yin$::jsonb, $yin$大学生$yin$, $yin$5e322628b8e2713bb872c921$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e322648b8e2713bb872c924$yin$, $yin$test\L02_39.wav$yin$, $yin$yi1sheng1$yin$, $yin$[1,1]$yin$::jsonb, $yin$医生$yin$, $yin$5e322648b8e2713bb872c923$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f011acb5e372864dce946$yin$, $yin$test\L03_01.wav$yin$, $yin$ying1guo2$yin$, $yin$[1,2]$yin$::jsonb, $yin$英国$yin$, $yin$5e3f011acb5e372864dce945$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0167cb5e372864dce948$yin$, $yin$test\L03_02.wav$yin$, $yin$jiu3yue4$yin$, $yin$[3,4]$yin$::jsonb, $yin$九月$yin$, $yin$5e3f0167cb5e372864dce947$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f02e0cb5e372864dce94a$yin$, $yin$test\L03_03.wav$yin$, $yin$yue4$yin$, $yin$[4]$yin$::jsonb, $yin$月$yin$, $yin$5e3f02e0cb5e372864dce949$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f030bcb5e372864dce94c$yin$, $yin$test\L03_04.wav$yin$, $yin$shi2er4$yin$, $yin$[2,4]$yin$::jsonb, $yin$十二$yin$, $yin$5e3f030bcb5e372864dce94b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f031fcb5e372864dce94e$yin$, $yin$test\L03_05.wav$yin$, $yin$hao4$yin$, $yin$[4]$yin$::jsonb, $yin$号$yin$, $yin$5e3f031fcb5e372864dce94d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f033dcb5e372864dce950$yin$, $yin$test\L03_06.wav$yin$, $yin$xing1qi1$yin$, $yin$[1,1]$yin$::jsonb, $yin$星期$yin$, $yin$5e3f033dcb5e372864dce94f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0357cb5e372864dce952$yin$, $yin$test\L03_07.wav$yin$, $yin$xing1qi1si4$yin$, $yin$[1,1,4]$yin$::jsonb, $yin$星期四$yin$, $yin$5e3f0357cb5e372864dce951$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f036acb5e372864dce954$yin$, $yin$test\L03_08.wav$yin$, $yin$tian1$yin$, $yin$[1]$yin$::jsonb, $yin$天$yin$, $yin$5e3f036acb5e372864dce953$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0384cb5e372864dce956$yin$, $yin$test\L03_09.wav$yin$, $yin$sheng1ri4$yin$, $yin$[1,4]$yin$::jsonb, $yin$生日$yin$, $yin$5e3f0384cb5e372864dce955$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0399cb5e372864dce958$yin$, $yin$test\L03_10.wav$yin$, $yin$sheng1$yin$, $yin$[1]$yin$::jsonb, $yin$生$yin$, $yin$5e3f0399cb5e372864dce957$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f03b4cb5e372864dce95a$yin$, $yin$test\L03_11.wav$yin$, $yin$ri4$yin$, $yin$[4]$yin$::jsonb, $yin$日$yin$, $yin$5e3f03b4cb5e372864dce959$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f03cbcb5e372864dce95c$yin$, $yin$test\L03_12.wav$yin$, $yin$jin1nian2$yin$, $yin$[1,2]$yin$::jsonb, $yin$今年$yin$, $yin$5e3f03cbcb5e372864dce95b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f03ddcb5e372864dce95e$yin$, $yin$test\L03_13.wav$yin$, $yin$nian2$yin$, $yin$[2]$yin$::jsonb, $yin$年$yin$, $yin$5e3f03ddcb5e372864dce95d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f03f0cb5e372864dce960$yin$, $yin$test\L03_14.wav$yin$, $yin$duo1$yin$, $yin$[1]$yin$::jsonb, $yin$多$yin$, $yin$5e3f03f0cb5e372864dce95f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f040ecb5e372864dce962$yin$, $yin$test\L03_15.wav$yin$, $yin$da4$yin$, $yin$[4]$yin$::jsonb, $yin$大$yin$, $yin$5e3f040ecb5e372864dce961$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0430cb5e372864dce964$yin$, $yin$test\L03_16.wav$yin$, $yin$shi2ba1$yin$, $yin$[2,1]$yin$::jsonb, $yin$十八$yin$, $yin$5e3f0430cb5e372864dce963$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0456cb5e372864dce966$yin$, $yin$test\L03_17.wav$yin$, $yin$sui4$yin$, $yin$[4]$yin$::jsonb, $yin$岁$yin$, $yin$5e3f0456cb5e372864dce965$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f04a3cb5e372864dce968$yin$, $yin$test\L03_18.wav$yin$, $yin$chi1$yin$, $yin$[1]$yin$::jsonb, $yin$吃$yin$, $yin$5e3f04a3cb5e372864dce967$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f04bbcb5e372864dce96a$yin$, $yin$test\L03_19.wav$yin$, $yin$fan4$yin$, $yin$[4]$yin$::jsonb, $yin$饭$yin$, $yin$5e3f04bbcb5e372864dce969$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f04fbcb5e372864dce96c$yin$, $yin$test\L03_20.wav$yin$, $yin$zen3me5yang4$yin$, $yin$[3,5,4]$yin$::jsonb, $yin$怎么样$yin$, $yin$5e3f04fbcb5e372864dce96b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0527cb5e372864dce96e$yin$, $yin$test\L03_21.wav$yin$, $yin$tai4...le5$yin$, $yin$[4,5]$yin$::jsonb, $yin$太...了$yin$, $yin$5e3f0527cb5e372864dce96d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0549cb5e372864dce970$yin$, $yin$test\L03_22.wav$yin$, $yin$xie4xie4$yin$, $yin$[4,4]$yin$::jsonb, $yin$谢谢$yin$, $yin$5e3f0549cb5e372864dce96f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0569cb5e372864dce972$yin$, $yin$test\L03_23.wav$yin$, $yin$xi3huan1$yin$, $yin$[3,1]$yin$::jsonb, $yin$喜欢$yin$, $yin$5e3f0569cb5e372864dce971$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0584cb5e372864dce974$yin$, $yin$test\L03_24.wav$yin$, $yin$cai4$yin$, $yin$[4]$yin$::jsonb, $yin$菜$yin$, $yin$5e3f0584cb5e372864dce973$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f05f5cb5e372864dce976$yin$, $yin$test\L03_25.wav$yin$, $yin$hai2shi5$yin$, $yin$[2,5]$yin$::jsonb, $yin$还是$yin$, $yin$5e3f05f5cb5e372864dce975$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f060bcb5e372864dce978$yin$, $yin$test\L03_26.wav$yin$, $yin$ke3shi4$yin$, $yin$[3,4]$yin$::jsonb, $yin$可是$yin$, $yin$5e3f060bcb5e372864dce977$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f062ccb5e372864dce97a$yin$, $yin$test\L03_27.wav$yin$, $yin$wo3men2$yin$, $yin$[3,2]$yin$::jsonb, $yin$我们$yin$, $yin$5e3f062ccb5e372864dce979$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0642cb5e372864dce97c$yin$, $yin$test\L03_28.wav$yin$, $yin$dian3$yin$, $yin$[3]$yin$::jsonb, $yin$点$yin$, $yin$5e3f0642cb5e372864dce97b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f066acb5e372864dce97e$yin$, $yin$test\L03_29.wav$yin$, $yin$ban4$yin$, $yin$[4]$yin$::jsonb, $yin$半$yin$, $yin$5e3f066acb5e372864dce97d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f088acb5e372864dce980$yin$, $yin$test\L03_30.wav$yin$, $yin$wan3shang4$yin$, $yin$[3,4]$yin$::jsonb, $yin$晚上$yin$, $yin$5e3f088acb5e372864dce97f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f08aacb5e372864dce982$yin$, $yin$test\L03_31.wav$yin$, $yin$jian4$yin$, $yin$[4]$yin$::jsonb, $yin$见$yin$, $yin$5e3f08aacb5e372864dce981$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f08cbcb5e372864dce984$yin$, $yin$test\L03_32.wav$yin$, $yin$zai4jian4$yin$, $yin$[4,4]$yin$::jsonb, $yin$再见$yin$, $yin$5e3f08cbcb5e372864dce983$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f08e1cb5e372864dce986$yin$, $yin$test\L03_33.wav$yin$, $yin$zai4$yin$, $yin$[4]$yin$::jsonb, $yin$再$yin$, $yin$5e3f08e1cb5e372864dce985$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0908cb5e372864dce988$yin$, $yin$test\L03_34.wav$yin$, $yin$xian4zai4$yin$, $yin$[4,4]$yin$::jsonb, $yin$现在$yin$, $yin$5e3f0908cb5e372864dce987$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f094ccb5e372864dce98a$yin$, $yin$test\L03_35.wav$yin$, $yin$ke4$yin$, $yin$[4]$yin$::jsonb, $yin$刻$yin$, $yin$5e3f094ccb5e372864dce989$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f09a8cb5e372864dce98c$yin$, $yin$test\L03_36.wav$yin$, $yin$shi4r$yin$, $yin$[4]$yin$::jsonb, $yin$事儿$yin$, $yin$5e3f09a8cb5e372864dce98b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f09becb5e372864dce98e$yin$, $yin$test\L03_37.wav$yin$, $yin$jin1tian1$yin$, $yin$[1,1]$yin$::jsonb, $yin$今天$yin$, $yin$5e3f09becb5e372864dce98d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f09dacb5e372864dce990$yin$, $yin$test\L03_38.wav$yin$, $yin$hen3$yin$, $yin$[3]$yin$::jsonb, $yin$很$yin$, $yin$5e3f09dacb5e372864dce98f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f09eccb5e372864dce992$yin$, $yin$test\L03_39.wav$yin$, $yin$mang2$yin$, $yin$[2]$yin$::jsonb, $yin$忙$yin$, $yin$5e3f09eccb5e372864dce991$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0a03cb5e372864dce994$yin$, $yin$test\L03_40.wav$yin$, $yin$ming2tian1$yin$, $yin$[2,1]$yin$::jsonb, $yin$明天$yin$, $yin$5e3f0a03cb5e372864dce993$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0a1acb5e372864dce996$yin$, $yin$test\L03_41.wav$yin$, $yin$wan3fan4$yin$, $yin$[3,4]$yin$::jsonb, $yin$晚饭$yin$, $yin$5e3f0a1acb5e372864dce995$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0a42cb5e372864dce998$yin$, $yin$test\L03_42.wav$yin$, $yin$wei4shen2me5$yin$, $yin$[4,2,5]$yin$::jsonb, $yin$为什么$yin$, $yin$5e3f0a42cb5e372864dce997$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0a62cb5e372864dce99a$yin$, $yin$test\L03_43.wav$yin$, $yin$yin1wei4$yin$, $yin$[1,4]$yin$::jsonb, $yin$因为$yin$, $yin$5e3f0a62cb5e372864dce999$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0a8acb5e372864dce99c$yin$, $yin$test\L03_44.wav$yin$, $yin$ hai2$yin$, $yin$[2]$yin$::jsonb, $yin$还$yin$, $yin$5e3f0a8acb5e372864dce99b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0aa3cb5e372864dce99e$yin$, $yin$test\L03_45.wav$yin$, $yin$ tong2xue2$yin$, $yin$[2,2]$yin$::jsonb, $yin$同学$yin$, $yin$5e3f0aa3cb5e372864dce99d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0acecb5e372864dce9a0$yin$, $yin$test\L03_46.wav$yin$, $yin$ ren4shi5$yin$, $yin$[4,5]$yin$::jsonb, $yin$认识$yin$, $yin$5e3f0acecb5e372864dce99f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e3f0af2cb5e372864dce9a2$yin$, $yin$test\L03_47.wav$yin$, $yin$peng2you5$yin$, $yin$[2,5]$yin$::jsonb, $yin$朋友$yin$, $yin$5e3f0af2cb5e372864dce9a1$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b327b9cf8732c54a77c5c$yin$, $yin$test\L04_01.wav$yin$, $yin$zhou1mou4$yin$, $yin$[1,4]$yin$::jsonb, $yin$周某$yin$, $yin$5e4b327b9cf8732c54a77c5b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b329a9cf8732c54a77c5e$yin$, $yin$test\L04_02.wav$yin$, $yin$da3qiu2$yin$, $yin$[3,2]$yin$::jsonb, $yin$打球$yin$, $yin$5e4b329a9cf8732c54a77c5d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b32df9cf8732c54a77c60$yin$, $yin$test\L04_03.wav$yin$, $yin$da3$yin$, $yin$[3]$yin$::jsonb, $yin$打$yin$, $yin$5e4b32df9cf8732c54a77c5f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b33079cf8732c54a77c62$yin$, $yin$test\L04_04.wav$yin$, $yin$qiu2$yin$, $yin$[2]$yin$::jsonb, $yin$球$yin$, $yin$5e4b33079cf8732c54a77c61$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b331c9cf8732c54a77c64$yin$, $yin$test\L04_05.wav$yin$, $yin$kan4$yin$, $yin$[4]$yin$::jsonb, $yin$看$yin$, $yin$5e4b331c9cf8732c54a77c63$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b33369cf8732c54a77c66$yin$, $yin$test\L04_06.wav$yin$, $yin$dian4shi4$yin$, $yin$[4,4]$yin$::jsonb, $yin$电视$yin$, $yin$5e4b33369cf8732c54a77c65$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b33459cf8732c54a77c68$yin$, $yin$test\L04_07.wav$yin$, $yin$dian4$yin$, $yin$[4]$yin$::jsonb, $yin$电$yin$, $yin$5e4b33459cf8732c54a77c67$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b335b9cf8732c54a77c6a$yin$, $yin$test\L04_08.wav$yin$, $yin$shi4$yin$, $yin$[4]$yin$::jsonb, $yin$视$yin$, $yin$5e4b335b9cf8732c54a77c69$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b337f9cf8732c54a77c6c$yin$, $yin$test\L04_09.wav$yin$, $yin$chang4ge1$yin$, $yin$[4,1]$yin$::jsonb, $yin$唱歌$yin$, $yin$5e4b337f9cf8732c54a77c6b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b338b9cf8732c54a77c6e$yin$, $yin$test\L04_10.wav$yin$, $yin$chang4$yin$, $yin$[4]$yin$::jsonb, $yin$唱$yin$, $yin$5e4b338b9cf8732c54a77c6d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b33a99cf8732c54a77c70$yin$, $yin$test\L04_11.wav$yin$, $yin$ge1$yin$, $yin$[1]$yin$::jsonb, $yin$歌$yin$, $yin$5e4b33a99cf8732c54a77c6f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b33c69cf8732c54a77c72$yin$, $yin$test\L04_12.wav$yin$, $yin$tiao4wu3$yin$, $yin$[4,3]$yin$::jsonb, $yin$跳舞$yin$, $yin$5e4b33c69cf8732c54a77c71$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b33d09cf8732c54a77c74$yin$, $yin$test\L04_13.wav$yin$, $yin$tiao4$yin$, $yin$[4]$yin$::jsonb, $yin$跳$yin$, $yin$5e4b33d09cf8732c54a77c73$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b33e59cf8732c54a77c76$yin$, $yin$test\L04_14.wav$yin$, $yin$wu3$yin$, $yin$[3]$yin$::jsonb, $yin$舞$yin$, $yin$5e4b33e59cf8732c54a77c75$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b33f89cf8732c54a77c78$yin$, $yin$test\L04_15.wav$yin$, $yin$ting1$yin$, $yin$[1]$yin$::jsonb, $yin$听$yin$, $yin$5e4b33f89cf8732c54a77c77$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b340e9cf8732c54a77c7a$yin$, $yin$test\L04_16.wav$yin$, $yin$yin1yue4$yin$, $yin$[1,4]$yin$::jsonb, $yin$音乐$yin$, $yin$5e4b340e9cf8732c54a77c79$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b341e9cf8732c54a77c7c$yin$, $yin$test\L04_17.wav$yin$, $yin$shu1$yin$, $yin$[1]$yin$::jsonb, $yin$书$yin$, $yin$5e4b341e9cf8732c54a77c7b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b34329cf8732c54a77c7e$yin$, $yin$test\L04_18.wav$yin$, $yin$dui4$yin$, $yin$[4]$yin$::jsonb, $yin$对$yin$, $yin$5e4b34329cf8732c54a77c7d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b34519cf8732c54a77c80$yin$, $yin$test\L04_19.wav$yin$, $yin$you3de5$yin$, $yin$[3,5]$yin$::jsonb, $yin$有的$yin$, $yin$5e4b34519cf8732c54a77c7f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b347a9cf8732c54a77c82$yin$, $yin$test\L04_20.wav$yin$, $yin$shi2hou5$yin$, $yin$[2,5]$yin$::jsonb, $yin$时候$yin$, $yin$5e4b347a9cf8732c54a77c81$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b34969cf8732c54a77c84$yin$, $yin$test\L04_21.wav$yin$, $yin$dian4ying3$yin$, $yin$[4,3]$yin$::jsonb, $yin$电影$yin$, $yin$5e4b34969cf8732c54a77c83$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b34a69cf8732c54a77c86$yin$, $yin$test\L04_22.wav$yin$, $yin$ying3$yin$, $yin$[3]$yin$::jsonb, $yin$影$yin$, $yin$5e4b34a69cf8732c54a77c85$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b34c69cf8732c54a77c88$yin$, $yin$test\L04_23.wav$yin$, $yin$chang2chang2$yin$, $yin$[2,2]$yin$::jsonb, $yin$常常$yin$, $yin$5e4b34c69cf8732c54a77c87$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b35619cf8732c54a77c8a$yin$, $yin$test\L04_24.wav$yin$, $yin$na4$yin$, $yin$[4]$yin$::jsonb, $yin$那$yin$, $yin$5e4b35619cf8732c54a77c89$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b35799cf8732c54a77c8c$yin$, $yin$test\L04_25.wav$yin$, $yin$qu4$yin$, $yin$[4]$yin$::jsonb, $yin$去$yin$, $yin$5e4b35799cf8732c54a77c8b$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b35999cf8732c54a77c8e$yin$, $yin$test\L04_26.wav$yin$, $yin$wai4guo2$yin$, $yin$[4,2]$yin$::jsonb, $yin$外国$yin$, $yin$5e4b35999cf8732c54a77c8d$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b35af9cf8732c54a77c90$yin$, $yin$test\L04_27.wav$yin$, $yin$qing3ke4$yin$, $yin$[3,4]$yin$::jsonb, $yin$请客$yin$, $yin$5e4b35af9cf8732c54a77c8f$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b35d79cf8732c54a77c92$yin$, $yin$test\L04_28.wav$yin$, $yin$zuo2tian1$yin$, $yin$[2,1]$yin$::jsonb, $yin$昨天$yin$, $yin$5e4b35d79cf8732c54a77c91$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e4b35f99cf8732c54a77c94$yin$, $yin$test\L04_29.wav$yin$, $yin$suo3yi3$yin$, $yin$[3,3]$yin$::jsonb, $yin$所以$yin$, $yin$5e4b35f99cf8732c54a77c93$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56efeaab742f04b0c5cfc7$yin$, $yin$test\L04_30.wav$yin$, $yin$xiao3$yin$, $yin$[3]$yin$::jsonb, $yin$小$yin$, $yin$5e56efeaab742f04b0c5cfc6$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f00bab742f04b0c5cfc9$yin$, $yin$test\L04_31.wav$yin$, $yin$hao3jiu3$yin$, $yin$[3,3]$yin$::jsonb, $yin$好久$yin$, $yin$5e56f00bab742f04b0c5cfc8$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f023ab742f04b0c5cfcb$yin$, $yin$test\L04_32.wav$yin$, $yin$hao3$yin$, $yin$[3]$yin$::jsonb, $yin$好$yin$, $yin$5e56f023ab742f04b0c5cfca$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f041ab742f04b0c5cfcd$yin$, $yin$test\L04_33.wav$yin$, $yin$jiu3$yin$, $yin$[3]$yin$::jsonb, $yin$久$yin$, $yin$5e56f041ab742f04b0c5cfcc$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f05bab742f04b0c5cfcf$yin$, $yin$test\L04_34.wav$yin$, $yin$bu2cuo4$yin$, $yin$[2,4]$yin$::jsonb, $yin$不错$yin$, $yin$5e56f05bab742f04b0c5cfce$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f06cab742f04b0c5cfd1$yin$, $yin$test\L04_35.wav$yin$, $yin$cuo4$yin$, $yin$[4]$yin$::jsonb, $yin$错$yin$, $yin$5e56f06cab742f04b0c5cfd0$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f0feab742f04b0c5cfd3$yin$, $yin$test\L04_36.wav$yin$, $yin$xiang3$yin$, $yin$[3]$yin$::jsonb, $yin$想$yin$, $yin$5e56f0feab742f04b0c5cfd2$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f116ab742f04b0c5cfd5$yin$, $yin$test\L04_37.wav$yin$, $yin$jue2de5$yin$, $yin$[2,5]$yin$::jsonb, $yin$觉得$yin$, $yin$5e56f116ab742f04b0c5cfd4$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f2c6ab742f04b0c5cfd7$yin$, $yin$test\L04_38.wav$yin$, $yin$you3yi4si5$yin$, $yin$[3,4,5]$yin$::jsonb, $yin$有意思$yin$, $yin$5e56f2c6ab742f04b0c5cfd6$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f2d6ab742f04b0c5cfd9$yin$, $yin$test\L04_39.wav$yin$, $yin$yi4si5$yin$, $yin$[4,5]$yin$::jsonb, $yin$意思$yin$, $yin$5e56f2d6ab742f04b0c5cfd8$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f308ab742f04b0c5cfdb$yin$, $yin$test\L04_40.wav$yin$, $yin$zhi3$yin$, $yin$[3]$yin$::jsonb, $yin$只$yin$, $yin$5e56f308ab742f04b0c5cfda$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f325ab742f04b0c5cfdd$yin$, $yin$test\L04_42.wav$yin$, $yin$shui4jiao4$yin$, $yin$[4,4]$yin$::jsonb, $yin$睡觉$yin$, $yin$5e56f325ab742f04b0c5cfdc$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f338ab742f04b0c5cfdf$yin$, $yin$test\L04_42.wav$yin$, $yin$shui4$yin$, $yin$[4]$yin$::jsonb, $yin$睡$yin$, $yin$5e56f338ab742f04b0c5cfde$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f352ab742f04b0c5cfe1$yin$, $yin$test\L04_43.wav$yin$, $yin$jiao4$yin$, $yin$[4]$yin$::jsonb, $yin$觉$yin$, $yin$5e56f352ab742f04b0c5cfe0$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f36aab742f04b0c5cfe3$yin$, $yin$test\L04_44.wav$yin$, $yin$suan4le5$yin$, $yin$[4,5]$yin$::jsonb, $yin$算了$yin$, $yin$5e56f36aab742f04b0c5cfe2$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f380ab742f04b0c5cfe5$yin$, $yin$test\L04_45.wav$yin$, $yin$zhao3$yin$, $yin$[3]$yin$::jsonb, $yin$找$yin$, $yin$5e56f380ab742f04b0c5cfe4$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f395ab742f04b0c5cfe7$yin$, $yin$test\L04_46.wav$yin$, $yin$bie2ren2$yin$, $yin$[2,2]$yin$::jsonb, $yin$别人$yin$, $yin$5e56f395ab742f04b0c5cfe6$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e56f3abab742f04b0c5cfe9$yin$, $yin$test\L04_47.wav$yin$, $yin$bie2de5$yin$, $yin$[2,5]$yin$::jsonb, $yin$别的$yin$, $yin$5e56f3abab742f04b0c5cfe8$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7675f87588f640dc7b9009$yin$, $yin$test\L05_01.wav$yin$, $yin$gao1xiao3yin1$yin$, $yin$[1,3,1]$yin$::jsonb, $yin$高小音$yin$, $yin$5e7675f87588f640dc7b9008$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7677c67588f640dc7b900d$yin$, $yin$test\L05_02.wav$yin$, $yin$ya5$yin$, $yin$[5]$yin$::jsonb, $yin$呀$yin$, $yin$5e7677c67588f640dc7b900c$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7677e67588f640dc7b900f$yin$, $yin$test\L05_03.wav$yin$, $yin$jin4$yin$, $yin$[4]$yin$::jsonb, $yin$进$yin$, $yin$5e7677e67588f640dc7b900e$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7678017588f640dc7b9011$yin$, $yin$test\L05_04.wav$yin$, $yin$kuai4$yin$, $yin$[4]$yin$::jsonb, $yin$快$yin$, $yin$5e7678017588f640dc7b9010$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7678457588f640dc7b9013$yin$, $yin$test\L05_05.wav$yin$, $yin$jin4lai5$yin$, $yin$[4,5]$yin$::jsonb, $yin$进来$yin$, $yin$5e7678457588f640dc7b9012$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7678627588f640dc7b9015$yin$, $yin$test\L05_06.wav$yin$, $yin$lai2$yin$, $yin$[2]$yin$::jsonb, $yin$来$yin$, $yin$5e7678627588f640dc7b9014$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e76788f7588f640dc7b9017$yin$, $yin$test\L05_07.wav$yin$, $yin$jie4shao4$yin$, $yin$[4,4]$yin$::jsonb, $yin$介绍$yin$, $yin$5e76788f7588f640dc7b9016$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7678ad7588f640dc7b9019$yin$, $yin$test\L05_08.wav$yin$, $yin$yi2xia4$yin$, $yin$[2,4]$yin$::jsonb, $yin$一下$yin$, $yin$5e7678ad7588f640dc7b9018$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7678c77588f640dc7b901b$yin$, $yin$test\L05_09.wav$yin$, $yin$gao1xing4$yin$, $yin$[1,4]$yin$::jsonb, $yin$高兴$yin$, $yin$5e7678c77588f640dc7b901a$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7678f07588f640dc7b901d$yin$, $yin$test\L05_10.wav$yin$, $yin$piao4liang5$yin$, $yin$[4,5]$yin$::jsonb, $yin$漂亮$yin$, $yin$5e7678f07588f640dc7b901c$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7679247588f640dc7b901f$yin$, $yin$test\L05_11.wav$yin$, $yin$zuo4$yin$, $yin$[4]$yin$::jsonb, $yin$坐$yin$, $yin$5e7679247588f640dc7b901e$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e76793b7588f640dc7b9021$yin$, $yin$test\L05_12.wav$yin$, $yin$zai4$yin$, $yin$[4]$yin$::jsonb, $yin$在$yin$, $yin$5e76793b7588f640dc7b9020$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767a087588f640dc7b9023$yin$, $yin$test\L05_13.wav$yin$, $yin$nar3$yin$, $yin$[3]$yin$::jsonb, $yin$哪儿$yin$, $yin$5e767a087588f640dc7b9022$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767a5d7588f640dc7b9025$yin$, $yin$test\L05_14.wav$yin$, $yin$xue2xiao4$yin$, $yin$[2,4]$yin$::jsonb, $yin$学校$yin$, $yin$5e767a5d7588f640dc7b9024$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767a8b7588f640dc7b9027$yin$, $yin$test\L05_15.wav$yin$, $yin$he1$yin$, $yin$[1]$yin$::jsonb, $yin$喝$yin$, $yin$5e767a8b7588f640dc7b9026$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767aba7588f640dc7b9029$yin$, $yin$test\L05_16.wav$yin$, $yin$dianr3$yin$, $yin$[3]$yin$::jsonb, $yin$点儿$yin$, $yin$5e767aba7588f640dc7b9028$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767b217588f640dc7b902b$yin$, $yin$test\L05_17.wav$yin$, $yin$cha2$yin$, $yin$[2]$yin$::jsonb, $yin$茶$yin$, $yin$5e767b217588f640dc7b902a$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767c501754d14874107779$yin$, $yin$test\L05_18.wav$yin$, $yin$ka1fei1$yin$, $yin$[1,1]$yin$::jsonb, $yin$咖啡$yin$, $yin$5e767c501754d14874107778$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767cf81754d1487410777b$yin$, $yin$test\L05_19.wav$yin$, $yin$ba5$yin$, $yin$[5]$yin$::jsonb, $yin$吧$yin$, $yin$5e767cf81754d1487410777a$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767d1a1754d1487410777d$yin$, $yin$test\L05_20.wav$yin$, $yin$yao4$yin$, $yin$[4]$yin$::jsonb, $yin$要$yin$, $yin$5e767d1a1754d1487410777c$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767d431754d1487410777f$yin$, $yin$test\L05_21.wav$yin$, $yin$ping2$yin$, $yin$[2]$yin$::jsonb, $yin$瓶$yin$, $yin$5e767d431754d1487410777e$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767d621754d14874107781$yin$, $yin$test\L05_22.wav$yin$, $yin$ke3le4$yin$, $yin$[3,4]$yin$::jsonb, $yin$可乐$yin$, $yin$5e767d621754d14874107780$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767da11754d14874107783$yin$, $yin$test\L05_23.wav$yin$, $yin$ke3yi3$yin$, $yin$[3,3]$yin$::jsonb, $yin$可以$yin$, $yin$5e767da11754d14874107782$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767dce1754d14874107785$yin$, $yin$test\L05_24.wav$yin$, $yin$du4bu5qi3$yin$, $yin$[4,5,3]$yin$::jsonb, $yin$对不起$yin$, $yin$5e767dce1754d14874107784$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767dee1754d14874107787$yin$, $yin$test\L05_25.wav$yin$, $yin$gei3$yin$, $yin$[3]$yin$::jsonb, $yin$给$yin$, $yin$5e767dee1754d14874107786$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767e0c1754d14874107789$yin$, $yin$test\L05_26.wav$yin$, $yin$bei1$yin$, $yin$[1]$yin$::jsonb, $yin$杯$yin$, $yin$5e767e0c1754d14874107788$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767e231754d1487410778b$yin$, $yin$test\L05_27.wav$yin$, $yin$shui3$yin$, $yin$[3]$yin$::jsonb, $yin$水$yin$, $yin$5e767e231754d1487410778a$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767e941754d1487410778d$yin$, $yin$test\L05_28.wav$yin$, $yin$wanr2$yin$, $yin$[2]$yin$::jsonb, $yin$玩儿$yin$, $yin$5e767e941754d1487410778c$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767ead1754d1487410778f$yin$, $yin$test\L05_29.wav$yin$, $yin$le5$yin$, $yin$[5]$yin$::jsonb, $yin$了$yin$, $yin$5e767ead1754d1487410778e$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767eda1754d14874107791$yin$, $yin$test\L05_30.wav$yin$, $yin$tu2shu1guan3$yin$, $yin$[2,1,3]$yin$::jsonb, $yin$图书馆$yin$, $yin$5e767eda1754d14874107790$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767f0d1754d14874107793$yin$, $yin$test\L05_31.wav$yin$, $yin$yi4qi2$yin$, $yin$[4,2]$yin$::jsonb, $yin$一起$yin$, $yin$5e767f0d1754d14874107792$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767fb31754d14874107797$yin$, $yin$test\L05_32.wav$yin$, $yin$liao2tianr1$yin$, $yin$[2,1]$yin$::jsonb, $yin$聊天儿$yin$, $yin$5e767fb31754d14874107796$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767fc91754d14874107799$yin$, $yin$test\L05_34.wav$yin$, $yin$liao2$yin$, $yin$[2]$yin$::jsonb, $yin$聊$yin$, $yin$5e767fc91754d14874107798$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e767fe81754d1487410779b$yin$, $yin$test\L05_35.wav$yin$, $yin$tian1$yin$, $yin$[1]$yin$::jsonb, $yin$天$yin$, $yin$5e767fe81754d1487410779a$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7680131754d1487410779d$yin$, $yin$test\L05_36.wav$yin$, $yin$cai2$yin$, $yin$[2]$yin$::jsonb, $yin$才$yin$, $yin$5e7680131754d1487410779c$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7680371754d1487410779f$yin$, $yin$test\L05_37.wav$yin$, $yin$hui2jia1$yin$, $yin$[2,1]$yin$::jsonb, $yin$回家$yin$, $yin$5e7680371754d1487410779e$yin$);
-INSERT INTO "words" ("_id", "audioFile", "pinyin", "correctTone", "character", "native_recording_id") VALUES ($yin$5e7680621754d148741077a1$yin$, $yin$test\L05_38.wav$yin$, $yin$hui2$yin$, $yin$[2]$yin$::jsonb, $yin$回$yin$, $yin$5e7680621754d148741077a0$yin$);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$1 Dialogue 1$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$1 Dialogue 2$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$2 Dialogue 1$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$2 Dialogue 2$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$3 Dialogue 1$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$3 Dialogue 2$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$4 Dialogue 1$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$4 Dialogue 2$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5 Dialogue 1$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lessons" ("_id", "name", "description", "language", "is_quiz", "quizSections") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5 Dialogue 2$yin$, $yin$$yin$, NULL, FALSE, $yin$[1,2,3,4]$yin$::jsonb);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da29c5ee834543003759d$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da39c5ee83454300375a0$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da3c65ee83454300375a2$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da4095ee83454300375a4$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da4525ee83454300375a6$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da46a5ee83454300375a8$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da4c55ee83454300375aa$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da4d95ee83454300375ac$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da4ef5ee83454300375ae$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da5055ee83454300375b0$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e2da8035ee83454300375c9$yin$, $yin$5e2da5175ee83454300375b2$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da5315ee83454300375b4$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da54a5ee83454300375b6$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da5655ee83454300375b8$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da5805ee83454300375ba$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da5a35ee83454300375bc$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da5bc5ee83454300375be$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da7415ee83454300375c0$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da7825ee83454300375c2$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da79d5ee83454300375c4$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da7b65ee83454300375c6$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e322695b8e2713bb872c925$yin$, $yin$5e2da7cd5ee83454300375c8$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f92b46ec8ce2d841aac51$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f935d6ec8ce2d841aac55$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f93736ec8ce2d841aac57$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f93b76ec8ce2d841aac59$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f93fe6ec8ce2d841aac5b$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f942a6ec8ce2d841aac5d$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f94496ec8ce2d841aac5f$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f94676ec8ce2d841aac61$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f94b66ec8ce2d841aac63$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e2f94f76ec8ce2d841aac65$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e321f8db8e2713bb872c8ee$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e3220cbb8e2713bb872c8f0$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e3220ecb8e2713bb872c8f2$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e3221c4b8e2713bb872c8f4$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e3221deb8e2713bb872c8f6$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e3221f7b8e2713bb872c8f8$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e322216b8e2713bb872c8fa$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e322230b8e2713bb872c8fc$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e322244b8e2713bb872c8fe$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e322265b8e2713bb872c900$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b717d136b0a2660679bc7$yin$, $yin$5e322374b8e2713bb872c902$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e3223a5b8e2713bb872c904$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e3223c3b8e2713bb872c906$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e3223e9b8e2713bb872c908$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e32240db8e2713bb872c90a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e322425b8e2713bb872c90c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e322444b8e2713bb872c90e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e3224deb8e2713bb872c910$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e322557b8e2713bb872c912$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e322573b8e2713bb872c914$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e322589b8e2713bb872c916$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e32259db8e2713bb872c918$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e3225b7b8e2713bb872c91a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e3225d2b8e2713bb872c91c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e3225f1b8e2713bb872c91e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e322608b8e2713bb872c920$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e322628b8e2713bb872c922$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3b7193136b0a2660679bc8$yin$, $yin$5e322648b8e2713bb872c924$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f011acb5e372864dce946$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0167cb5e372864dce948$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f02e0cb5e372864dce94a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f030bcb5e372864dce94c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f031fcb5e372864dce94e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f033dcb5e372864dce950$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0357cb5e372864dce952$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f036acb5e372864dce954$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0384cb5e372864dce956$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0399cb5e372864dce958$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f03b4cb5e372864dce95a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f03cbcb5e372864dce95c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f03ddcb5e372864dce95e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f03f0cb5e372864dce960$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f040ecb5e372864dce962$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0430cb5e372864dce964$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0456cb5e372864dce966$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f04a3cb5e372864dce968$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f04bbcb5e372864dce96a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f04fbcb5e372864dce96c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0527cb5e372864dce96e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0549cb5e372864dce970$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0569cb5e372864dce972$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0584cb5e372864dce974$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f05f5cb5e372864dce976$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f060bcb5e372864dce978$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f062ccb5e372864dce97a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f0642cb5e372864dce97c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f066acb5e372864dce97e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f088acb5e372864dce980$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f08aacb5e372864dce982$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f08cbcb5e372864dce984$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b54cb5e372864dce9a3$yin$, $yin$5e3f08e1cb5e372864dce986$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f0908cb5e372864dce988$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f094ccb5e372864dce98a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f09a8cb5e372864dce98c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f09becb5e372864dce98e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f09dacb5e372864dce990$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f09eccb5e372864dce992$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f0a03cb5e372864dce994$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f0a1acb5e372864dce996$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f0a42cb5e372864dce998$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f0a62cb5e372864dce99a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f0a8acb5e372864dce99c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f0aa3cb5e372864dce99e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f0acecb5e372864dce9a0$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e3f0b6fcb5e372864dce9a4$yin$, $yin$5e3f0af2cb5e372864dce9a2$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b327b9cf8732c54a77c5c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b329a9cf8732c54a77c5e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b32df9cf8732c54a77c60$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b33079cf8732c54a77c62$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b331c9cf8732c54a77c64$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b33369cf8732c54a77c66$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b33459cf8732c54a77c68$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b335b9cf8732c54a77c6a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b337f9cf8732c54a77c6c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b338b9cf8732c54a77c6e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b33a99cf8732c54a77c70$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b33c69cf8732c54a77c72$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b33d09cf8732c54a77c74$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b33e59cf8732c54a77c76$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b33f89cf8732c54a77c78$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b340e9cf8732c54a77c7a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b341e9cf8732c54a77c7c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b34329cf8732c54a77c7e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b34519cf8732c54a77c80$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b347a9cf8732c54a77c82$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b34969cf8732c54a77c84$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b34a69cf8732c54a77c86$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b34c69cf8732c54a77c88$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b35619cf8732c54a77c8a$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b35799cf8732c54a77c8c$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b35999cf8732c54a77c8e$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b35af9cf8732c54a77c90$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b35d79cf8732c54a77c92$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f425ab742f04b0c5cfea$yin$, $yin$5e4b35f99cf8732c54a77c94$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56efeaab742f04b0c5cfc7$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f00bab742f04b0c5cfc9$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f023ab742f04b0c5cfcb$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f041ab742f04b0c5cfcd$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f05bab742f04b0c5cfcf$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f06cab742f04b0c5cfd1$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f0feab742f04b0c5cfd3$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f116ab742f04b0c5cfd5$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f2c6ab742f04b0c5cfd7$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f2d6ab742f04b0c5cfd9$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f308ab742f04b0c5cfdb$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f325ab742f04b0c5cfdd$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f338ab742f04b0c5cfdf$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f352ab742f04b0c5cfe1$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f36aab742f04b0c5cfe3$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f380ab742f04b0c5cfe5$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f395ab742f04b0c5cfe7$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e56f446ab742f04b0c5cfeb$yin$, $yin$5e56f3abab742f04b0c5cfe9$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7675f87588f640dc7b9009$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7677c67588f640dc7b900d$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7677e67588f640dc7b900f$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7678017588f640dc7b9011$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7678457588f640dc7b9013$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7678627588f640dc7b9015$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e76788f7588f640dc7b9017$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7678ad7588f640dc7b9019$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7678c77588f640dc7b901b$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7678f07588f640dc7b901d$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e7679247588f640dc7b901f$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e76793b7588f640dc7b9021$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767a087588f640dc7b9023$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767a5d7588f640dc7b9025$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767a8b7588f640dc7b9027$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767aba7588f640dc7b9029$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767b217588f640dc7b902b$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767c501754d14874107779$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767cf81754d1487410777b$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767d1a1754d1487410777d$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767d431754d1487410777f$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767d621754d14874107781$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767da11754d14874107783$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767dce1754d14874107785$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767dee1754d14874107787$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767e0c1754d14874107789$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680cb1754d148741077a2$yin$, $yin$5e767e231754d1487410778b$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e767e941754d1487410778d$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e767ead1754d1487410778f$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e767eda1754d14874107791$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e767f0d1754d14874107793$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e767fb31754d14874107797$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e767fc91754d14874107799$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e767fe81754d1487410779b$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e7680131754d1487410779d$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e7680371754d1487410779f$yin$);
-INSERT INTO "lesson_words" ("lesson", "word") VALUES ($yin$5e7680ee1754d148741077a3$yin$, $yin$5e7680621754d148741077a1$yin$);
-COMMIT;
+');
+
+
+--
+-- Data for Name: quiz_scores; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+
+
+--
+-- Data for Name: quizscore_recordings; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+
+
+--
+-- Data for Name: recordings; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+
+
+--
+-- Data for Name: session; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+INSERT INTO public.session VALUES ('LMRSYNDcS5k7gHDbYPA4tCL4-H2P23JM', '{"cookie":{"originalMaxAge":1800000,"expires":"2026-11-24T21:03:52.982Z","httpOnly":true,"path":"/"}}', '2026-11-24 21:14:54');
+
+
+--
+-- Data for Name: users; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+INSERT INTO public.users VALUES ('5e2da1e25ee834543003759b', '99', '$argon2i$v=19$m=4096,t=3,p=1$1MFs/LTicuNQv18Chb6ZvEz5T6HripxDnqfCKnWw5NA$F4dn9l4u0grNsZfz+O67Cu186vAM/iiULR6ccNm1PSg', 'd4c16cfcb4e272e350bf5f0285be99bc4cf94fa1eb8a9c439ea7c22a75b0e4d0', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dace35ee83454300375cb', '01', '$argon2i$v=19$m=4096,t=3,p=1$NQ9sMztpDS7RLathMmHRp5UP0vAfq9CJHDMXecS1bnM$TsX6H/iwApc3NJcGCx7RiVJs1fCzEoPCbNV9hRto3qE', '350f6c333b690d2ed12dab613261d1a7950fd2f01fabd0891c331779c4b56e73', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2daced5ee83454300375cc', '02', '$argon2i$v=19$m=4096,t=3,p=1$4oWPwm8lM6RC24ekcLXFBRcFEcYA2NhRhdpOxdS5qGE$l+G7v67bZM6xjOtXl/ksk8GZKdnpUiomy4IEcBTeisM', 'e2858fc26f2533a442db87a470b5c505170511c600d8d85185da4ec5d4b9a861', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dad2f5ee83454300375cd', '03', '$argon2i$v=19$m=4096,t=3,p=1$DWOY8OukodMexESe1YAzca0ta9OSuFJTl6ExZo0xDTI$Mv6jsRp+04FFchtxzkPYJYKpqdjeiAoBSppJV5v8R4A', '0d6398f0eba4a1d31ec4449ed5803371ad2d6bd392b8525397a131668d310d32', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dad4b5ee83454300375ce', '04', '$argon2i$v=19$m=4096,t=3,p=1$ydHepEKBW8E0+yI3yqpTBeYomGOQ7dgU50Ti8I/kic4$xt/6Yq0NYQyazB6HhJBu5W2UZZRlfWqwNtGLRtA5oOY', 'c9d1dea442815bc134fb2237caaa5305e628986390edd814e744e2f08fe489ce', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dad875ee83454300375d0', '06', '$argon2i$v=19$m=4096,t=3,p=1$qnsyXUUqj1LuihHN3IkJWrt5UEAIpN59kuLJMrKq1qY$X+KNYKoMw7N+vD2NfMrouaPAarPvOn2DvZGwoGPZhSk', 'aa7b325d452a8f52ee8a11cddc89095abb79504008a4de7d92e2c932b2aad6a6', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dadf05ee83454300375d1', '07', '$argon2i$v=19$m=4096,t=3,p=1$f2p35DIFMABICW1aU53g0Wp3y4HrPMCdd7wg+lD6Z4g$YE3NS7n06R/dwVabFNZDMeR/PmaYigDza4CSQAnj+VI', '7f6a77e43205300048096d5a539de0d16a77cb81eb3cc09d77bc20fa50fa6788', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dae0b5ee83454300375d2', '08', '$argon2i$v=19$m=4096,t=3,p=1$9v4uRUoI/FT+wG3LnbTpsds+yyV7J33ZGPsrfYd2GsU$rwFAICLWZEv89tU0Zl7KjGsjm7+V+TLgnaazZC/TEug', 'f6fe2e454a08fc54fec06dcb9db4e9b1db3ecb257b277dd918fb2b7d87761ac5', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dae2b5ee83454300375d3', '09', '$argon2i$v=19$m=4096,t=3,p=1$Aq8dRlPtfrAoYYuebchxIhHNJGL/ipy9iC7t5q8OhkU$8pVxzs/9550SlKqzvhkqjzgEVZscfByVD63d+BArt1E', '02af1d4653ed7eb028618b9e6dc8712211cd2462ff8a9cbd882eede6af0e8645', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dae4b5ee83454300375d4', '10', '$argon2i$v=19$m=4096,t=3,p=1$kGUm+JsiupDWKFqw08y0He7Fqjfxf6N0UPOTf/LQY7M$DTxhngZrTa8ijxCG0PnQhwfg3ZGdGhamg1gnrHGabQ8', '906526f89b22ba90d6285ab0d3ccb41deec5aa37f17fa37450f3937ff2d063b3', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dae735ee83454300375d5', '11', '$argon2i$v=19$m=4096,t=3,p=1$bVKgWH9Cqk5Aci6emP8EUmn8MDAoGER9kb2I3mkINfA$BDe4tXXwYO19sE4OfgrZz+jlSyO7i4tVUEnQMHZv+BA', '6d52a0587f42aa4e40722e9e98ff045269fc30302818447d91bd88de690835f0', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2dae9b5ee83454300375d6', '12', '$argon2i$v=19$m=4096,t=3,p=1$X3C4mnKI9mmTslKXqFyLMziJdsyffYwMHY3V+bjAMaQ$0CWyypGuvNqTxyXTR2B+RhA7WdFAvx0sH97OAsJO3Ks', '5f70b89a7288f66993b25297a85c8b33388976cc9f7d8c0c1d8dd5f9b8c031a4', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2daed15ee83454300375d7', '05', '$argon2i$v=19$m=4096,t=3,p=1$8tbs93vtlqgfNPfOwwywLmHdyzGEnK9gbzNkCibjq1k$aiD6Me/vCk9mOosTgbKbtqBxt4OZ2Om3fHDzkTFuESg', 'f2d6ecf77bed96a81f34f7cec30cb02e61ddcb31849caf606f33640a26e3ab59', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('5e2f92536ec8ce2d841aac4f', '98', '$argon2i$v=19$m=4096,t=3,p=1$4VOf9Gg21jWAVeDAlYCM6HwX9TC5Sd2i71oYDvyfGos$RhNhX3tMTuUfXbYFSgo3eI2lIFqu789ni7NfDyVCmzI', 'e1539ff46836d6358055e0c095808ce87c17f530b949dda2ef5a180efc9f1a8b', 'mandarin', false, NULL);
+INSERT INTO public.users VALUES ('6a9883a7eca2e709fecdcf43', 'leo', '$argon2id$v=19$m=65536,p=4,t=3$3o4k0kmZN1lJwYQMEZLNdtG70u/tfEwwSQEfUpu/aFo$anQZYg/HtlzX7t6sm4vjI6sl6hX46zY1+jRc6bcgrMM', 'de8e24d24999375949c1840c1192cd76d1bbd2efed7c4c3049011f529bbf685a', 'mandarin', false, 108.33804208631445);
+
+
+--
+-- Data for Name: words; Type: TABLE DATA; Schema: public; Owner: -
+--
+
+INSERT INTO public.words VALUES ('5e2da29c5ee834543003759d', 'test\L01_01.wav', 'li3you3', '[3, 3]', '李友', '5e2da29c5ee834543003759c');
+INSERT INTO public.words VALUES ('5e2da39c5ee83454300375a0', 'test\L01_02.wav', 'li3', '[3]', '李', '5e2da39c5ee834543003759f');
+INSERT INTO public.words VALUES ('5e2da3c65ee83454300375a2', 'test\L01_03.wav', 'wang2peng2', '[2, 2]', '王朋', '5e2da3c65ee83454300375a1');
+INSERT INTO public.words VALUES ('5e2da4095ee83454300375a4', 'test\L01_04.wav', 'wang2', '[2]', '王', '5e2da4095ee83454300375a3');
+INSERT INTO public.words VALUES ('5e2da4525ee83454300375a6', 'test\L01_05.wav', 'ni3', '[3]', '你', '5e2da4525ee83454300375a5');
+INSERT INTO public.words VALUES ('5e2da46a5ee83454300375a8', 'test\L01_06.wav', 'hao3', '[3]', '好', '5e2da46a5ee83454300375a7');
+INSERT INTO public.words VALUES ('5e2da4c55ee83454300375aa', 'test\L01_07.wav', 'qing3', '[3]', '请', '5e2da4c55ee83454300375a9');
+INSERT INTO public.words VALUES ('5e2da4d95ee83454300375ac', 'test\L01_08.wav', 'wen4', '[4]', '问', '5e2da4d95ee83454300375ab');
+INSERT INTO public.words VALUES ('5e2da4ef5ee83454300375ae', 'test\L01_09.wav', 'gui4', '[4]', '贵', '5e2da4ef5ee83454300375ad');
+INSERT INTO public.words VALUES ('5e2da5055ee83454300375b0', 'test\L01_10.wav', 'xing4', '[4]', '性', '5e2da5055ee83454300375af');
+INSERT INTO public.words VALUES ('5e2da5175ee83454300375b2', 'test\L01_11.wav', 'wo3', '[3]', '我', '5e2da5175ee83454300375b1');
+INSERT INTO public.words VALUES ('5e2da5315ee83454300375b4', 'test\L01_12.wav', 'zhong1guo2', '[1, 2]', '中国', '5e2da5315ee83454300375b3');
+INSERT INTO public.words VALUES ('5e2da54a5ee83454300375b6', 'test\L01_13.wav', 'bei3jing1', '[3, 1]', '北京', '5e2da54a5ee83454300375b5');
+INSERT INTO public.words VALUES ('5e2da5655ee83454300375b8', 'test\L01_14.wav', 'mei3guo2', '[3, 2]', '美国', '5e2da5655ee83454300375b7');
+INSERT INTO public.words VALUES ('5e2da5805ee83454300375ba', 'test\L01_15.wav', 'niu3yue1', '[3, 1]', '纽约', '5e2da5805ee83454300375b9');
+INSERT INTO public.words VALUES ('5e2da5a35ee83454300375bc', 'test\L01_16.wav', 'shi4', '[4]', '是', '5e2da5a35ee83454300375bb');
+INSERT INTO public.words VALUES ('5e2da5bc5ee83454300375be', 'test\L01_17.wav', 'lao3shi1', '[3, 1]', '老师', '5e2da5bc5ee83454300375bd');
+INSERT INTO public.words VALUES ('5e2da7415ee83454300375c0', 'test\L01_18.wav', 'ma1', '[1]', '吗', '5e2da7415ee83454300375bf');
+INSERT INTO public.words VALUES ('5e2da7825ee83454300375c2', 'test\L01_19.wav', 'bu4', '[4]', '不', '5e2da7825ee83454300375c1');
+INSERT INTO public.words VALUES ('5e2da79d5ee83454300375c4', 'test\L01_20.wav', 'xue2sheng1', '[2, 1]', '学生', '5e2da79d5ee83454300375c3');
+INSERT INTO public.words VALUES ('5e2da7b65ee83454300375c6', 'test\L01_21.wav', 'ye3', '[3]', '也', '5e2da7b65ee83454300375c5');
+INSERT INTO public.words VALUES ('5e2da7cd5ee83454300375c8', 'test\L01_22.wav', 'ren2', '[2]', '人', '5e2da7cd5ee83454300375c7');
+INSERT INTO public.words VALUES ('5e2f92b46ec8ce2d841aac51', 'test\L02_01.wav', 'gao1wen2zhong1', '[1, 2, 1]', '高文中', '5e2f92b46ec8ce2d841aac50');
+INSERT INTO public.words VALUES ('5e2f935d6ec8ce2d841aac55', 'test\L02_02.wav', 'gao1', '[1]', '高', '5e2f935d6ec8ce2d841aac54');
+INSERT INTO public.words VALUES ('5e2f93736ec8ce2d841aac57', 'test\L02_03.wav', 'na4', '[4]', '那', '5e2f93736ec8ce2d841aac56');
+INSERT INTO public.words VALUES ('5e2f93b76ec8ce2d841aac59', 'test\L02_05.wav', 'zhao4pian4', '[4, 4]', '照片', '5e2f93b76ec8ce2d841aac58');
+INSERT INTO public.words VALUES ('5e2f93fe6ec8ce2d841aac5b', 'test\L02_06.wav', 'zhe4', '[4]', '这', '5e2f93fe6ec8ce2d841aac5a');
+INSERT INTO public.words VALUES ('5e2f942a6ec8ce2d841aac5d', 'test\L02_07.wav', 'ba4ba5', '[4, 5]', '爸爸', '5e2f942a6ec8ce2d841aac5c');
+INSERT INTO public.words VALUES ('5e2f94496ec8ce2d841aac5f', 'test\L02_08.wav', 'ma1ma5', '[1, 5]', '妈妈', '5e2f94496ec8ce2d841aac5e');
+INSERT INTO public.words VALUES ('5e2f94676ec8ce2d841aac61', 'test\L02_09.wav', 'ge4', '[4]', '个', '5e2f94676ec8ce2d841aac60');
+INSERT INTO public.words VALUES ('5e2f94b66ec8ce2d841aac63', 'test\L02_10.wav', 'nü3', '[3]', '女', '5e2f94b66ec8ce2d841aac62');
+INSERT INTO public.words VALUES ('5e2f94f76ec8ce2d841aac65', 'test\L02_11.wav', 'hai2zi4', '[2, 4]', '孩子', '5e2f94f76ec8ce2d841aac64');
+INSERT INTO public.words VALUES ('5e321f8db8e2713bb872c8ee', 'test\L02_12.wav', 'shei2', '[2]', '谁', '5e321f8db8e2713bb872c8ed');
+INSERT INTO public.words VALUES ('5e3220cbb8e2713bb872c8f0', 'test\L02_13.wav', 'ta1', '[1]', '她', '5e3220cbb8e2713bb872c8ef');
+INSERT INTO public.words VALUES ('5e3220ecb8e2713bb872c8f2', 'test\L02_14.wav', 'jie3jie5', '[3, 5]', '姐姐', '5e3220ecb8e2713bb872c8f1');
+INSERT INTO public.words VALUES ('5e3221c4b8e2713bb872c8f4', 'test\L02_15.wav', 'nan2', '[2]', '男', '5e3221c4b8e2713bb872c8f3');
+INSERT INTO public.words VALUES ('5e3221deb8e2713bb872c8f6', 'test\L02_16.wav', 'di4di5', '[4, 5]', '弟弟', '5e3221deb8e2713bb872c8f5');
+INSERT INTO public.words VALUES ('5e3221f7b8e2713bb872c8f8', 'test\L02_17.wav', 'ta1', '[1]', '他', '5e3221f7b8e2713bb872c8f7');
+INSERT INTO public.words VALUES ('5e322216b8e2713bb872c8fa', 'test\L02_18.wav', 'da4ge1', '[4, 1]', '大哥', '5e322216b8e2713bb872c8f9');
+INSERT INTO public.words VALUES ('5e322230b8e2713bb872c8fc', 'test\L02_19.wav', 'er3zi4', '[3, 4]', '儿子', '5e322230b8e2713bb872c8fb');
+INSERT INTO public.words VALUES ('5e322244b8e2713bb872c8fe', 'test\L02_20.wav', 'you3', '[3]', '有', '5e322244b8e2713bb872c8fd');
+INSERT INTO public.words VALUES ('5e322265b8e2713bb872c900', 'test\L02_21.wav', 'nü3er3', '[3, 3]', '女儿', '5e322265b8e2713bb872c8ff');
+INSERT INTO public.words VALUES ('5e322374b8e2713bb872c902', 'test\L02_22.wav', 'mei2', '[2]', '没', '5e322374b8e2713bb872c901');
+INSERT INTO public.words VALUES ('5e3223a5b8e2713bb872c904', 'test\L02_24.wav', 'jia1', '[1]', '家', '5e3223a5b8e2713bb872c903');
+INSERT INTO public.words VALUES ('5e3223c3b8e2713bb872c906', 'test\L02_25.wav', 'ji3', '[3]', '几', '5e3223c3b8e2713bb872c905');
+INSERT INTO public.words VALUES ('5e3223e9b8e2713bb872c908', 'test\L02_26.wav', 'kou3', '[3]', '口', '5e3223e9b8e2713bb872c907');
+INSERT INTO public.words VALUES ('5e32240db8e2713bb872c90a', 'test\L02_27.wav', 'ge1ge5', '[1, 5]', '哥哥', '5e32240db8e2713bb872c909');
+INSERT INTO public.words VALUES ('5e322425b8e2713bb872c90c', 'test\L02_28.wav', 'liang3', '[3]', '两', '5e322425b8e2713bb872c90b');
+INSERT INTO public.words VALUES ('5e322444b8e2713bb872c90e', 'test\L02_29.wav', 'mei4mei5', '[4, 5]', '妹妹', '5e322444b8e2713bb872c90d');
+INSERT INTO public.words VALUES ('5e3224deb8e2713bb872c910', 'test\L02_23.wav', 'bai2ying1ai4', '[2, 1, 4]', '白英爱', '5e3224deb8e2713bb872c90f');
+INSERT INTO public.words VALUES ('5e322557b8e2713bb872c912', 'test\L02_31.wav', 'da4jie3', '[4, 3]', '大姐', '5e322557b8e2713bb872c911');
+INSERT INTO public.words VALUES ('5e322573b8e2713bb872c914', 'test\L02_30.wav', 'he2', '[2]', '和', '5e322573b8e2713bb872c913');
+INSERT INTO public.words VALUES ('5e322589b8e2713bb872c916', 'test\L02_32.wav', 'er4jie3', '[4, 3]', '二姐', '5e322589b8e2713bb872c915');
+INSERT INTO public.words VALUES ('5e32259db8e2713bb872c918', 'test\L02_33.wav', 'zuo4', '[4]', '做', '5e32259db8e2713bb872c917');
+INSERT INTO public.words VALUES ('5e3225b7b8e2713bb872c91a', 'test\L02_34.wav', 'gong1zuo4', '[1, 4]', '工作', '5e3225b7b8e2713bb872c919');
+INSERT INTO public.words VALUES ('5e3225d2b8e2713bb872c91c', 'test\L02_35.wav', 'lü4shi1', '[4, 1]', '律师', '5e3225d2b8e2713bb872c91b');
+INSERT INTO public.words VALUES ('5e3225f1b8e2713bb872c91e', 'test\L02_36.wav', 'ying1wen2', '[1, 2]', '英文', '5e3225f1b8e2713bb872c91d');
+INSERT INTO public.words VALUES ('5e322608b8e2713bb872c920', 'test\L02_37.wav', 'dou1', '[1]', '都', '5e322608b8e2713bb872c91f');
+INSERT INTO public.words VALUES ('5e322628b8e2713bb872c922', 'test\L02_38.wav', 'da4xue2sheng1', '[4, 2, 1]', '大学生', '5e322628b8e2713bb872c921');
+INSERT INTO public.words VALUES ('5e322648b8e2713bb872c924', 'test\L02_39.wav', 'yi1sheng1', '[1, 1]', '医生', '5e322648b8e2713bb872c923');
+INSERT INTO public.words VALUES ('5e3f011acb5e372864dce946', 'test\L03_01.wav', 'ying1guo2', '[1, 2]', '英国', '5e3f011acb5e372864dce945');
+INSERT INTO public.words VALUES ('5e3f0167cb5e372864dce948', 'test\L03_02.wav', 'jiu3yue4', '[3, 4]', '九月', '5e3f0167cb5e372864dce947');
+INSERT INTO public.words VALUES ('5e3f02e0cb5e372864dce94a', 'test\L03_03.wav', 'yue4', '[4]', '月', '5e3f02e0cb5e372864dce949');
+INSERT INTO public.words VALUES ('5e3f030bcb5e372864dce94c', 'test\L03_04.wav', 'shi2er4', '[2, 4]', '十二', '5e3f030bcb5e372864dce94b');
+INSERT INTO public.words VALUES ('5e3f031fcb5e372864dce94e', 'test\L03_05.wav', 'hao4', '[4]', '号', '5e3f031fcb5e372864dce94d');
+INSERT INTO public.words VALUES ('5e3f033dcb5e372864dce950', 'test\L03_06.wav', 'xing1qi1', '[1, 1]', '星期', '5e3f033dcb5e372864dce94f');
+INSERT INTO public.words VALUES ('5e3f0357cb5e372864dce952', 'test\L03_07.wav', 'xing1qi1si4', '[1, 1, 4]', '星期四', '5e3f0357cb5e372864dce951');
+INSERT INTO public.words VALUES ('5e3f036acb5e372864dce954', 'test\L03_08.wav', 'tian1', '[1]', '天', '5e3f036acb5e372864dce953');
+INSERT INTO public.words VALUES ('5e3f0384cb5e372864dce956', 'test\L03_09.wav', 'sheng1ri4', '[1, 4]', '生日', '5e3f0384cb5e372864dce955');
+INSERT INTO public.words VALUES ('5e3f0399cb5e372864dce958', 'test\L03_10.wav', 'sheng1', '[1]', '生', '5e3f0399cb5e372864dce957');
+INSERT INTO public.words VALUES ('5e3f03b4cb5e372864dce95a', 'test\L03_11.wav', 'ri4', '[4]', '日', '5e3f03b4cb5e372864dce959');
+INSERT INTO public.words VALUES ('5e3f03cbcb5e372864dce95c', 'test\L03_12.wav', 'jin1nian2', '[1, 2]', '今年', '5e3f03cbcb5e372864dce95b');
+INSERT INTO public.words VALUES ('5e3f03ddcb5e372864dce95e', 'test\L03_13.wav', 'nian2', '[2]', '年', '5e3f03ddcb5e372864dce95d');
+INSERT INTO public.words VALUES ('5e3f03f0cb5e372864dce960', 'test\L03_14.wav', 'duo1', '[1]', '多', '5e3f03f0cb5e372864dce95f');
+INSERT INTO public.words VALUES ('5e3f040ecb5e372864dce962', 'test\L03_15.wav', 'da4', '[4]', '大', '5e3f040ecb5e372864dce961');
+INSERT INTO public.words VALUES ('5e3f0430cb5e372864dce964', 'test\L03_16.wav', 'shi2ba1', '[2, 1]', '十八', '5e3f0430cb5e372864dce963');
+INSERT INTO public.words VALUES ('5e3f0456cb5e372864dce966', 'test\L03_17.wav', 'sui4', '[4]', '岁', '5e3f0456cb5e372864dce965');
+INSERT INTO public.words VALUES ('5e3f04a3cb5e372864dce968', 'test\L03_18.wav', 'chi1', '[1]', '吃', '5e3f04a3cb5e372864dce967');
+INSERT INTO public.words VALUES ('5e3f04bbcb5e372864dce96a', 'test\L03_19.wav', 'fan4', '[4]', '饭', '5e3f04bbcb5e372864dce969');
+INSERT INTO public.words VALUES ('5e3f04fbcb5e372864dce96c', 'test\L03_20.wav', 'zen3me5yang4', '[3, 5, 4]', '怎么样', '5e3f04fbcb5e372864dce96b');
+INSERT INTO public.words VALUES ('5e3f0527cb5e372864dce96e', 'test\L03_21.wav', 'tai4...le5', '[4, 5]', '太...了', '5e3f0527cb5e372864dce96d');
+INSERT INTO public.words VALUES ('5e3f0549cb5e372864dce970', 'test\L03_22.wav', 'xie4xie4', '[4, 4]', '谢谢', '5e3f0549cb5e372864dce96f');
+INSERT INTO public.words VALUES ('5e3f0569cb5e372864dce972', 'test\L03_23.wav', 'xi3huan1', '[3, 1]', '喜欢', '5e3f0569cb5e372864dce971');
+INSERT INTO public.words VALUES ('5e3f0584cb5e372864dce974', 'test\L03_24.wav', 'cai4', '[4]', '菜', '5e3f0584cb5e372864dce973');
+INSERT INTO public.words VALUES ('5e3f05f5cb5e372864dce976', 'test\L03_25.wav', 'hai2shi5', '[2, 5]', '还是', '5e3f05f5cb5e372864dce975');
+INSERT INTO public.words VALUES ('5e3f060bcb5e372864dce978', 'test\L03_26.wav', 'ke3shi4', '[3, 4]', '可是', '5e3f060bcb5e372864dce977');
+INSERT INTO public.words VALUES ('5e3f062ccb5e372864dce97a', 'test\L03_27.wav', 'wo3men2', '[3, 2]', '我们', '5e3f062ccb5e372864dce979');
+INSERT INTO public.words VALUES ('5e3f0642cb5e372864dce97c', 'test\L03_28.wav', 'dian3', '[3]', '点', '5e3f0642cb5e372864dce97b');
+INSERT INTO public.words VALUES ('5e3f066acb5e372864dce97e', 'test\L03_29.wav', 'ban4', '[4]', '半', '5e3f066acb5e372864dce97d');
+INSERT INTO public.words VALUES ('5e3f088acb5e372864dce980', 'test\L03_30.wav', 'wan3shang4', '[3, 4]', '晚上', '5e3f088acb5e372864dce97f');
+INSERT INTO public.words VALUES ('5e3f08aacb5e372864dce982', 'test\L03_31.wav', 'jian4', '[4]', '见', '5e3f08aacb5e372864dce981');
+INSERT INTO public.words VALUES ('5e3f08cbcb5e372864dce984', 'test\L03_32.wav', 'zai4jian4', '[4, 4]', '再见', '5e3f08cbcb5e372864dce983');
+INSERT INTO public.words VALUES ('5e3f08e1cb5e372864dce986', 'test\L03_33.wav', 'zai4', '[4]', '再', '5e3f08e1cb5e372864dce985');
+INSERT INTO public.words VALUES ('5e3f0908cb5e372864dce988', 'test\L03_34.wav', 'xian4zai4', '[4, 4]', '现在', '5e3f0908cb5e372864dce987');
+INSERT INTO public.words VALUES ('5e3f094ccb5e372864dce98a', 'test\L03_35.wav', 'ke4', '[4]', '刻', '5e3f094ccb5e372864dce989');
+INSERT INTO public.words VALUES ('5e3f09a8cb5e372864dce98c', 'test\L03_36.wav', 'shi4r', '[4]', '事儿', '5e3f09a8cb5e372864dce98b');
+INSERT INTO public.words VALUES ('5e3f09becb5e372864dce98e', 'test\L03_37.wav', 'jin1tian1', '[1, 1]', '今天', '5e3f09becb5e372864dce98d');
+INSERT INTO public.words VALUES ('5e3f09dacb5e372864dce990', 'test\L03_38.wav', 'hen3', '[3]', '很', '5e3f09dacb5e372864dce98f');
+INSERT INTO public.words VALUES ('5e3f09eccb5e372864dce992', 'test\L03_39.wav', 'mang2', '[2]', '忙', '5e3f09eccb5e372864dce991');
+INSERT INTO public.words VALUES ('5e3f0a03cb5e372864dce994', 'test\L03_40.wav', 'ming2tian1', '[2, 1]', '明天', '5e3f0a03cb5e372864dce993');
+INSERT INTO public.words VALUES ('5e3f0a1acb5e372864dce996', 'test\L03_41.wav', 'wan3fan4', '[3, 4]', '晚饭', '5e3f0a1acb5e372864dce995');
+INSERT INTO public.words VALUES ('5e3f0a42cb5e372864dce998', 'test\L03_42.wav', 'wei4shen2me5', '[4, 2, 5]', '为什么', '5e3f0a42cb5e372864dce997');
+INSERT INTO public.words VALUES ('5e3f0a62cb5e372864dce99a', 'test\L03_43.wav', 'yin1wei4', '[1, 4]', '因为', '5e3f0a62cb5e372864dce999');
+INSERT INTO public.words VALUES ('5e3f0a8acb5e372864dce99c', 'test\L03_44.wav', ' hai2', '[2]', '还', '5e3f0a8acb5e372864dce99b');
+INSERT INTO public.words VALUES ('5e3f0aa3cb5e372864dce99e', 'test\L03_45.wav', ' tong2xue2', '[2, 2]', '同学', '5e3f0aa3cb5e372864dce99d');
+INSERT INTO public.words VALUES ('5e3f0acecb5e372864dce9a0', 'test\L03_46.wav', ' ren4shi5', '[4, 5]', '认识', '5e3f0acecb5e372864dce99f');
+INSERT INTO public.words VALUES ('5e3f0af2cb5e372864dce9a2', 'test\L03_47.wav', 'peng2you5', '[2, 5]', '朋友', '5e3f0af2cb5e372864dce9a1');
+INSERT INTO public.words VALUES ('5e4b327b9cf8732c54a77c5c', 'test\L04_01.wav', 'zhou1mou4', '[1, 4]', '周某', '5e4b327b9cf8732c54a77c5b');
+INSERT INTO public.words VALUES ('5e4b329a9cf8732c54a77c5e', 'test\L04_02.wav', 'da3qiu2', '[3, 2]', '打球', '5e4b329a9cf8732c54a77c5d');
+INSERT INTO public.words VALUES ('5e4b32df9cf8732c54a77c60', 'test\L04_03.wav', 'da3', '[3]', '打', '5e4b32df9cf8732c54a77c5f');
+INSERT INTO public.words VALUES ('5e4b33079cf8732c54a77c62', 'test\L04_04.wav', 'qiu2', '[2]', '球', '5e4b33079cf8732c54a77c61');
+INSERT INTO public.words VALUES ('5e4b331c9cf8732c54a77c64', 'test\L04_05.wav', 'kan4', '[4]', '看', '5e4b331c9cf8732c54a77c63');
+INSERT INTO public.words VALUES ('5e4b33369cf8732c54a77c66', 'test\L04_06.wav', 'dian4shi4', '[4, 4]', '电视', '5e4b33369cf8732c54a77c65');
+INSERT INTO public.words VALUES ('5e4b33459cf8732c54a77c68', 'test\L04_07.wav', 'dian4', '[4]', '电', '5e4b33459cf8732c54a77c67');
+INSERT INTO public.words VALUES ('5e4b335b9cf8732c54a77c6a', 'test\L04_08.wav', 'shi4', '[4]', '视', '5e4b335b9cf8732c54a77c69');
+INSERT INTO public.words VALUES ('5e4b337f9cf8732c54a77c6c', 'test\L04_09.wav', 'chang4ge1', '[4, 1]', '唱歌', '5e4b337f9cf8732c54a77c6b');
+INSERT INTO public.words VALUES ('5e4b338b9cf8732c54a77c6e', 'test\L04_10.wav', 'chang4', '[4]', '唱', '5e4b338b9cf8732c54a77c6d');
+INSERT INTO public.words VALUES ('5e4b33a99cf8732c54a77c70', 'test\L04_11.wav', 'ge1', '[1]', '歌', '5e4b33a99cf8732c54a77c6f');
+INSERT INTO public.words VALUES ('5e4b33c69cf8732c54a77c72', 'test\L04_12.wav', 'tiao4wu3', '[4, 3]', '跳舞', '5e4b33c69cf8732c54a77c71');
+INSERT INTO public.words VALUES ('5e4b33d09cf8732c54a77c74', 'test\L04_13.wav', 'tiao4', '[4]', '跳', '5e4b33d09cf8732c54a77c73');
+INSERT INTO public.words VALUES ('5e4b33e59cf8732c54a77c76', 'test\L04_14.wav', 'wu3', '[3]', '舞', '5e4b33e59cf8732c54a77c75');
+INSERT INTO public.words VALUES ('5e4b33f89cf8732c54a77c78', 'test\L04_15.wav', 'ting1', '[1]', '听', '5e4b33f89cf8732c54a77c77');
+INSERT INTO public.words VALUES ('5e4b340e9cf8732c54a77c7a', 'test\L04_16.wav', 'yin1yue4', '[1, 4]', '音乐', '5e4b340e9cf8732c54a77c79');
+INSERT INTO public.words VALUES ('5e4b341e9cf8732c54a77c7c', 'test\L04_17.wav', 'shu1', '[1]', '书', '5e4b341e9cf8732c54a77c7b');
+INSERT INTO public.words VALUES ('5e4b34329cf8732c54a77c7e', 'test\L04_18.wav', 'dui4', '[4]', '对', '5e4b34329cf8732c54a77c7d');
+INSERT INTO public.words VALUES ('5e4b34519cf8732c54a77c80', 'test\L04_19.wav', 'you3de5', '[3, 5]', '有的', '5e4b34519cf8732c54a77c7f');
+INSERT INTO public.words VALUES ('5e4b347a9cf8732c54a77c82', 'test\L04_20.wav', 'shi2hou5', '[2, 5]', '时候', '5e4b347a9cf8732c54a77c81');
+INSERT INTO public.words VALUES ('5e4b34969cf8732c54a77c84', 'test\L04_21.wav', 'dian4ying3', '[4, 3]', '电影', '5e4b34969cf8732c54a77c83');
+INSERT INTO public.words VALUES ('5e4b34a69cf8732c54a77c86', 'test\L04_22.wav', 'ying3', '[3]', '影', '5e4b34a69cf8732c54a77c85');
+INSERT INTO public.words VALUES ('5e4b34c69cf8732c54a77c88', 'test\L04_23.wav', 'chang2chang2', '[2, 2]', '常常', '5e4b34c69cf8732c54a77c87');
+INSERT INTO public.words VALUES ('5e4b35619cf8732c54a77c8a', 'test\L04_24.wav', 'na4', '[4]', '那', '5e4b35619cf8732c54a77c89');
+INSERT INTO public.words VALUES ('5e4b35799cf8732c54a77c8c', 'test\L04_25.wav', 'qu4', '[4]', '去', '5e4b35799cf8732c54a77c8b');
+INSERT INTO public.words VALUES ('5e4b35999cf8732c54a77c8e', 'test\L04_26.wav', 'wai4guo2', '[4, 2]', '外国', '5e4b35999cf8732c54a77c8d');
+INSERT INTO public.words VALUES ('5e4b35af9cf8732c54a77c90', 'test\L04_27.wav', 'qing3ke4', '[3, 4]', '请客', '5e4b35af9cf8732c54a77c8f');
+INSERT INTO public.words VALUES ('5e4b35d79cf8732c54a77c92', 'test\L04_28.wav', 'zuo2tian1', '[2, 1]', '昨天', '5e4b35d79cf8732c54a77c91');
+INSERT INTO public.words VALUES ('5e4b35f99cf8732c54a77c94', 'test\L04_29.wav', 'suo3yi3', '[3, 3]', '所以', '5e4b35f99cf8732c54a77c93');
+INSERT INTO public.words VALUES ('5e56efeaab742f04b0c5cfc7', 'test\L04_30.wav', 'xiao3', '[3]', '小', '5e56efeaab742f04b0c5cfc6');
+INSERT INTO public.words VALUES ('5e56f00bab742f04b0c5cfc9', 'test\L04_31.wav', 'hao3jiu3', '[3, 3]', '好久', '5e56f00bab742f04b0c5cfc8');
+INSERT INTO public.words VALUES ('5e56f023ab742f04b0c5cfcb', 'test\L04_32.wav', 'hao3', '[3]', '好', '5e56f023ab742f04b0c5cfca');
+INSERT INTO public.words VALUES ('5e56f041ab742f04b0c5cfcd', 'test\L04_33.wav', 'jiu3', '[3]', '久', '5e56f041ab742f04b0c5cfcc');
+INSERT INTO public.words VALUES ('5e56f05bab742f04b0c5cfcf', 'test\L04_34.wav', 'bu2cuo4', '[2, 4]', '不错', '5e56f05bab742f04b0c5cfce');
+INSERT INTO public.words VALUES ('5e56f06cab742f04b0c5cfd1', 'test\L04_35.wav', 'cuo4', '[4]', '错', '5e56f06cab742f04b0c5cfd0');
+INSERT INTO public.words VALUES ('5e56f0feab742f04b0c5cfd3', 'test\L04_36.wav', 'xiang3', '[3]', '想', '5e56f0feab742f04b0c5cfd2');
+INSERT INTO public.words VALUES ('5e56f116ab742f04b0c5cfd5', 'test\L04_37.wav', 'jue2de5', '[2, 5]', '觉得', '5e56f116ab742f04b0c5cfd4');
+INSERT INTO public.words VALUES ('5e56f2c6ab742f04b0c5cfd7', 'test\L04_38.wav', 'you3yi4si5', '[3, 4, 5]', '有意思', '5e56f2c6ab742f04b0c5cfd6');
+INSERT INTO public.words VALUES ('5e56f2d6ab742f04b0c5cfd9', 'test\L04_39.wav', 'yi4si5', '[4, 5]', '意思', '5e56f2d6ab742f04b0c5cfd8');
+INSERT INTO public.words VALUES ('5e56f308ab742f04b0c5cfdb', 'test\L04_40.wav', 'zhi3', '[3]', '只', '5e56f308ab742f04b0c5cfda');
+INSERT INTO public.words VALUES ('5e56f325ab742f04b0c5cfdd', 'test\L04_42.wav', 'shui4jiao4', '[4, 4]', '睡觉', '5e56f325ab742f04b0c5cfdc');
+INSERT INTO public.words VALUES ('5e56f338ab742f04b0c5cfdf', 'test\L04_42.wav', 'shui4', '[4]', '睡', '5e56f338ab742f04b0c5cfde');
+INSERT INTO public.words VALUES ('5e56f352ab742f04b0c5cfe1', 'test\L04_43.wav', 'jiao4', '[4]', '觉', '5e56f352ab742f04b0c5cfe0');
+INSERT INTO public.words VALUES ('5e56f36aab742f04b0c5cfe3', 'test\L04_44.wav', 'suan4le5', '[4, 5]', '算了', '5e56f36aab742f04b0c5cfe2');
+INSERT INTO public.words VALUES ('5e56f380ab742f04b0c5cfe5', 'test\L04_45.wav', 'zhao3', '[3]', '找', '5e56f380ab742f04b0c5cfe4');
+INSERT INTO public.words VALUES ('5e56f395ab742f04b0c5cfe7', 'test\L04_46.wav', 'bie2ren2', '[2, 2]', '别人', '5e56f395ab742f04b0c5cfe6');
+INSERT INTO public.words VALUES ('5e56f3abab742f04b0c5cfe9', 'test\L04_47.wav', 'bie2de5', '[2, 5]', '别的', '5e56f3abab742f04b0c5cfe8');
+INSERT INTO public.words VALUES ('5e7675f87588f640dc7b9009', 'test\L05_01.wav', 'gao1xiao3yin1', '[1, 3, 1]', '高小音', '5e7675f87588f640dc7b9008');
+INSERT INTO public.words VALUES ('5e7677c67588f640dc7b900d', 'test\L05_02.wav', 'ya5', '[5]', '呀', '5e7677c67588f640dc7b900c');
+INSERT INTO public.words VALUES ('5e7677e67588f640dc7b900f', 'test\L05_03.wav', 'jin4', '[4]', '进', '5e7677e67588f640dc7b900e');
+INSERT INTO public.words VALUES ('5e7678017588f640dc7b9011', 'test\L05_04.wav', 'kuai4', '[4]', '快', '5e7678017588f640dc7b9010');
+INSERT INTO public.words VALUES ('5e7678457588f640dc7b9013', 'test\L05_05.wav', 'jin4lai5', '[4, 5]', '进来', '5e7678457588f640dc7b9012');
+INSERT INTO public.words VALUES ('5e7678627588f640dc7b9015', 'test\L05_06.wav', 'lai2', '[2]', '来', '5e7678627588f640dc7b9014');
+INSERT INTO public.words VALUES ('5e76788f7588f640dc7b9017', 'test\L05_07.wav', 'jie4shao4', '[4, 4]', '介绍', '5e76788f7588f640dc7b9016');
+INSERT INTO public.words VALUES ('5e7678ad7588f640dc7b9019', 'test\L05_08.wav', 'yi2xia4', '[2, 4]', '一下', '5e7678ad7588f640dc7b9018');
+INSERT INTO public.words VALUES ('5e7678c77588f640dc7b901b', 'test\L05_09.wav', 'gao1xing4', '[1, 4]', '高兴', '5e7678c77588f640dc7b901a');
+INSERT INTO public.words VALUES ('5e7678f07588f640dc7b901d', 'test\L05_10.wav', 'piao4liang5', '[4, 5]', '漂亮', '5e7678f07588f640dc7b901c');
+INSERT INTO public.words VALUES ('5e7679247588f640dc7b901f', 'test\L05_11.wav', 'zuo4', '[4]', '坐', '5e7679247588f640dc7b901e');
+INSERT INTO public.words VALUES ('5e76793b7588f640dc7b9021', 'test\L05_12.wav', 'zai4', '[4]', '在', '5e76793b7588f640dc7b9020');
+INSERT INTO public.words VALUES ('5e767a087588f640dc7b9023', 'test\L05_13.wav', 'nar3', '[3]', '哪儿', '5e767a087588f640dc7b9022');
+INSERT INTO public.words VALUES ('5e767a5d7588f640dc7b9025', 'test\L05_14.wav', 'xue2xiao4', '[2, 4]', '学校', '5e767a5d7588f640dc7b9024');
+INSERT INTO public.words VALUES ('5e767a8b7588f640dc7b9027', 'test\L05_15.wav', 'he1', '[1]', '喝', '5e767a8b7588f640dc7b9026');
+INSERT INTO public.words VALUES ('5e767aba7588f640dc7b9029', 'test\L05_16.wav', 'dianr3', '[3]', '点儿', '5e767aba7588f640dc7b9028');
+INSERT INTO public.words VALUES ('5e767b217588f640dc7b902b', 'test\L05_17.wav', 'cha2', '[2]', '茶', '5e767b217588f640dc7b902a');
+INSERT INTO public.words VALUES ('5e767c501754d14874107779', 'test\L05_18.wav', 'ka1fei1', '[1, 1]', '咖啡', '5e767c501754d14874107778');
+INSERT INTO public.words VALUES ('5e767cf81754d1487410777b', 'test\L05_19.wav', 'ba5', '[5]', '吧', '5e767cf81754d1487410777a');
+INSERT INTO public.words VALUES ('5e767d1a1754d1487410777d', 'test\L05_20.wav', 'yao4', '[4]', '要', '5e767d1a1754d1487410777c');
+INSERT INTO public.words VALUES ('5e767d431754d1487410777f', 'test\L05_21.wav', 'ping2', '[2]', '瓶', '5e767d431754d1487410777e');
+INSERT INTO public.words VALUES ('5e767d621754d14874107781', 'test\L05_22.wav', 'ke3le4', '[3, 4]', '可乐', '5e767d621754d14874107780');
+INSERT INTO public.words VALUES ('5e767da11754d14874107783', 'test\L05_23.wav', 'ke3yi3', '[3, 3]', '可以', '5e767da11754d14874107782');
+INSERT INTO public.words VALUES ('5e767dce1754d14874107785', 'test\L05_24.wav', 'du4bu5qi3', '[4, 5, 3]', '对不起', '5e767dce1754d14874107784');
+INSERT INTO public.words VALUES ('5e767dee1754d14874107787', 'test\L05_25.wav', 'gei3', '[3]', '给', '5e767dee1754d14874107786');
+INSERT INTO public.words VALUES ('5e767e0c1754d14874107789', 'test\L05_26.wav', 'bei1', '[1]', '杯', '5e767e0c1754d14874107788');
+INSERT INTO public.words VALUES ('5e767e231754d1487410778b', 'test\L05_27.wav', 'shui3', '[3]', '水', '5e767e231754d1487410778a');
+INSERT INTO public.words VALUES ('5e767e941754d1487410778d', 'test\L05_28.wav', 'wanr2', '[2]', '玩儿', '5e767e941754d1487410778c');
+INSERT INTO public.words VALUES ('5e767ead1754d1487410778f', 'test\L05_29.wav', 'le5', '[5]', '了', '5e767ead1754d1487410778e');
+INSERT INTO public.words VALUES ('5e767eda1754d14874107791', 'test\L05_30.wav', 'tu2shu1guan3', '[2, 1, 3]', '图书馆', '5e767eda1754d14874107790');
+INSERT INTO public.words VALUES ('5e767f0d1754d14874107793', 'test\L05_31.wav', 'yi4qi2', '[4, 2]', '一起', '5e767f0d1754d14874107792');
+INSERT INTO public.words VALUES ('5e767fb31754d14874107797', 'test\L05_32.wav', 'liao2tianr1', '[2, 1]', '聊天儿', '5e767fb31754d14874107796');
+INSERT INTO public.words VALUES ('5e767fc91754d14874107799', 'test\L05_34.wav', 'liao2', '[2]', '聊', '5e767fc91754d14874107798');
+INSERT INTO public.words VALUES ('5e767fe81754d1487410779b', 'test\L05_35.wav', 'tian1', '[1]', '天', '5e767fe81754d1487410779a');
+INSERT INTO public.words VALUES ('5e7680131754d1487410779d', 'test\L05_36.wav', 'cai2', '[2]', '才', '5e7680131754d1487410779c');
+INSERT INTO public.words VALUES ('5e7680371754d1487410779f', 'test\L05_37.wav', 'hui2jia1', '[2, 1]', '回家', '5e7680371754d1487410779e');
+INSERT INTO public.words VALUES ('5e7680621754d148741077a1', 'test\L05_38.wav', 'hui2', '[2]', '回', '5e7680621754d148741077a0');
+
+
+--
+-- Name: lesson_words lesson_words_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lesson_words
+    ADD CONSTRAINT lesson_words_pkey PRIMARY KEY (lesson, word);
+
+
+--
+-- Name: lessons lessons_name_key; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key1; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key1 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key10; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key10 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key100; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key100 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key101; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key101 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key102; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key102 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key103; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key103 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key104; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key104 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key105; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key105 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key106; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key106 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key107; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key107 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key108; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key108 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key109; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key109 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key11; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key11 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key110; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key110 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key111; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key111 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key112; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key112 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key113; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key113 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key114; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key114 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key115; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key115 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key116; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key116 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key117; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key117 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key118; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key118 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key119; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key119 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key12; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key12 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key120; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key120 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key121; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key121 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key13; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key13 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key14; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key14 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key15; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key15 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key16; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key16 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key17; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key17 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key18; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key18 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key19; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key19 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key2; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key2 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key20; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key20 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key21; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key21 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key22; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key22 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key23; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key23 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key24; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key24 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key25; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key25 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key26; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key26 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key27; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key27 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key28; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key28 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key29; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key29 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key3; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key3 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key30; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key30 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key31; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key31 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key32; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key32 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key33; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key33 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key34; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key34 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key35; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key35 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key36; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key36 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key37; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key37 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key38; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key38 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key39; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key39 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key4; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key4 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key40; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key40 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key41; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key41 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key42; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key42 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key43; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key43 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key44; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key44 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key45; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key45 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key46; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key46 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key47; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key47 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key48; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key48 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key49; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key49 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key5; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key5 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key50; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key50 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key51; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key51 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key52; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key52 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key53; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key53 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key54; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key54 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key55; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key55 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key56; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key56 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key57; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key57 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key58; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key58 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key59; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key59 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key6; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key6 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key60; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key60 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key61; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key61 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key62; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key62 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key63; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key63 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key64; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key64 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key65; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key65 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key66; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key66 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key67; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key67 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key68; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key68 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key69; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key69 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key7; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key7 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key70; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key70 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key71; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key71 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key72; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key72 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key73; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key73 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key74; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key74 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key75; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key75 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key76; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key76 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key77; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key77 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key78; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key78 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key79; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key79 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key8; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key8 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key80; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key80 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key81; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key81 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key82; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key82 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key83; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key83 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key84; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key84 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key85; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key85 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key86; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key86 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key87; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key87 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key88; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key88 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key89; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key89 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key9; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key9 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key90; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key90 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key91; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key91 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key92; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key92 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key93; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key93 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key94; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key94 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key95; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key95 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key96; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key96 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key97; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key97 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key98; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key98 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_name_key99; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_name_key99 UNIQUE (name);
+
+
+--
+-- Name: lessons lessons_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lessons
+    ADD CONSTRAINT lessons_pkey PRIMARY KEY (_id);
+
+
+--
+-- Name: nativerecordings nativerecordings_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.nativerecordings
+    ADD CONSTRAINT nativerecordings_pkey PRIMARY KEY (_id);
+
+
+--
+-- Name: quiz_scores quiz_scores_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.quiz_scores
+    ADD CONSTRAINT quiz_scores_pkey PRIMARY KEY (_id);
+
+
+--
+-- Name: quizscore_recordings quizscore_recordings_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.quizscore_recordings
+    ADD CONSTRAINT quizscore_recordings_pkey PRIMARY KEY ("quizScore", recording);
+
+
+--
+-- Name: recordings recordings_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recordings
+    ADD CONSTRAINT recordings_pkey PRIMARY KEY (_id);
+
+
+--
+-- Name: session session_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.session
+    ADD CONSTRAINT session_pkey PRIMARY KEY (sid);
+
+
+--
+-- Name: users users_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_pkey PRIMARY KEY (_id);
+
+
+--
+-- Name: users users_username_key; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key UNIQUE (username);
+
+
+--
+-- Name: users users_username_key1; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key1 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key10; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key10 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key100; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key100 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key101; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key101 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key102; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key102 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key103; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key103 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key104; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key104 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key105; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key105 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key106; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key106 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key107; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key107 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key108; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key108 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key109; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key109 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key11; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key11 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key110; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key110 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key111; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key111 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key112; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key112 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key113; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key113 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key114; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key114 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key115; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key115 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key116; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key116 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key117; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key117 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key118; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key118 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key119; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key119 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key12; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key12 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key120; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key120 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key121; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key121 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key13; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key13 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key14; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key14 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key15; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key15 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key16; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key16 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key17; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key17 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key18; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key18 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key19; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key19 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key2; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key2 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key20; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key20 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key21; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key21 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key22; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key22 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key23; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key23 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key24; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key24 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key25; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key25 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key26; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key26 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key27; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key27 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key28; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key28 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key29; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key29 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key3; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key3 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key30; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key30 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key31; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key31 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key32; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key32 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key33; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key33 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key34; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key34 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key35; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key35 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key36; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key36 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key37; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key37 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key38; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key38 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key39; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key39 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key4; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key4 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key40; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key40 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key41; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key41 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key42; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key42 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key43; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key43 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key44; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key44 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key45; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key45 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key46; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key46 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key47; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key47 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key48; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key48 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key49; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key49 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key5; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key5 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key50; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key50 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key51; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key51 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key52; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key52 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key53; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key53 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key54; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key54 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key55; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key55 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key56; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key56 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key57; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key57 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key58; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key58 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key59; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key59 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key6; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key6 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key60; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key60 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key61; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key61 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key62; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key62 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key63; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key63 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key64; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key64 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key65; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key65 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key66; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key66 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key67; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key67 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key68; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key68 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key69; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key69 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key7; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key7 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key70; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key70 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key71; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key71 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key72; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key72 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key73; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key73 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key74; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key74 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key75; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key75 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key76; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key76 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key77; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key77 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key78; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key78 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key79; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key79 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key8; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key8 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key80; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key80 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key81; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key81 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key82; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key82 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key83; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key83 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key84; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key84 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key85; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key85 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key86; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key86 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key87; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key87 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key88; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key88 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key89; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key89 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key9; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key9 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key90; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key90 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key91; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key91 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key92; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key92 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key93; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key93 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key94; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key94 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key95; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key95 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key96; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key96 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key97; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key97 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key98; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key98 UNIQUE (username);
+
+
+--
+-- Name: users users_username_key99; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.users
+    ADD CONSTRAINT users_username_key99 UNIQUE (username);
+
+
+--
+-- Name: words words_pkey; Type: CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.words
+    ADD CONSTRAINT words_pkey PRIMARY KEY (_id);
+
+
+--
+-- Name: IDX_session_expire; Type: INDEX; Schema: public; Owner: -
+--
+
+CREATE INDEX "IDX_session_expire" ON public.session USING btree (expire);
+
+
+--
+-- Name: lesson_words lesson_words_lesson_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lesson_words
+    ADD CONSTRAINT lesson_words_lesson_fkey FOREIGN KEY (lesson) REFERENCES public.lessons(_id) ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+--
+-- Name: lesson_words lesson_words_word_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.lesson_words
+    ADD CONSTRAINT lesson_words_word_fkey FOREIGN KEY (word) REFERENCES public.words(_id) ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+--
+-- Name: quiz_scores quiz_scores_lesson_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.quiz_scores
+    ADD CONSTRAINT quiz_scores_lesson_id_fkey FOREIGN KEY (lesson_id) REFERENCES public.lessons(_id) ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+--
+-- Name: quiz_scores quiz_scores_user_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.quiz_scores
+    ADD CONSTRAINT quiz_scores_user_id_fkey FOREIGN KEY (user_id) REFERENCES public.users(_id) ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+--
+-- Name: quizscore_recordings quizscore_recordings_quizScore_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.quizscore_recordings
+    ADD CONSTRAINT "quizscore_recordings_quizScore_fkey" FOREIGN KEY ("quizScore") REFERENCES public.quiz_scores(_id) ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+--
+-- Name: quizscore_recordings quizscore_recordings_recording_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.quizscore_recordings
+    ADD CONSTRAINT quizscore_recordings_recording_fkey FOREIGN KEY (recording) REFERENCES public.recordings(_id) ON UPDATE CASCADE ON DELETE CASCADE;
+
+
+--
+-- Name: recordings recordings_user_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recordings
+    ADD CONSTRAINT recordings_user_id_fkey FOREIGN KEY (user_id) REFERENCES public.users(_id) ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+--
+-- Name: recordings recordings_word_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.recordings
+    ADD CONSTRAINT recordings_word_id_fkey FOREIGN KEY (word_id) REFERENCES public.words(_id) ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+--
+-- Name: words words_native_recording_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: -
+--
+
+ALTER TABLE ONLY public.words
+    ADD CONSTRAINT words_native_recording_id_fkey FOREIGN KEY (native_recording_id) REFERENCES public.nativerecordings(_id) ON UPDATE CASCADE ON DELETE SET NULL;
+
+
+--
+-- PostgreSQL database dump complete
+--
+
+\unrestrict YWMBgtjuLyfYIXvfWyH57zp6KGhi0e0S7HTVt5KZPpyljGT22DAZMCUaDHJGqh5
+
