@@ -1,0 +1,57 @@
+.site-header {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 0.5rem 1rem;
+}
+
+.header-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.menu-button { justify-self: start; }
+.home-link { justify-self: center; }
+.profile-link { justify-self: end; }
+
+/* dark background so the white hamburger shows when open */
+.menu-button.is-open { background: #1C1725; }
+
+.menu-button img { width: 28px; height: 28px; }
+
+.header-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    min-width: 14rem;
+    padding: 0.5rem 0;
+    background: #222;
+}
+
+.header-menu a {
+    padding: 0.75rem 1rem;
+    color: #fff;
+}
+
+.header-logo {
+    width: 120px;
+    height: auto;
+}
+.header-profile {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+}

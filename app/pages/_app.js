@@ -6,6 +6,7 @@ import '../src/css/lessons.css';
 import '../src/css/login.css';
 import '../src/css/teacherInterface.css';
 import '../src/css/Home.css';
+import '../src/css/header.css';
 
 export default function YinNextApp({ Component, pageProps }) {
   return <Component {...pageProps} />;

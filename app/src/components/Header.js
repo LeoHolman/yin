@@ -1,62 +1,94 @@
-import React from "react";
-import { Link, useHistory } from "react-router-dom";
+import React, { useState, useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 import PropTypes from "prop-types";
 
-import Nav from "./Nav";
+
 import Logo from "../assets/images/Yin_Classroom_logo@4x.png";
+import hamburger from "../assets/images/hamburger.png";
+import whiteHamburger from "../assets/images/whiteHamburger.png";
 
 function Header({
-  checkLogin,
   isTeacher,
-  isLoggedIn,
-  username,
-  setLoggedIn,
-  activeLang,
+  isLoggedIn
 }) {
-  const history = useHistory();
-  function logOut() {
-    fetch("/api/logout", {
-      method: "get",
-      credentials: "include",
-      redirect: "follow",
-    })
-      .then(() => {
-        history.push("/");
-        setLoggedIn(false);
-      })
-      .catch((err) => {
-        // eslint-disable-next-line no-console
-        console.log(err);
-      });
-  }
+  const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+
+  // close menu when user navigates to a new page
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
+
+  // const history = useHistory();
+  // function logOut() {
+  //   fetch("/api/logout", {
+  //     method: "get",
+  //     credentials: "include",
+  //     redirect: "follow",
+  //   })
+  //     .then(() => {
+  //       history.push("/");
+  //       setLoggedIn(false);
+  //     })
+  //     .catch((err) => {
+  //       // eslint-disable-next-line no-console
+  //       console.log(err);
+  //     });
 
   return (
-    <div className="header">
-      <Link to="/">
+    <header className="site-header">
+      {/* hamburger navigation menu */}
+      <button
+        type="button"
+        className={`header-button menu-button ${open ? "is-open" : ""}`}
+        onClick={() => setOpen(!open)}
+      >
         <img
-          src={Logo.src}
-          id="logo"
-          alt="jojo the monkey walking by the yin logo"
+          src={open ? whiteHamburger : hamburger}
+          alt="menu"
+        />
+      </button>
+
+    {/* home navigation button/icon */}
+      <Link to="/" className="header-button home-link">
+        <img
+          className="header-logo"
+          src="./assets/images/YinHorizontalBlack.png"
+          alt="Yin Classroom Logo"
         />
       </Link>
-      <Nav
-        checkLogin={checkLogin}
-        isTeacher={isTeacher}
-        isLoggedIn={isLoggedIn}
-        username={username}
-        logout={logOut}
-        activeLang={activeLang}
-      />
-    </div>
+
+      {/* profile navigation button/icon */}
+      <Link to={isLoggedIn ? "/profile/" : "/login/"} className="header-button profile-link">
+        <img
+          className="header-profile"
+          // placeholder profile icon
+          src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+          alt="Profile"
+        />
+      </Link>
+
+      {open && (
+        <nav id="header-menu" className="header-menu">
+          <Link to="/lessons/"> Lessons &amp; Quizzes </Link>
+          {isTeacher && (
+            <Link to="/teacherInterface/"> Teachers </Link>
+          )}
+          {isLoggedIn && (
+            <>
+              <Link to="/login/">Login</Link>
+              <Link to="/SignUp/">Sign Up</Link>
+            </>
+          )}
+        </nav>
+      )}
+    </header>
   );
 }
 
 Header.propTypes = {
   isTeacher: PropTypes.bool.isRequired,
-  isLoggedIn: PropTypes.bool.isRequired,
-  username: PropTypes.string.isRequired,
-  setLoggedIn: PropTypes.func.isRequired,
-  activeLang: PropTypes.string.isRequired,
+  isLoggedIn: PropTypes.bool.isRequired
 };
 
 export default Header;
