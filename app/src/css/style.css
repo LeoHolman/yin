@@ -10,6 +10,7 @@
 **/
 
 @import url("https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu+Sans:wght@300;400&display=swap");
 
 .active{
     color:#3070B0;
@@ -19,14 +20,18 @@
 body{
     width:70vw;
     margin:auto;
-    font-family: 'DM Sans', sans-serif;
+    font-family: ubuntu sans, system-ui, sans-serif;
     background-color:#FAFFF4;
     line-height: 1.6em;
 }
 
+div h2 {
+    font-family: averia sans libre, system-ui, sans-serif;
+}
+
 nav{
     margin-right:1em;
-    font-family: 'DM Sans', sans-serif;
+    font-family: ubuntu sans, system-ui, sans-serif;
     font-size:1.2em;
 }
 
