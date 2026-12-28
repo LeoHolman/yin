@@ -5,35 +5,43 @@ function Home() {
   return (
     <div id="main" className="landingpage">
     
-      <h2>音</h2>
+      <h2 id="yin-character-home">音</h2>
   
-      <p id="definition">
-        yīn (n.)
-        sound
-        tone
-        pitch
-        pronunciation
-      </p>
+      <div id="definition">
+        <p id="definition-title">yīn (n.)</p>
+        <ul>
+          <li>sound</li>
+          <li>tone</li>
+          <li>pitch</li>
+          <li>pronunciation</li>
+        </ul>
+      </div>
+
       <section className="about">
-        <div>
+        <div className="about-text">
           <h2>About</h2>
-          <p>Yin is made for learners of Mandarin Chinese to practice their tones.
-            Learn through structured lessons and compare your pronunciation with native speakers!
+          <p>
+            Yin is made for learners of Mandarin Chinese to practice their tones.
+            Learn through structured lessons and compare your pronunciation with
+            native speakers!
           </p>
         </div>
-        <div id="tutorial">
+
+        {/* can add this back in once we have a tutorial page! */}
+        
+        {/* <div id="tutorial">
           {/* reusing previous buttons but need new paths! */}
-          <Link to="/lessons/"> 
+          {/* <Link to="/lessons/"> 
             <button type="button">tutorial</button>
           </Link>
-        </div>
+        </div>  */}
+
         <div id="start_home">
-          <Link to="/teacherInterface/">
+          <Link to="/lessons/">
             <button type="button">start</button>
           </Link>
         </div>
       </section>
-      <div id="background" />
     </div>
   );
 }
