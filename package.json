@@ -23,7 +23,7 @@
   "homepage": "https://github.com/LeoHolman/YinReact#readme",
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "eslint": "^6.6.0",
+    "eslint": "^10.17.0",
     "eslint-config-airbnb": "^18.2.1",
     "eslint-plugin-import": "^2.22.1",
     "eslint-plugin-jsx-a11y": "^6.4.1",
@@ -33,6 +33,7 @@
     "tailwindcss": "^4.3.5"
   },
   "dependencies": {
+    "@fontsource/averia-sans-libre": "^6.0.0",
     "eslint-config-prettier": "^6.15.0"
   },
   "allowScripts": {

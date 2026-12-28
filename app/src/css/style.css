@@ -1,15 +1,15 @@
 /** COLORS
 
-Dark red - #9A2D04
-Orange - //#FF8F17//  --->#db7a13
-Background gray - #EDEDED
-Blue - //#5E99D3// ---> #3070B0
-Dark blue - #245484 (sufficient contrast with white text)
+#D15F1F orange
+#FFCD6D yellow
+#5585BB blue
+#970C12 red
+#1C1725 black
+#FAFFF4 white/background
 
 **/
 
-
-
+@import url("https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:wght@400;700&display=swap");
 
 .active{
     color:#3070B0;
@@ -20,7 +20,7 @@ body{
     width:70vw;
     margin:auto;
     font-family: 'DM Sans', sans-serif;
-    background-color:#EDEDED;
+    background-color:#FAFFF4;
     line-height: 1.6em;
 }
 
@@ -92,7 +92,7 @@ nav li a, nav li span {
     padding:1em;
     padding-left:2em;
     /* background:#245484e3; */
-    color:white
+    color:#FAFFF4;
 }
 
 #mobile-nav.mobileOpen a:hover{
@@ -161,7 +161,7 @@ a:hover div{
 button, input[type=submit]{
     border-radius:12px;
     background-color:#5E99D3;
-    color:white;
+    color:#FAFFF4;
     font-family: 'DM Sans', sans-serif;
     border:none;
     font-size:1em;
@@ -173,7 +173,7 @@ button, input[type=submit]{
 }
 
 button:hover, input[type=submit]:hover{
-    background-color:white;
+    background-color:#FAFFF4;
     color:#3070B0;
 }
 
@@ -270,7 +270,7 @@ form{
     grid-column-gap:20px;
     width:70%;
     margin: 2em auto;
-    background-color:white;
+    background-color:#FAFFF4;
     padding:1.5em;
     border-radius:3px;
 }
@@ -293,14 +293,14 @@ form input[type=text], form input[type=password]{
     font-size:1em;
     border-radius:3px 3px 0 0;
     padding:3px;
-    background-color:white;
+    background-color:#FAFFF4;
     border-bottom:2px solid #245484;
 }
 
 form input[type=text]:focus{
     background-color: #245484;
     outline:none;
-    color:white;
+    color:#FAFFF4;
 }
 
 form input[type=submit], #submitButton{
@@ -363,7 +363,7 @@ form #error{
         padding:1em;
         width:auto;
         margin:0 auto;
-        color:white;
+        color:#FAFFF4;
     }
     
     #logo{

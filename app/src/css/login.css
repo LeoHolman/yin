@@ -1,0 +1,159 @@
+/** COLORS
+
+#D15F1F orange
+#FFCD6D yellow
+#5585BB blue
+#970C12 red
+#1C1725 black
+#FAFFF4 white/background
+
+**/
+
+/* Login Form Styles */
+#loginform {
+    box-sizing: border-box;
+    width: min(100% - 2rem, 440px);
+    margin: 3rem auto;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    border: 8px solid #970c12;
+    border-radius: 25px;
+    background: rgba(255, 205, 109, 0.5);
+    color: #3b1a12;
+    font-family: averia sans libre, system-ui, sans-serif;
+}
+
+#loginform h3 {
+    margin: 0 0 1.75rem;
+    color: #1C1725;
+    font-size: 2rem;
+    text-align: center;
+    font-family: averia sans libre, system-ui, sans-serif;
+}
+
+#loginform label {
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+    display: block;
+    align-self: flex-start;
+    text-align: left;
+}
+
+#loginform input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 2px solid #b9773f;
+    border-radius: 12px;
+    font: inherit;
+    color: #1C1725;
+}
+
+#loginform input:not([type="submit"]) {
+    margin-bottom: 1.25rem;
+    background: #FAFFF4;
+}
+
+#loginform input:focus-visible,
+#loginform a:focus-visible {
+    outline: 3px solid #970c12;
+    outline-offset: 2px;
+}
+
+#loginform #submit-button {
+    margin-top: 0.5rem;
+    border-color: #970c12;
+    background: #970c12;
+    color: #FAFFF4;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#loginform #submit-button:hover {
+    background: #74090e;
+}
+
+#loginform p {
+    min-height: 1.4em;
+    margin: 0.75rem 0;
+    color: #970c12;
+    text-align: center;
+}
+
+#loginform a {
+    color: #970c12;
+    text-align: center;
+    text-underline-offset: 3px;
+}
+
+/* Sign Up Form Styles - similar to login form */
+
+#signUp {
+    box-sizing: border-box;
+    width: min(100% - 2rem, 440px);
+    margin: 3rem auto;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    border: 8px solid #970c12;
+    border-radius: 25px;
+    background: rgba(255, 205, 109, 0.5);
+    color: #3b1a12;
+    font-family: averia sans libre, system-ui, sans-serif;
+}
+
+#signUp h2 {
+    margin: 0 0 1.75rem;
+    color: #1C1725;
+    font-size: 2rem;
+    text-align: center;
+    font-family: averia sans libre, system-ui, sans-serif;
+}
+
+#signUp label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+#signUp input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 2px solid #b9773f;
+    border-radius: 12px;
+    background: #FAFFF4;
+    font: inherit;
+    font-weight: 400;
+    color: #1C1725;
+}
+
+#signUp input:focus-visible {
+    outline: 3px solid #970c12;
+    outline-offset: 2px;
+}
+
+#signUp input[type="submit"] {
+    margin-top: 0.5rem;
+    border-color: #970c12;
+    background: #970c12;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#signUp input[type="submit"]:hover {
+    background: #74090e;
+}
+
+#signUp #error {
+    min-height: 1.4em;
+    margin: 0 0 0.5rem;
+    color: #970c12;
+    text-align: center;
+}
+

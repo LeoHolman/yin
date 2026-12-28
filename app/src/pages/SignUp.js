@@ -123,7 +123,7 @@ class SignUp extends Component {
       <form id="signUp" onSubmit={this.handleSubmit}>
         <h2>Sign Up</h2>
         <label>
-          Username:
+          username
           <input
             id="username"
             type="text"
@@ -133,7 +133,7 @@ class SignUp extends Component {
           />
         </label>
         <label>
-          Password:
+          password
           <input
             id="password"
             type="password"
@@ -143,7 +143,7 @@ class SignUp extends Component {
           />
         </label>
         <label>
-          Re-enter password:
+          re-enter password
           <input
             id="password2"
             type="password"
@@ -152,13 +152,14 @@ class SignUp extends Component {
             onChange={this.handleInputChange}
           />
         </label>
-        <p id="error">{errorMessage}</p>
-        <input type="submit" value="Submit" />
-        <p>
+        {/* comment out, causing red box on form */}
+        {/* <p id="error">{errorMessage}</p> */}
+        <input type="submit" value="Sign Up" />
+        {/* <p>
           If you are a teacher, please
           <a href="mailto:yinwebapp@gmail.com">contact us</a>
           for special permissions.
-        </p>
+        </p> */}
       </form>
     );
   }

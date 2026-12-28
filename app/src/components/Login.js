@@ -42,21 +42,21 @@ function Login({ submitForm, parentError }) {
         id="loginform"
         onSubmit={(e) => handleForm(e, fUsername, fPassword)}
       >
-        <h3>Login</h3>
-        <label htmlFor="username">Username:</label>
+        <h3>Welcome Back!</h3>
+        <label htmlFor="username">username</label>
         <input
           id="username"
           name="username"
-          placeholder="username"
+          // placeholder="username"
           type="text"
           value={fUsername}
           onChange={(e) => handleChange(e, setFUsername)}
         />
-        <label htmlFor="password">Password:</label>
+        <label htmlFor="password">password</label>
         <input
           id="password"
           name="password"
-          placeholder="password"
+          // placeholder="password"
           type="password"
           value={fPassword}
           onChange={(e) => handleChange(e, setFPassword)}
@@ -65,8 +65,8 @@ function Login({ submitForm, parentError }) {
         <p>
           {parentError} {error}
         </p>
+        <Link to="/SignUp">Don't have an account? Sign up.</Link>
       </form>
-      <Link to="/SignUp">Don't have an account? Sign up.</Link>
     </>
   );
 }
