@@ -48,6 +48,10 @@ button:hover {
     color:#5585BB;
 }
 
+a:visited{
+    text-decoration: none;
+}
+
 /* nav/header styles */
 
 nav{

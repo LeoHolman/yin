@@ -13,6 +13,7 @@ import Activity from "./pages/Activity";
 import TeacherInterface from "./pages/TeacherInterface";
 import SignUp from "./pages/SignUp";
 import Profile from "./pages/Profile";
+import About from "./pages/About";
 import { userContext as UserContext } from "./context/userContext";
 import LanguageContext from "./context/LanguageContext";
 
@@ -184,6 +185,7 @@ function App() {
               />
               {/* <Route path="/lessons/:name/" component={LessonShow} /> */}
               <Route path="/lessons/" component={LessonDirectory} />
+              <Route path="/about/" component={About} />
               <Route path="/profile/">
                 <Profile setLoggedIn={setIsLoggedIn} username={username} />
               </Route>
@@ -192,6 +194,7 @@ function App() {
           ) : (
             <Switch>
               <Route exact path="/" component={Home} />
+              <Route exact path="/about/" component={About} />
               <Route exact path="/SignUp">
                 <SignUp onSignupSuccess={checkLogin} />
               </Route>

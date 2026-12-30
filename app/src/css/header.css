@@ -6,6 +6,11 @@
     padding: 0.5rem 1rem;
 }
 
+.site-header button:hover {
+    background: none;
+    color: #FAFFF4;
+}
+
 .header-button {
     display: inline-flex;
     align-items: center;
@@ -24,9 +29,6 @@
 .home-link { justify-self: center; }
 .profile-link { justify-self: end; }
 
-/* dark background so the white hamburger shows when open */
-.menu-button.is-open { background: #1C1725; }
-
 .menu-button img { width: 28px; height: 28px; }
 
 .header-menu {
@@ -38,12 +40,13 @@
     flex-direction: column;
     min-width: 14rem;
     padding: 0.5rem 0;
-    background: #1C1725
+    background-color: #74090e;
 }
 
 .header-menu a {
     padding: 0.75rem 1rem;
-    color: #FAFFF4
+    color: #FAFFF4;
+    text-decoration: none;
 }
 
 .header-logo {

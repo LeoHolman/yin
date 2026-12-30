@@ -44,7 +44,7 @@ function Header({
         onClick={() => setOpen(!open)}
       >
         <img
-          src={open ? whiteHamburger : hamburger}
+          src="https://cdn-icons-png.flaticon.com/512/1828/1828859.png"
           alt="menu"
         />
       </button>
@@ -70,18 +70,21 @@ function Header({
 
       {open && (
         <nav id="header-menu" className="header-menu">
-          <Link to="/lessons/"> Lessons &amp; Quizzes </Link>
-          {isTeacher && (
-            <Link to="/teacherInterface/"> Teachers </Link>
-          )}
-          {isLoggedIn && (
+          {isLoggedIn ? (
+            <>
+              <Link to="/home/">Home</Link>
+              <Link to="/about/">About</Link>
+              <Link to="/lessons/">Lessons &amp; Quizzes</Link>
+              {isTeacher && <Link to="/teacherInterface/">Teachers</Link>}
+            </>
+          ) : (
             <>
               <Link to="/login/">Login</Link>
               <Link to="/SignUp/">Sign Up</Link>
             </>
           )}
         </nav>
-      )}
+)}
     </header>
   );
 }
