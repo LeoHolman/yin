@@ -1,3 +1,14 @@
+/** COLORS
+
+#D15F1F orange
+#FFCD6D yellow
+#5585BB blue
+#970C12 red
+#1C1725 black
+#FAFFF4 white/background
+
+**/
+
 .activity-wrap.four-choice .answers, .activity-wrap.two-choice .answers{
     width:80%;
     margin: 0 auto;
@@ -108,8 +119,8 @@
 }
 
 .active {
-    border:3px solid #f0d975;
-    background-color:#faf6e4;
+    border:3px solid #FFCD6D;
+    background-color:#FAFFF4;
 }
 
 .feedbackContainer{

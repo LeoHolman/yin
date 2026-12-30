@@ -1,13 +1,13 @@
 /** COLORS
 
-Dark red - #9A2D04
-Orange - //#FF8F17//  --->#db7a13
-Background gray - #EDEDED
-Blue - #5E99D3
-Dark blue - #245484 (sufficient contrast with white text)
+#D15F1F orange
+#FFCD6D yellow
+#5585BB blue
+#970C12 red
+#1C1725 black
+#FAFFF4 white/background
 
 **/
-
 
 .lessonCard{
     background-color:white;
@@ -17,9 +17,8 @@ Dark blue - #245484 (sufficient contrast with white text)
 }
 
 .lessonCard:hover{
-    box-shadow:#db7a13 2px 2px 3px;
+    box-shadow:#74090e 2px 2px 3px;
 }
-
 
 .lessonCard .meta, .lessonCard .sub{
     padding:1em;
@@ -41,7 +40,7 @@ ul.activityList a{
 }
 
 ul.activityList a:hover{
-    text-shadow: #db7a13 3px 3px 0px;
+    text-shadow: #74090e 3px 3px 0px;
 }
 
 .lessonCard .sub{

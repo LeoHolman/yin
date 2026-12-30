@@ -86,11 +86,11 @@ class Activity extends Component {
     return (
       <div>
         <h3>
-          Lesson:
+          Lesson &nbsp;
           {name}
         </h3>
         <h2 id="header-activity">
-          Activity
+          Activity &nbsp;
           {activityNumber}
         </h2>
         <Route path={`/lessons/${name}/1`}>
